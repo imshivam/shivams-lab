@@ -1,11 +1,12 @@
 {
- "updated": "2026-11-28T14:21+00:00",
+ "updated": "2026-11-29T14:25+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-25",
   "2026-12-28",
   "2027-01-01",
-  "2027-03-26"
+  "2027-03-26",
+  "2027-03-29"
  ],
  "films": [
   {
@@ -384,7 +385,6 @@
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2026-11-28T14:10",
       "2026-12-02T17:30"
      ]
     },
@@ -415,12 +415,6 @@
      ]
     },
     {
-     "venue": "Epsom Picturehouse",
-     "times": [
-      "2026-11-28T20:00"
-     ]
-    },
-    {
      "venue": "Esher Everyman",
      "times": [
       "2026-12-02T12:00"
@@ -436,12 +430,6 @@
      "venue": "Finchley North Vue",
      "times": [
       "2026-11-29T13:45"
-     ]
-    },
-    {
-     "venue": "Finchley Road O2 Vue",
-     "times": [
-      "2026-11-28T16:00"
      ]
     },
     {
@@ -693,12 +681,6 @@
      ]
     },
     {
-     "venue": "Aldgate Curzon",
-     "times": [
-      "2026-11-28T11:00"
-     ]
-    },
-    {
      "venue": "Baker Street Everyman",
      "times": [
       "2026-11-30T14:30"
@@ -709,18 +691,6 @@
      "times": [
       "2026-12-01T12:45",
       "2026-12-02T10:30"
-     ]
-    },
-    {
-     "venue": "Borehamwood Reel",
-     "times": [
-      "2026-11-24T16:40"
-     ]
-    },
-    {
-     "venue": "Brixton Picturehouse",
-     "times": [
-      "2026-11-28T10:10"
      ]
     },
     {
@@ -846,7 +816,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-11-28T12:30",
       "2026-11-30T16:15",
       "2026-12-02T19:45"
      ]
@@ -1123,7 +1092,6 @@
     {
      "venue": "Bluewater Showcase",
      "times": [
-      "2026-11-28T11:55",
       "2026-12-02T19:45"
      ]
     },
@@ -1136,7 +1104,6 @@
     {
      "venue": "Bromley Vue",
      "times": [
-      "2026-11-28T11:10",
       "2026-12-01T17:55"
      ]
     },
@@ -1228,7 +1195,6 @@
     {
      "venue": "Finchley North Vue",
      "times": [
-      "2026-11-28T10:40",
       "2026-12-01T16:35"
      ]
     },
@@ -1249,7 +1215,6 @@
     {
      "venue": "Finsbury Picturehouse",
      "times": [
-      "2026-11-28T15:00",
       "2026-11-30T13:00",
       "2026-12-01T14:30"
      ]
@@ -1257,7 +1222,6 @@
     {
      "venue": "Fulham Broadway Vue",
      "times": [
-      "2026-11-28T12:20",
       "2026-12-01T17:10"
      ]
     },
@@ -1291,7 +1255,6 @@
     {
      "venue": "Harrow Vue",
      "times": [
-      "2026-11-28T13:05",
       "2026-12-01T18:30"
      ]
     },
@@ -1333,7 +1296,6 @@
     {
      "venue": "Islington Vue",
      "times": [
-      "2026-11-28T15:20",
       "2026-12-01T18:20"
      ]
     },
@@ -1364,7 +1326,6 @@
     {
      "venue": "Leicester Square Vue",
      "times": [
-      "2026-11-28T18:30",
       "2026-12-01T16:40"
      ]
     },
@@ -1403,14 +1364,7 @@
     {
      "venue": "Shepherds Bush Westfield Vue",
      "times": [
-      "2026-11-28T11:55",
       "2026-12-01T18:05"
-     ]
-    },
-    {
-     "venue": "Sidcup Castle",
-     "times": [
-      "2026-11-28T17:00"
      ]
     },
     {
@@ -1423,7 +1377,6 @@
     {
      "venue": "Staines Vue",
      "times": [
-      "2026-11-28T09:15",
       "2026-12-01T16:05"
      ]
     },
@@ -1439,7 +1392,6 @@
     {
      "venue": "Stratford Westfield Vue",
      "times": [
-      "2026-11-28T13:10",
       "2026-12-01T16:50"
      ]
     },
@@ -1459,8 +1411,6 @@
     {
      "venue": "Thurrock Vue",
      "times": [
-      "2026-11-28T14:25",
-      "2026-11-28T17:15",
       "2026-12-01T17:10"
      ]
     },
@@ -1501,7 +1451,6 @@
     {
      "venue": "Watford Vue",
      "times": [
-      "2026-11-28T11:00",
       "2026-12-01T17:45"
      ]
     },
@@ -1714,12 +1663,6 @@
      ]
     },
     {
-     "venue": "PeckhamPlex",
-     "times": [
-      "2026-11-28T12:10"
-     ]
-    },
-    {
      "venue": "Piccadilly Circus Vue",
      "times": [
       "2026-12-02T13:00"
@@ -1765,7 +1708,6 @@
     {
      "venue": "Walthamstow Forest Cinema",
      "times": [
-      "2026-11-28T14:10",
       "2026-12-02T17:00",
       "2026-12-03T11:25"
      ]
@@ -1820,15 +1762,14 @@
     {
      "venue": "Walthamstow Forest Cinema",
      "times": [
-      "2026-11-28T17:35",
       "2026-11-30T11:00"
      ]
     }
    ],
    "title": "Wicker",
-   "image": "https://image.tmdb.org/t/p/w1280/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
    "tmdb": 1195803,
-   "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+   "overview": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
    "released": "2026-10-21",
    "genre": "Romance",
    "ratings": [
@@ -1898,7 +1839,7 @@
     }
    ],
    "title": "The Cat in the Hat",
-   "image": "https://image.tmdb.org/t/p/w1280/56Bepb58k71UUTVwKN1SxHmfzPK.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
    "tmdb": 1117898,
    "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
    "released": "2026-10-31",
@@ -1928,8 +1869,6 @@
     {
      "venue": "Barbican Centre Barbican",
      "times": [
-      "2026-11-28T10:30",
-      "2026-11-28T12:30",
       "2026-11-29T18:50",
       "2026-11-30T10:30",
       "2026-12-05T10:30"
@@ -1964,7 +1903,6 @@
     {
      "venue": "Brixton Picturehouse",
      "times": [
-      "2026-11-28T13:20",
       "2026-11-30T11:00"
      ]
     },
@@ -2029,8 +1967,6 @@
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2026-11-28T15:40",
-      "2026-11-28T19:40",
       "2026-11-29T15:40",
       "2026-11-29T19:40",
       "2026-12-01T14:10",
@@ -2170,7 +2106,6 @@
     {
      "venue": "Shaftesbury Avenue Picturehouse",
      "times": [
-      "2026-11-28T10:00",
       "2026-12-03T11:30"
      ]
     },
@@ -2268,7 +2203,6 @@
     {
      "venue": "Kilburn Kiln Cinema NW6",
      "times": [
-      "2026-11-28T16:00",
       "2026-12-02T10:50"
      ]
     }
@@ -2341,7 +2275,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-11-28T21:00",
       "2026-12-01T17:45",
       "2026-12-02T10:45"
      ]
@@ -2463,7 +2396,6 @@
     {
      "venue": "Kilburn Kiln Cinema NW6",
      "times": [
-      "2026-11-28T13:00",
       "2026-12-03T20:30"
      ]
     }
@@ -2657,6 +2589,35 @@
    ]
   },
   {
+   "id": "tadandthemagiclamp",
+   "page": "https://www.yourlocalcinema.com/more.html",
+   "poster": "https://www.yourlocalcinema.com/tadandthemagiclamp.jpg",
+   "trailer": "https://www.youtube.com/watch?v=oGSs5kdUoqo",
+   "rating": "U",
+   "runtime": "1h 35m",
+   "blurb": "Tad and friends embark on an adventure after an ancient spell is accidentally unleashed",
+   "shows": [
+    {
+     "venue": "Sutton Surrey Omniplex",
+     "times": [
+      "2026-11-29T10:10"
+     ]
+    }
+   ],
+   "title": "Tad and the Magic Lamp",
+   "image": "https://image.tmdb.org/t/p/w1280/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
+   "tmdb": 1187326,
+   "overview": "Tadeo, his girlfriend Sara, and his friends Momia, Jeff, and Belzoni embark on an adventure after Tadeo accidentally unleashes an ancient spell.",
+   "released": "2026-08-26",
+   "genre": "Animation",
+   "ratings": [
+    {
+     "source": "Letterboxd",
+     "value": "2.8 / 5"
+    }
+   ]
+  },
+  {
    "id": "iseebuildings",
    "page": "https://www.yourlocalcinema.com/more.html",
    "poster": "https://www.yourlocalcinema.com/iseebuildings.jpg",
@@ -2682,36 +2643,6 @@
     {
      "source": "Letterboxd",
      "value": "3.6 / 5"
-    }
-   ]
-  },
-  {
-   "id": "tadandthemagiclamp",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/tadandthemagiclamp.jpg",
-   "trailer": "https://www.youtube.com/watch?v=oGSs5kdUoqo",
-   "rating": "U",
-   "runtime": "1h 35m",
-   "blurb": "Tad and friends embark on an adventure after an ancient spell is accidentally unleashed",
-   "shows": [
-    {
-     "venue": "Sutton Surrey Omniplex",
-     "times": [
-      "2026-11-28T10:50",
-      "2026-11-29T10:10"
-     ]
-    }
-   ],
-   "title": "Tad and the Magic Lamp",
-   "image": "https://image.tmdb.org/t/p/w1280/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
-   "tmdb": 1187326,
-   "overview": "Tadeo, his girlfriend Sara, and his friends Momia, Jeff, and Belzoni embark on an adventure after Tadeo accidentally unleashes an ancient spell.",
-   "released": "2026-08-26",
-   "genre": "Animation",
-   "ratings": [
-    {
-     "source": "Letterboxd",
-     "value": "2.8 / 5"
     }
    ]
   }
