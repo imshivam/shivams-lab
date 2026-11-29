@@ -1,7 +1,7 @@
 // Everything in the Lab. To add a project, copy one entry, change it, and keep the list newest first.
 // kind: "app" | "web" | "artifact". icon: a key in ICONS (icons.js). shot: optional image in assets/shots.
 
-window.LAB_UPDATED = "2026-11-26";
+window.LAB_UPDATED = "2026-11-29";
 
 window.PROJECTS = [
   {
@@ -20,7 +20,10 @@ window.PROJECTS = [
     stack: "HTML, CSS, JavaScript, Python, GitHub Actions, TMDB, Letterboxd, TfL Journey Planner, OpenStreetMap",
     where: "shivams-lab/subtitled",
     icon: "subtitled",
-    links: [{ label: "Open Subtitled films", url: "https://imshivam.github.io/shivams-lab/subtitled/", primary: true }],
+    links: [
+      { label: "Open Subtitled films", url: "https://imshivam.github.io/shivams-lab/subtitled/", primary: true },
+      { label: "Design Canvas", url: "https://claude.ai/artifact/YTNB996QoXVK2uns9pKNUF" },
+    ],
   },
   {
     id: "warm-jackets",

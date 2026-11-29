@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.10",
+    date: "2026-11-29",
+    title: "Subtitled design canvas",
+    summary: "Subtitled films now links to its design canvas.",
+    changes: [
+      "Subtitled films links to the Claude Design canvas where its look was explored. The canvas opens only for Shivam.",
+    ],
+    why: "The weekly check found the canvas in Claude. Boards that belong to a project go under that project's links.",
+    shots: [],
+  },
+  {
     version: "2.9",
     date: "2026-11-26",
     title: "Subtitled films 2.0",
