@@ -22,6 +22,11 @@
     `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
 
   const ICONS = {
+    cleanDays: (u) => `
+      <defs>${lg(u + "b", "#0A2A16", "#03100A", 1, 1)}${lg(u + "d", "#D9F99D", "#2DD4BF", 1, 1)}</defs>
+      <rect width="100" height="100" fill="url(#${u}b)"/>
+      <circle cx="30" cy="78" r="38" fill="#22C55E" opacity=".25"/>
+      <circle cx="23" cy="41" r="6.5" fill="url(#${u}d)"/><circle cx="41" cy="41" r="6.5" fill="url(#${u}d)"/><circle cx="59" cy="41" r="6.5" fill="url(#${u}d)"/><circle cx="77" cy="41" r="6.5" fill="url(#${u}d)"/><circle cx="23" cy="59" r="6.5" fill="url(#${u}d)"/><circle cx="41" cy="59" r="6.5" fill="url(#${u}d)"/><circle cx="59" cy="59" r="6.5" fill="url(#${u}d)"/><circle cx="77" cy="59" r="5.5" fill="none" stroke="#4ADE80" stroke-width="2"/>`,
     packed: (u) => `
       <defs>${lg(u + "b", "#2FC7B4", "#0A6E68", 1, 1)}</defs>
       <rect width="100" height="100" fill="url(#${u}b)"/>

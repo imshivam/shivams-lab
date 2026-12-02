@@ -1,9 +1,35 @@
 // Everything in the Lab. To add a project, copy one entry, change it, and keep the list newest first.
 // kind: "app" | "web" | "artifact". icon: a key in ICONS (icons.js). shot: optional image in assets/shots.
 
-window.LAB_UPDATED = "2026-11-29";
+window.LAB_UPDATED = "2026-12-02";
 
 window.PROJECTS = [
+  {
+    id: "clean-days",
+    tint: ["#D9F99D", "#2DD4BF"],
+    tintDark: ["#0A2A16", "#0B3A3A"],
+    name: "Clean Days",
+    kind: "app",
+    platform: "iPhone app",
+    tagline: "Widgets that count clean days while you stop a habit.",
+    about:
+      "Pick something you're stopping, when you last did it, and the date you're aiming for. Home screen and lock screen widgets count the clean days and how many are left. A day counts only once it has ended, and at the goal the total stays on show.",
+    highlights: [
+      "Home screen and lock screen widgets",
+      "One dot per day, or per week for long goals",
+      "Mesh gradients and Liquid Glass",
+      "Start again without losing your best run",
+    ],
+    made: "December 2026",
+    updated: "2026-12-02",
+    version: "1.0",
+    stack: "SwiftUI, WidgetKit, App Intents",
+    where: "~/Documents/clean-days",
+    icon: "cleanDays",
+    links: [
+      { label: "Design Canvas", url: "https://claude.ai/artifact/VLpASCojPXYp5mG4w84cU6", primary: true },
+    ],
+  },
   {
     id: "subtitled",
     tint: ["#D6E6FF", "#8DB6F5"],
