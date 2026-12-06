@@ -1,9 +1,32 @@
 // Everything in the Lab. To add a project, copy one entry, change it, and keep the list newest first.
 // kind: "app" | "web" | "artifact". icon: a key in ICONS (icons.js). shot: optional image in assets/shots.
 
-window.LAB_UPDATED = "2026-12-02";
+window.LAB_UPDATED = "2026-12-06";
 
 window.PROJECTS = [
+  {
+    id: "event-preview",
+    tint: ["#F5D0FE", "#A78BFA"],
+    tintDark: ["#2A1240", "#1A0F2E"],
+    name: "Event preview",
+    kind: "app",
+    platform: "Shortcut, iPhone and Mac",
+    tagline: "Share an event poster or link and get a short answer on what it will feel like.",
+    about:
+      "A Shortcut in the share sheet. Share a link, some text or a photo of a poster from your iPhone or Mac, and Claude searches the web for the event, the artists and the venue. It answers in under 90 plain words: what it is, what it will feel like, and what it's similar to.",
+    highlights: [
+      "Works from the share sheet on iPhone and Mac",
+      "Takes links, text, photos and screenshots",
+      "Searches the web for the artists and venue",
+      "One short answer, no links or clutter",
+    ],
+    made: "December 2026",
+    updated: "2026-12-06",
+    stack: "Apple Shortcuts, Python, Claude API with web search",
+    where: "~/Documents/event-preview",
+    icon: "eventPreview",
+    links: [],
+  },
   {
     id: "clean-days",
     tint: ["#D9F99D", "#2DD4BF"],

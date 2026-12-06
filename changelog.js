@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.11",
+    date: "2026-12-06",
+    title: "Event preview",
+    summary: "A new Shortcut that tells you what an event will feel like.",
+    changes: [
+      "Added Event preview: share an event poster, link or text from iPhone or Mac and get a short answer on what it is and what it will feel like.",
+    ],
+    why: "The weekly check found the new project on the Mac. Shivam often sees posters for events and doesn't know the artists or what the night will be like.",
+    shots: [],
+  },
+  {
     version: "2.10",
     date: "2026-11-29",
     title: "Subtitled design canvas",

@@ -22,6 +22,14 @@
     `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
 
   const ICONS = {
+    eventPreview: (u) => `
+      <defs>${lg(u + "b", "#7C3AED", "#2A1240", 1, 1)}${lg(u + "t", "#F5D0FE", "#FBCFE8", 1, 1)}</defs>
+      <rect width="100" height="100" fill="url(#${u}b)"/>
+      <circle cx="78" cy="22" r="30" fill="#F472B6" opacity=".25"/>
+      <path d="M18 34a6 6 0 0 1 6-6h52a6 6 0 0 1 6 6v7a9 9 0 0 0 0 18v7a6 6 0 0 1-6 6H24a6 6 0 0 1-6-6v-7a9 9 0 0 0 0-18z" fill="url(#${u}t)"/>
+      <path d="M62 30v40" stroke="#7C3AED" stroke-width="2.5" stroke-dasharray="4 4" opacity=".45"/>
+      <path d="M38 37l3.2 8.8 8.8 3.2-8.8 3.2L38 61l-3.2-8.8L26 49l8.8-3.2z" fill="#7C3AED"/>
+      <circle cx="72" cy="50" r="4" fill="#7C3AED" opacity=".6"/>`,
     cleanDays: (u) => `
       <defs>${lg(u + "b", "#0A2A16", "#03100A", 1, 1)}${lg(u + "d", "#D9F99D", "#2DD4BF", 1, 1)}</defs>
       <rect width="100" height="100" fill="url(#${u}b)"/>
