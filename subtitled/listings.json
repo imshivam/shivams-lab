@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:32+00:00",
+ "updated": "2026-12-06T14:32+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-25",
@@ -524,7 +524,7 @@
     }
    ],
    "title": "Dune: Part Three",
-   "image": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
    "tmdb": 1170608,
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
    "released": "2026-12-15",
@@ -548,7 +548,6 @@
     {
      "venue": "Bluewater Showcase",
      "times": [
-      "2026-12-05T13:40",
       "2026-12-17T10:25"
      ]
     },
@@ -732,7 +731,6 @@
     {
      "venue": "Sutton Surrey Omniplex",
      "times": [
-      "2026-12-05T10:50",
       "2026-12-06T10:40"
      ]
     },
@@ -832,7 +830,6 @@
     {
      "venue": "Brixton Picturehouse",
      "times": [
-      "2026-12-05T16:10",
       "2026-12-09T16:30"
      ]
     },
@@ -883,9 +880,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-05T10:00",
-      "2026-12-05T13:20",
-      "2026-12-05T20:20",
       "2026-12-06T10:00",
       "2026-12-06T16:15",
       "2026-12-06T20:00",
@@ -1725,7 +1719,6 @@
     {
      "venue": "Bromley Vue",
      "times": [
-      "2026-12-05T12:10",
       "2026-12-08T16:45"
      ]
     },
@@ -1744,7 +1737,6 @@
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2026-12-05T09:40",
       "2026-12-06T14:20",
       "2026-12-09T11:30",
       "2026-12-10T17:00"
@@ -1771,12 +1763,6 @@
      ]
     },
     {
-     "venue": "Finchley North Vue",
-     "times": [
-      "2026-12-05T13:25"
-     ]
-    },
-    {
      "venue": "Finchley Road O2 Vue",
      "times": [
       "2026-12-08T18:45"
@@ -1785,7 +1771,6 @@
     {
      "venue": "Fulham Broadway Vue",
      "times": [
-      "2026-12-05T10:05",
       "2026-12-08T20:10"
      ]
     },
@@ -1800,7 +1785,6 @@
     {
      "venue": "Harrow Vue",
      "times": [
-      "2026-12-05T13:50",
       "2026-12-08T16:35"
      ]
     },
@@ -1823,12 +1807,6 @@
       "2026-12-07T14:20",
       "2026-12-08T14:20",
       "2026-12-09T14:20"
-     ]
-    },
-    {
-     "venue": "Islington Vue",
-     "times": [
-      "2026-12-05T13:40"
      ]
     },
     {
@@ -1868,7 +1846,6 @@
     {
      "venue": "Shepherds Bush Westfield Vue",
      "times": [
-      "2026-12-05T11:50",
       "2026-12-08T19:30"
      ]
     },
@@ -1881,14 +1858,12 @@
     {
      "venue": "Staines Vue",
      "times": [
-      "2026-12-05T12:25",
       "2026-12-09T16:30"
      ]
     },
     {
      "venue": "Stratford Westfield Vue",
      "times": [
-      "2026-12-05T13:35",
       "2026-12-08T15:50"
      ]
     },
@@ -1896,12 +1871,6 @@
      "venue": "Streatham Odeon",
      "times": [
       "2026-12-09T18:00"
-     ]
-    },
-    {
-     "venue": "Thurrock Vue",
-     "times": [
-      "2026-12-05T16:10"
      ]
     },
     {
@@ -1967,7 +1936,7 @@
     }
    ],
    "title": "The Cat in the Hat",
-   "image": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/tqaEZxmZyzvN0bPXHRKmJHxXVVe.jpg",
    "tmdb": 1117898,
    "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
    "released": "2026-10-31",
@@ -2362,7 +2331,6 @@
     {
      "venue": "Barbican Centre Barbican",
      "times": [
-      "2026-12-05T10:30",
       "2026-12-06T13:30",
       "2026-12-07T14:15",
       "2026-12-12T10:30",
@@ -2449,7 +2417,6 @@
     {
      "venue": "Finsbury Picturehouse",
      "times": [
-      "2026-12-05T14:15",
       "2026-12-07T14:30",
       "2026-12-09T17:20"
      ]
@@ -2463,18 +2430,11 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-05T16:45",
       "2026-12-06T10:45",
       "2026-12-07T18:50",
       "2026-12-08T12:30",
       "2026-12-09T18:30",
       "2026-12-10T19:45"
-     ]
-    },
-    {
-     "venue": "Hackney Castle",
-     "times": [
-      "2026-12-05T11:30"
      ]
     },
     {
@@ -2501,12 +2461,6 @@
      "venue": "Islington Screen On The Green Everyman",
      "times": [
       "2026-12-10T10:00"
-     ]
-    },
-    {
-     "venue": "Kilburn Kiln Cinema NW6",
-     "times": [
-      "2026-12-05T14:50"
      ]
     },
     {
@@ -2633,7 +2587,7 @@
    "ratings": [
     {
      "source": "Letterboxd",
-     "value": "3.8 / 5"
+     "value": "3.9 / 5"
     }
    ]
   },
@@ -2646,12 +2600,6 @@
    "runtime": "2h",
    "blurb": "Dark comedy with John Malkovich and Sam Rockwell. A trio of CIA agents snipe and bicker as they await their latest mission",
    "shows": [
-    {
-     "venue": "Bloomsbury Renoir Curzon",
-     "times": [
-      "2026-12-05T14:45"
-     ]
-    },
     {
      "venue": "Crouch End Picturehouse",
      "times": [
@@ -2667,7 +2615,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-05T16:15",
       "2026-12-06T20:30",
       "2026-12-10T20:00"
      ]
@@ -2729,7 +2676,6 @@
     {
      "venue": "Kilburn Kiln Cinema NW6",
      "times": [
-      "2026-12-05T12:30",
       "2026-12-09T11:00",
       "2026-12-09T17:00"
      ]
@@ -2794,7 +2740,7 @@
     }
    ],
    "title": "Clayface",
-   "image": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/uL4cIrNi2uaUnWIOQQ28EVnkETG.jpg",
    "tmdb": 1400940,
    "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
    "released": "2026-10-19",
