@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.15.1",
+    date: "2026-12-08",
+    title: "No more failed-run emails",
+    summary: "Publish site no longer fails now and then for no real reason.",
+    changes: [
+      "Publish site waits a moment before deploying, and tries once more if GitHub turns the first try away.",
+    ],
+    why: "About one run in three failed because GitHub hadn't yet listed the files the run had just uploaded. The site still went live each time, but every failure sent Shivam a 'Run failed' email.",
+    shots: [],
+  },
+  {
     version: "2.15",
     date: "2026-12-08",
     title: "The full line-up",
