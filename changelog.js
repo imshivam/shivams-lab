@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.15",
+    date: "2026-12-08",
+    title: "The full line-up",
+    summary: "Fred again.. in India now covers everyone on the tour.",
+    changes: [
+      "Fred again.. in India 1.3: profiles for Sijya and JOY (Anonymous), the two openers the page was missing, and one for Fred again.. himself.",
+    ],
+    why: "Shivam noticed the tour has eight opening acts, not six, and wanted everyone who plays, Fred included.",
+    shots: [],
+  },
+  {
     version: "2.14",
     date: "2026-12-08",
     title: "Trumpets and vines",

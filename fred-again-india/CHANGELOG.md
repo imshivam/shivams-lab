@@ -2,6 +2,20 @@
 
 Newest first.
 
+## 1.3 — 8 December 2026
+
+**What changed**
+
+- Added the two openers the page was missing: Sijya, the New Delhi composer and producer, and JOY (Anonymous), Fred again..'s friends from London. Both have full profiles and played all five nights.
+- Added a profile for Fred again.. himself, shown as a wide headliner card above the guests. "Fred again.." in the board's title also opens it.
+- The board now lists all eight guests, the tour nights show all five acts per city, and the intro and share text say eight.
+- Long names such as JOY (Anonymous) are painted smaller so they fit their column.
+
+**Why**
+
+- Shivam noticed the line-up has eight acts, not six, and wanted everyone who plays on the tour, Fred included. Billboard India's line-up lists Sijya and JOY (Anonymous) in all three cities.
+- As before, every fact comes from a published source listed on the page. Photos of Fred again.. are Creative Commons (Raph_PH, Wikimedia Commons); the others are credited to their photographers and publications.
+
 ## 1.2 — 8 December 2026
 
 **What changed**

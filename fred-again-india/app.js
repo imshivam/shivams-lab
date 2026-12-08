@@ -2,10 +2,12 @@
   const A = window.ARTISTS, T = window.TOUR;
   const $ = (s, r = document) => r.querySelector(s);
   const byId = Object.fromEntries(A.map(a => [a.id, a]));
+  const G = A.filter(a => !a.headliner); // the eight opening acts
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const esc = s => String(s).replace(/&(?!amp;|#)/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
   const plain = s => s.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&");
   const paint = (text, cls = "") => `<span class="paint ${cls}" data-text="${esc(plain(text))}">${text}</span>`;
+  const fit = name => name.length > 13 ? "long" : ""; // e.g. "JOY (Anonymous)" paints smaller so it fits its column
   const thumb = id => `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 
   // ---------- Tour status, in India time ----------
@@ -41,20 +43,20 @@
   }
 
   // ---------- Board names ----------
-  // Two rows of three, like the painted board, with stars between names in a row.
-  $(".names").innerHTML = A.map((a, i) =>
-    (i === 3 ? '<li class="row-break" aria-hidden="true"></li>' : "") +
+  // Rows of three, like the painted board, with stars between names in a row.
+  $(".names").innerHTML = G.map((a, i) =>
+    (i && i % 3 === 0 ? '<li class="row-break" aria-hidden="true"></li>' : "") +
     `<li>${i % 3 ? '<svg class="star" aria-hidden="true"><use href="#star"/></svg>' : ""}<a href="#/${a.id}">${a.name}</a></li>`
   ).join("");
 
   // ---------- Cards ----------
   $(".cards").innerHTML = A.map(a => {
     const p = a.photos[0];
-    return `<li class="card" style="--c1:${a.paint[0]};--c2:${a.paint[1]}">
+    return `<li class="card${a.headliner ? " headliner" : ""}" style="--c1:${a.paint[0]};--c2:${a.paint[1]}">
       <a href="#/${a.id}" aria-label="${esc(a.name)}: open profile">
         <div class="frame"><img src="${p.src}" width="${p.w}" height="${p.h}" alt="" loading="lazy" data-hero="${a.id}"></div>
-        <h3>${paint(a.name)}</h3>
-        <p>${a.card}</p>
+        <div class="card-text"><h3>${paint(a.name, fit(a.name))}</h3>
+        <p>${a.card}</p></div>
       </a>
     </li>`;
   }).join("");
@@ -78,7 +80,7 @@
   const prof = $("#profile"), home = $("#home");
   let lastFocus = null, current = null;
 
-  const tourFor = id => T.filter(s => s.guests.includes(id)).map(s => {
+  const tourFor = id => T.filter(s => byId[id].headliner || s.guests.includes(id)).map(s => {
     const st = statusOf(s);
     return `${s.city}, ${s.label}${st.key === "tonight" ? '<span class="tonight">Tonight</span>' : ""}`;
   }).join("<br>");
@@ -106,7 +108,7 @@
           <p class="p-credit">Photo: ${hero.credit}</p>
         </div>
         <article>
-          <h2 class="p-name" id="p-name">${paint(a.name)}</h2>
+          <h2 class="p-name" id="p-name">${paint(a.name, fit(a.name))}</h2>
           <p class="p-role">${a.role}</p>
           <p class="p-lead">${a.lead}</p>
           <dl class="p-facts">
@@ -130,11 +132,11 @@
               <img src="${p.src}" width="${p.w}" height="${p.h}" alt="" loading="lazy"></button></li>`).join("")}
           </ul>` : ""}
 
-          <h3 class="p-h">Find ${a.id === "baalti" ? "them" : a.id === "kampai" || a.id === "parimal-shais" ? "him" : "her"}</h3>
+          <h3 class="p-h">Find ${a.find || (a.id === "baalti" ? "them" : a.id === "kampai" || a.id === "parimal-shais" ? "him" : "her")}</h3>
           <div class="p-links">${a.links.map(([t, u]) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join("")}</div>
 
           <a class="p-next" href="#/${next.id}" style="--n1:${next.paint[0]};--n2:${next.paint[1]}">
-            <small>Next guest</small>${paint(next.name)}
+            <small>${next.headliner ? "The headliner" : "Next guest"}</small>${paint(next.name, fit(next.name))}
           </a>
         </article>
       </div>`;

@@ -11,9 +11,9 @@ window.PROJECTS = [
     name: "Fred again.. in India",
     kind: "web",
     platform: "Web page",
-    tagline: "Meet the six Indian artists who opened Fred again..'s first India tour.",
+    tagline: "Meet Fred again.. and the eight acts who opened his first India tour.",
     about:
-      "A page for the special guests on Fred again..'s December 2026 India tour: Baalti, Kampai, KHXDEEJ, Lush Lata, Parimal Shais and Rasa. Each has a profile with real photos, their story, the nights they played and sets you can watch on the page. It is drawn in the tour's own art direction, Painter Kafeel's hand-painted truck-art lettering.",
+      "A page for Fred again..'s December 2026 India tour and the eight acts who opened it: Baalti, Kampai, KHXDEEJ, Lush Lata, Parimal Shais, Rasa, Sijya and JOY (Anonymous). Fred and each guest have a profile with real photos, their story, the nights they played and sets you can watch on the page. It is drawn in the tour's own art direction, Painter Kafeel's hand-painted truck-art lettering.",
     highlights: [
       "A profile for each artist, with photos, sets and links",
       "The back-to-back session with Fred again.., playable on the page",
@@ -22,7 +22,7 @@ window.PROJECTS = [
     ],
     made: "December 2026",
     updated: "2026-12-08",
-    version: "1.2",
+    version: "1.3",
     stack: "HTML, CSS, JavaScript",
     where: "~/Documents/fred-again-india",
     icon: "fredAgainIndia",

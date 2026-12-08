@@ -3,14 +3,50 @@
 
 window.TOUR = [
   { id: "delhi", city: "Delhi NCR", place: "Leisure Valley Ground, Gurugram", nights: ["2026-12-05"], label: "Sat 5 Dec",
-    guests: ["kampai", "lush-lata", "parimal-shais"] },
+    guests: ["kampai", "lush-lata", "parimal-shais", "sijya", "joy-anonymous"] },
   { id: "mumbai", city: "Mumbai", place: "Mahalaxmi Race Course", nights: ["2026-12-08", "2026-12-09"], label: "Tue 8 & Wed 9 Dec",
-    guests: ["baalti", "khxdeej", "rasa"] },
+    guests: ["baalti", "khxdeej", "rasa", "sijya", "joy-anonymous"] },
   { id: "bengaluru", city: "Bengaluru", place: "NICE Grounds", nights: ["2026-12-12", "2026-12-13"], label: "Sat 12 & Sun 13 Dec",
-    guests: ["kampai", "parimal-shais", "rasa"] },
+    guests: ["kampai", "parimal-shais", "rasa", "sijya", "joy-anonymous"] },
 ];
 
 window.ARTISTS = [
+  {
+    id: "fred-again",
+    headliner: true,
+    name: "Fred again..",
+    paint: ["#F2558A", "#1F9D4C", "#F5C518"],
+    find: "him",
+    role: "Producer and songwriter · London · headlining every night",
+    card: "Headlining all five nights: the London producer who spent years writing hits for others before his own records took over.",
+    lead: "Fred again.. is Fred Gibson, a London producer who wrote and produced for other artists for years before his own <i>Actual Life</i> albums made him one of the biggest live acts in dance music.",
+    facts: [
+      ["Real name", "Frederick John Philip Gibson"],
+      ["Born", "19 July 1993, Balham, London"],
+      ["Grammys", "Two, both in 2024"],
+    ],
+    story: [
+      "At 16 he joined an a cappella group that sang at Brian Eno’s home, and Eno became a mentor. Fred co-wrote and co-produced on Eno and Karl Hyde’s 2014 albums <i>Someday World</i> and <i>High Life</i>, and in 2023 the two released <i>Secret Life</i> together.",
+      "For years he worked mostly behind other artists: Stormzy’s “Own It”, George Ezra’s “Shotgun” and most of Ed Sheeran’s <i>No.6 Collaborations Project</i>. In 2019 he had credits on 30% of the UK’s number ones, and in 2020 he became the youngest winner of the BRIT Award for Producer of the Year.",
+      "His own albums began in lockdown. Each <i>Actual Life</i> record is named after the stretch of dates it was made in, like a diary. <i>Actual Life 3</i> won the Grammy for Best Dance/Electronic Album in 2024, the same night “Rumble”, with Skrillex and Flowdan, won Best Dance/Electronic Recording. <i>Ten Days</i> followed in September 2024.",
+      "His Boiler Room set in London in July 2022 is one of the most watched in the series. These are his first shows in India, and all five sold out. Reports from the opening night in Gurugram say he paid tribute to Sidhu Moose Wala, playing the late Punjabi rapper’s voice in his set.",
+    ],
+    start: { label: "Boiler Room: London", id: "c0-hvjV2A5Y" },
+    videos: [
+      { id: "c0-hvjV2A5Y", title: "Boiler Room: London", by: "Boiler Room", len: "1:11:44" },
+      { id: "4iQmPv_dTI0", title: "Tiny Desk Concert", by: "NPR Music", len: "26:44" },
+      { id: "Z7v1CwXSSWk", title: "Back to back with his six India openers", by: "CrabCulture", len: "1:57:58" },
+    ],
+    photos: [
+      { src: "img/fred-1.webp", w: 728, h: 1078, alt: "Fred again.. on stage in a white T-shirt under pink light, Crystal Palace Bowl, August 2025", credit: "Raph_PH, CC BY 4.0, via Wikimedia Commons" },
+      { src: "img/fred-2.webp", w: 1600, h: 1093, alt: "Fred again.. at the decks beside Skepta, Crystal Palace Bowl, August 2025", credit: "Raph_PH, CC BY 4.0, via Wikimedia Commons" },
+    ],
+    links: [
+      ["Website", "https://www.fredagain.com/"],
+      ["Instagram", "https://www.instagram.com/fredagainagainagainagainagain/"],
+      ["Boiler Room set", "https://www.youtube.com/watch?v=c0-hvjV2A5Y"],
+    ],
+  },
   {
     id: "baalti",
     name: "Baalti",
@@ -203,6 +239,73 @@ window.ARTISTS = [
       ["SoundCloud", "https://soundcloud.com/rasa-official"],
     ],
   },
+  {
+    id: "sijya",
+    name: "Sijya",
+    paint: ["#7C5BC9", "#F2558A", "#F5C518"],
+    find: "her",
+    role: "Composer, producer and vocalist · New Delhi",
+    card: "Art-pop, ambient and industrial grit from a New Delhi songwriter.",
+    lead: "Sijya Gupta is a New Delhi composer, producer, vocalist and trained graphic designer whose songs sit between art-pop, ambient and experimental electronics.",
+    facts: [
+      ["Full name", "Sijya Gupta"],
+      ["Based in", "New Delhi"],
+      ["Label", "One Little Independent Records"],
+    ],
+    story: [
+      "Her debut EP, <i>Young Hate</i> (2022), came out on Matthew Herbert’s Accidental Records, with Herbert mixing its opening track. BBC 6 Music, Crack, Mixmag and NTS picked it up. She designed much of its artwork herself, and cut the video for “Clear” from her father’s home-video archive.",
+      "In 2025 she signed to One Little Independent, the label known for Björk, and released <i>Leather &amp; Brass</i>, made with guidance from Herbert and Hugh Jones: digital synths pushed through worn guitar pedals. Rolling Stone India named it among the best Indian albums and EPs of 2025.",
+      "She writes by finding a sound and a drum loop first, then singing gibberish over the track and keeping the parts that land; finishing the song, she says, is the hardest part. Her single “Turbine” followed in 2026, its video made with her longtime visual collaborator Tito.",
+    ],
+    start: { label: "“Turbine”", id: "fXR5C5h-tnk" },
+    videos: [
+      { id: "fXR5C5h-tnk", title: "Turbine", by: "Official video", len: "3:19" },
+      { id: "eJFtchnraTA", title: "Do I Know, live", by: "Sijya", len: "3:04" },
+      { id: "ObDyP1MaeJk", title: "52", by: "Accidental Records", len: "3:11" },
+    ],
+    photos: [
+      { src: "img/sijya-1.webp", w: 960, h: 1200, alt: "Sijya in profile, lit from behind, her hair catching the light", credit: "Sijya, via Bandcamp" },
+      { src: "img/sijya-2.webp", w: 1000, h: 710, alt: "Sijya in a leather jacket on a rooftop at dusk, a streak of red light behind her", credit: "Tito, via Songwriting Magazine" },
+      { src: "img/sijya-3.webp", w: 1400, h: 701, alt: "Black-and-white portrait of Sijya against blurred city lights", credit: "Sukanya Baskar, via Wild City" },
+    ],
+    links: [
+      ["Website", "https://sijya.com/"],
+      ["Instagram", "https://www.instagram.com/sijya/"],
+      ["Bandcamp", "https://sijya.bandcamp.com/"],
+    ],
+  },
+  {
+    id: "joy-anonymous",
+    name: "JOY (Anonymous)",
+    paint: ["#F58A1F", "#2F6FD6", "#F5C518"],
+    find: "them",
+    role: "Dance duo · London · old friends of Fred again..",
+    card: "Fred again..’s friends from London, who started out playing riverside sets in lockdown.",
+    lead: "JOY (Anonymous) are Henry Counsell and Louis Curran, friends since sixth form, who make communal, euphoric dance music out of house, garage, disco and pop.",
+    facts: [
+      ["Who", "Henry Counsell and Louis Curran"],
+      ["Based in", "London"],
+    ],
+    story: [
+      "During lockdown they started playing unannounced sets on London’s South Bank, by the Thames, and the crowds grew to a few hundred people. The name comes from the Alcoholics Anonymous meetings Henry went to with friends who were struggling.",
+      "Their debut album, <i>Human Again</i> (2021), was built from recordings of those riverside sets. <i>Cult Classics</i> followed in 2023, with Fred again.. dropping by to contribute. Radio 1 named them one of its Future Dance Stars that year, and they have had a show on Rinse FM.",
+      "Henry and Fred were housemates, and they have made music together for years, including “Big Hen (Steal My Joy)” and a flip of Brittany Howard’s “Stay High”. They supported him on tour in 2022, and on this tour they open all five nights.",
+    ],
+    start: { label: "Live from the tides, South Bank", id: "5Zh_5l4SgXk" },
+    videos: [
+      { id: "5Zh_5l4SgXk", title: "Live from the tides, South Bank, London", by: "Mixmag", len: "51:43" },
+      { id: "Oz3Z7d07n88", title: "London’s joyful lockdown ravers", by: "Noisey", len: "8:06" },
+      { id: "MvaDebx0WmI", title: "Big Hen (Steal My Joy), with Fred again..", by: "Fred again..", len: "4:02" },
+    ],
+    photos: [
+      { src: "img/joy-1.webp", w: 1200, h: 1200, alt: "JOY (Anonymous) playing Corsica Studios in London, the decks surrounded by the crowd", credit: "Rosie Deane, via Rinse FM" },
+      { src: "img/joy-2.webp", w: 862, h: 485, alt: "People dancing at one of the duo’s riverside sets at night", credit: "JOY (Anonymous) press photo, via Double J" },
+    ],
+    links: [
+      ["Rinse FM shows", "https://www.rinse.fm/shows/joy-anonymous-2"],
+      ["South Bank set", "https://www.youtube.com/watch?v=5Zh_5l4SgXk"],
+    ],
+  },
 ];
 
 window.SOURCES = [
@@ -220,4 +323,12 @@ window.SOURCES = [
   ["Wild City: Lush Lata", "https://www.thewildcity.com/artists/15695-Lush%20Lata"],
   ["Mixmag Asia: Rasa", "https://mixmag.asia/read/mma-radio-bass-queen-rasa-exclusive-mixes"],
   ["Cats Can Dance: KHXDEEJ", "https://catscandance.com/artists/khxdeej"],
+  ["Wikipedia: Fred again..", "https://en.wikipedia.org/wiki/Fred_Again"],
+  ["Mneemo: the Gurugram show", "https://www.mneemo.com/blog/fred-again-delhi-concert-gurgaon-india-tour-2026/"],
+  ["Wild City: Sijya", "https://www.thewildcity.com/artists/19290-Sijya"],
+  ["Bandcamp: Sijya", "https://sijya.bandcamp.com/album/leather-brass"],
+  ["Songwriting Magazine: Sijya", "https://www.songwritingmagazine.co.uk/tips/sijya-six-stages"],
+  ["Rolling Stone India: best Indian albums and EPs of 2025", "https://rollingstoneindia.com/best-indian-albums-eps-2025/"],
+  ["Double J: JOY (Anonymous)", "https://www.abc.net.au/listen/doublej/music-reads/features/joy-anonymous-best-new-music-joy-(human-again)/13532558"],
+  ["Rinse FM: JOY (Anonymous)", "https://www.rinse.fm/shows/joy-anonymous-2"],
 ];
