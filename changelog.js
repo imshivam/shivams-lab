@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.14",
+    date: "2026-12-08",
+    title: "Trumpets and vines",
+    summary: "The Fred again.. in India frame now has the painted poster's trumpets and flower vines.",
+    changes: [
+      "Fred again.. in India 1.2: two trumpets on top of the arch instead of the star, flower vines climbing the sides instead of rope pillars, and a deep ochre background in light mode instead of light blue.",
+    ],
+    why: "Shivam felt the pillars looked odd and the light blue stood out. The trumpets and vines are drawn as detailed illustrations taken from the painted poster.",
+    shots: [],
+  },
+  {
     version: "2.13",
     date: "2026-12-08",
     title: "Fred again.. in India, framed like the poster",

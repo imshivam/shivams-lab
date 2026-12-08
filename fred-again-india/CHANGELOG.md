@@ -2,6 +2,19 @@
 
 Newest first.
 
+## 1.2 — 8 December 2026
+
+**What changed**
+
+- Two trumpets now sit on top of the arch in place of the star, mouthpieces meeting at a marigold in the middle and bells pointing out to the corner roses, like the trumpets at the foot of the painted poster.
+- The rope pillars are gone. Flower vines climb both sides up to the roses instead: leaves, pink and orange roses, rosebuds, small white flowers and tendrils.
+- In light mode the background around the arch is now a deep ochre yellow instead of light blue.
+
+**Why**
+
+- Shivam felt the pillars looked odd and the light blue stood out badly. The painted poster frames its lettering with climbing vines and has trumpets as its signature detail, so the frame now uses those.
+- The vines and trumpets are drawn as SVG illustrations (by tools/make-frame-art.py) rather than built from CSS shapes, so they can carry the painter's detail: keylines, two-tone leaves, highlights and stripes.
+
 ## 1.1 — 8 December 2026
 
 **What changed**

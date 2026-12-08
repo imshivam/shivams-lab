@@ -70,8 +70,8 @@
     --frame-b: #7A3E14;
     --link: #A3161C;
     --edge: #7A3E14;
-    --spandrel: #8FD8F2;
-    --sequin: rgba(255, 255, 255, .45);
+    --spandrel: #E9A11A;
+    --sequin: rgba(255, 246, 214, .4);
     --ring-a: #FFFDF5;
     --ring-b: #7A3E14;
     --ray1: rgba(245, 138, 31, .34);
@@ -141,13 +141,15 @@ i { font-style: italic; }
 
 /* ---------- The board (hero) ----------
    Built from the two tour posters: an arched panel with rays fanning out behind
-   the lettering (painted poster), twisted rope pillars and a sky-blue band
-   (printed poster), roses in the corners, and a star on top of the arch. */
+   the lettering, climbing flower vines up the sides, roses in the corners and
+   two trumpets on top of the arch (painted poster). The vine and trumpets are
+   drawn as SVG by tools/make-frame-art.py. */
 .board {
-  --pillar: clamp(14px, 2.2vw, 24px);
-  --side: calc(var(--pillar) + clamp(14px, 2.6vw, 30px));
+  --vine: clamp(38px, 6.6vw, 80px);
+  --side: calc(var(--vine) + clamp(4px, 1vw, 12px));
+  --rose: clamp(62px, 11vw, 124px);
   --arch: clamp(120px, 25vw, 270px);
-  --top: clamp(18px, 3vw, 34px);
+  --top: clamp(40px, 6.4vw, 74px);
   position: relative;
   margin: max(12px, env(safe-area-inset-top)) auto 0;
   width: min(1080px, calc(100% - 2 * clamp(8px, 2vw, 24px)));
@@ -165,7 +167,7 @@ i { font-style: italic; }
   z-index: 1;
   isolation: isolate;
   border-radius: 50% 50% 8px 8px / var(--arch) var(--arch) 8px 8px;
-  padding: clamp(78px, 13vw, 130px) clamp(14px, 4vw, 56px) clamp(30px, 6vw, 60px);
+  padding: clamp(78px, 13vw, 130px) clamp(10px, 2.4vw, 32px) clamp(30px, 6vw, 60px);
   background: var(--board);
   box-shadow: inset 0 0 0 2px var(--ring-a), inset 0 0 0 7px var(--board), inset 0 0 0 9px var(--ring-b);
   text-align: center;
@@ -183,44 +185,30 @@ i { font-style: italic; }
   mask-image: radial-gradient(ellipse 80% 62% at 50% var(--ray-y), #000 18%, transparent 74%);
   --ray-y: calc(clamp(78px, 13vw, 130px) + .62 * clamp(64px, 17vw, 176px));
 }
-.finial {
-  position: absolute;
-  z-index: 3;
-  left: 50%;
-  top: var(--top);
-  width: clamp(40px, 5.6vw, 62px);
-  height: clamp(40px, 5.6vw, 62px);
-  transform: translate(-50%, -54%);
-  filter: drop-shadow(0 2px 0 rgba(0, 0, 0, .35));
-}
-/* Twisted rope pillars */
-.pillar {
+/* Two trumpets on top of the arch, bells pointing out to the roses */
+.trumpets {
   position: absolute;
   z-index: 2;
-  top: calc(var(--top) + var(--arch) * .72);
-  bottom: clamp(40px, 7vw, 76px);
-  width: var(--pillar);
-  border-radius: 999px;
-  background:
-    linear-gradient(90deg, rgba(0,0,0,.5), rgba(0,0,0,0) 30%, rgba(255,255,255,.4) 47%, rgba(0,0,0,0) 64%, rgba(0,0,0,.5)),
-    repeating-linear-gradient(-58deg, #D3212D 0 7px, #FFFDF5 7px 9.5px, #F2558A 9.5px 12.5px, #D3212D 12.5px 18px);
-}
-.pillar.l { left: calc((var(--side) - var(--pillar)) / 2); }
-.pillar.r { right: calc((var(--side) - var(--pillar)) / 2); }
-.pillar::before,
-.pillar::after {
-  content: "";
-  position: absolute;
   left: 50%;
-  width: calc(var(--pillar) * 1.7);
-  height: calc(var(--pillar) * 1.1);
-  transform: translateX(-50%);
-  border-radius: 50%;
-  background: radial-gradient(circle at 38% 32%, #FFF6C2 0 12%, #F5C518 38%, #B37A08 82%);
-  box-shadow: 0 2px 0 rgba(0, 0, 0, .35);
+  top: var(--top);
+  width: min(74%, 740px);
+  height: auto;
+  transform: translate(-50%, -60%);
+  filter: drop-shadow(0 2px 0 rgba(0, 0, 0, .3));
+  pointer-events: none;
 }
-.pillar::before { top: calc(var(--pillar) * -.8); }
-.pillar::after { bottom: calc(var(--pillar) * -.8); }
+/* Flower vines climbing the sides up to the corner roses */
+.vine {
+  position: absolute;
+  z-index: 2;
+  top: calc(10px + var(--rose) * .6);
+  bottom: 8px;
+  width: var(--vine);
+  background: url(img/vine.svg) center bottom / 100% auto repeat-y;
+  pointer-events: none;
+}
+.vine.l { left: calc((var(--side) - var(--vine)) / 2 + 2px); }
+.vine.r { right: calc((var(--side) - var(--vine)) / 2 + 2px); transform: scaleX(-1); }
 
 /* Roses sit in the corners beside the arch */
 .corner {
@@ -228,7 +216,7 @@ i { font-style: italic; }
   z-index: 3;
   pointer-events: none;
 }
-.corner.tl, .corner.tr { top: 10px; width: clamp(62px, 11vw, 124px); height: clamp(62px, 11vw, 124px); }
+.corner.tl, .corner.tr { top: 10px; width: var(--rose); height: var(--rose); }
 .corner.tl { left: 10px; transform: rotate(-12deg); }
 .corner.tr { right: 10px; transform: rotate(12deg) scaleX(-1); }
 
@@ -312,6 +300,7 @@ i { font-style: italic; }
 }
 .names li:nth-child(odd) .star { --s1: var(--sky); --s2: var(--blue); }
 @media (max-width: 599px) {
+  .trumpets { width: 60%; transform: translate(-50%, -54%); }
   .names { flex-direction: column; gap: 0; }
   .names .star { display: none; }
   .names a { padding: 3px 10px; font-size: 32px; }
