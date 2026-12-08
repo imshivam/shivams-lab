@@ -41,8 +41,10 @@
   }
 
   // ---------- Board names ----------
+  // Two rows of three, like the painted board, with stars between names in a row.
   $(".names").innerHTML = A.map((a, i) =>
-    `<li>${i ? '<svg class="star" aria-hidden="true"><use href="#star"/></svg>' : ""}<a href="#/${a.id}">${a.name}</a></li>`
+    (i === 3 ? '<li class="row-break" aria-hidden="true"></li>' : "") +
+    `<li>${i % 3 ? '<svg class="star" aria-hidden="true"><use href="#star"/></svg>' : ""}<a href="#/${a.id}">${a.name}</a></li>`
   ).join("");
 
   // ---------- Cards ----------
@@ -73,7 +75,7 @@
   $(".sources").innerHTML = window.SOURCES.map(([t, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${t}</a></li>`).join("");
 
   // ---------- Profile ----------
-  const prof = $("#profile");
+  const prof = $("#profile"), home = $("#home");
   let lastFocus = null, current = null;
 
   const tourFor = id => T.filter(s => s.guests.includes(id)).map(s => {
@@ -138,6 +140,14 @@
       </div>`;
   }
 
+  // Run a view transition, but never let it hang: if the page can't paint (a background tab), skip the animation and swap anyway.
+  function morph(swap) {
+    const t = document.startViewTransition(swap), guard = setTimeout(() => t.skipTransition(), 700);
+    t.updateCallbackDone.then(() => clearTimeout(guard), () => clearTimeout(guard));
+    t.ready.catch(() => {});
+    return t;
+  }
+
   function setHeroName(img, on) { if (img) img.style.viewTransitionName = on ? "hero" : ""; }
 
   function open(id) {
@@ -148,19 +158,20 @@
       setHeroName($(`.card img[data-hero="${id}"]`), false);
       renderProfile(a);
       prof.hidden = false;
+      home.inert = true; // keep keyboard and screen readers inside the open profile
       document.body.classList.add("locked");
       prof.scrollTop = 0;
       if (first) setHeroName($(".p-hero img"), true);
       document.title = `${a.name}: Fred again.. in India`;
+      $(".p-close", prof)?.focus({ preventScroll: true });
     };
     if (first) lastFocus = document.activeElement;
     if (first && !reduce && !document.hidden && document.startViewTransition) {
       setHeroName($(`.card img[data-hero="${id}"]`), true);
-      const t = document.startViewTransition(swap), done = () => setHeroName($(".p-hero img"), false);
-      t.ready.catch(() => {}); t.finished.then(done, done);
+      const t = morph(swap), done = () => setHeroName($(".p-hero img"), false);
+      t.finished.then(done, done);
     } else swap();
     current = id;
-    requestAnimationFrame(() => $(".p-close", prof)?.focus({ preventScroll: true }));
   }
 
   function close() {
@@ -170,19 +181,20 @@
       setHeroName($(".p-hero img"), false);
       prof.hidden = true;
       prof.innerHTML = "";
+      home.inert = false;
       document.body.classList.remove("locked");
       document.title = "Fred again.. in India: the special guests";
       const card = $(`.card img[data-hero="${id}"]`);
       if (card) { card.closest(".card").scrollIntoView({ block: "center" }); setHeroName(card, true); }
+      // Focus goes back to the card that opened the profile, once the page behind is usable again.
+      ($(`.card a[href="#/${id}"]`) || lastFocus)?.focus?.({ preventScroll: true });
     };
     if (!reduce && !document.hidden && document.startViewTransition) {
       setHeroName($(".p-hero img"), true);
-      const t = document.startViewTransition(swap), done = () => setHeroName($(`.card img[data-hero="${id}"]`), false);
-      t.ready.catch(() => {}); t.finished.then(done, done);
+      const t = morph(swap), done = () => setHeroName($(`.card img[data-hero="${id}"]`), false);
+      t.finished.then(done, done);
     } else swap();
     current = null;
-    const back = id && $(`.card a[href="#/${id}"]`);
-    (back || lastFocus)?.focus?.({ preventScroll: true });
   }
 
   // How many profile steps since the home page, so "All guests" can go back instead of piling up history.

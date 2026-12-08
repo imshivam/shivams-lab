@@ -22,7 +22,7 @@ window.PROJECTS = [
     ],
     made: "December 2026",
     updated: "2026-12-08",
-    version: "1.0",
+    version: "1.1",
     stack: "HTML, CSS, JavaScript",
     where: "~/Documents/fred-again-india",
     icon: "fredAgainIndia",

@@ -2,6 +2,18 @@
 
 window.VERSIONS = [
   {
+    version: "2.13",
+    date: "2026-12-08",
+    title: "Fred again.. in India, framed like the poster",
+    summary: "The top of the Fred again.. in India page now looks like the tour poster, plus a few fixes.",
+    changes: [
+      "Fred again.. in India 1.1: an arched frame with sun rays, rope pillars, a gold star and roses at the top of the page, and the guest names in two rows of three.",
+      "Sharing the page now shows the poster as a preview, and keyboard focus behaves properly around the artist profiles.",
+    ],
+    why: "Shivam wanted the top of the page to feel more like Painter Kafeel's poster without changing the rest. The review pass found the share preview and focus problems.",
+    shots: [],
+  },
+  {
     version: "2.12",
     date: "2026-12-08",
     title: "Fred again.. in India",

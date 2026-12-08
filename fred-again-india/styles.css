@@ -31,6 +31,13 @@
   --frame-a: var(--pink);
   --frame-b: var(--green);
   --link: #FFD84D;
+  --edge: var(--pink);
+  --spandrel: #0c1f15;
+  --sequin: rgba(255, 253, 245, .10);
+  --ring-a: var(--pink);
+  --ring-b: var(--green);
+  --ray1: rgba(124, 91, 201, .32);
+  --ray2: rgba(31, 157, 76, .28);
 
   --slab: "Alfa Slab One", "Rockwell", Georgia, serif;
   --deva: "Yatra One", "Alfa Slab One", serif;
@@ -62,6 +69,13 @@
     --frame-a: var(--sky);
     --frame-b: #7A3E14;
     --link: #A3161C;
+    --edge: #7A3E14;
+    --spandrel: #8FD8F2;
+    --sequin: rgba(255, 255, 255, .45);
+    --ring-a: #FFFDF5;
+    --ring-b: #7A3E14;
+    --ray1: rgba(245, 138, 31, .34);
+    --ray2: rgba(226, 38, 43, .16);
     color-scheme: light;
   }
 }
@@ -125,42 +139,98 @@ i { font-style: italic; }
   background-clip: text;
 }
 
-/* ---------- The board (hero) ---------- */
+/* ---------- The board (hero) ----------
+   Built from the two tour posters: an arched panel with rays fanning out behind
+   the lettering (painted poster), twisted rope pillars and a sky-blue band
+   (printed poster), roses in the corners, and a star on top of the arch. */
 .board {
+  --pillar: clamp(14px, 2.2vw, 24px);
+  --side: calc(var(--pillar) + clamp(14px, 2.6vw, 30px));
+  --arch: clamp(120px, 25vw, 270px);
+  --top: clamp(18px, 3vw, 34px);
   position: relative;
   margin: max(12px, env(safe-area-inset-top)) auto 0;
   width: min(1080px, calc(100% - 2 * clamp(8px, 2vw, 24px)));
-  padding: 30px;
+  padding: var(--top) var(--side) clamp(16px, 2.6vw, 30px);
   background:
-    url("img/vine-h.svg") left top / 64px 32px repeat-x,
-    url("img/vine-h.svg") left bottom / 64px 32px repeat-x,
-    url("img/vine-v.svg") left top / 32px 64px repeat-y,
-    url("img/vine-v.svg") right top / 32px 64px repeat-y,
-    var(--board);
-  border: 3px solid var(--frame-a);
-  outline: 3px solid var(--frame-b);
-  outline-offset: -9px;
-  border-radius: 6px;
+    radial-gradient(circle, var(--sequin) 1.3px, transparent 1.8px) 0 0 / 16px 16px,
+    radial-gradient(circle, var(--sequin) 1.3px, transparent 1.8px) 8px 8px / 16px 16px,
+    var(--spandrel);
+  border: 3px solid var(--edge);
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 5px var(--spandrel), inset 0 0 0 7px var(--ring-b);
 }
 .board-inner {
   position: relative;
-  border: 2px solid var(--frame-a);
-  border-radius: 3px;
-  padding: clamp(34px, 7vw, 72px) clamp(14px, 4vw, 56px) clamp(30px, 6vw, 60px);
+  z-index: 1;
+  isolation: isolate;
+  border-radius: 50% 50% 8px 8px / var(--arch) var(--arch) 8px 8px;
+  padding: clamp(78px, 13vw, 130px) clamp(14px, 4vw, 56px) clamp(30px, 6vw, 60px);
   background: var(--board);
+  box-shadow: inset 0 0 0 2px var(--ring-a), inset 0 0 0 7px var(--board), inset 0 0 0 9px var(--ring-b);
   text-align: center;
 }
-.corner {
+/* Rays fanning out from behind "again" */
+.board-inner::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  z-index: -1;
+  border-radius: 50% 50% 4px 4px / calc(var(--arch) - 9px) calc(var(--arch) - 9px) 4px 4px;
+  background: repeating-conic-gradient(from -90deg at 50% var(--ray-y),
+    var(--ray1) 0deg 5deg, transparent 5deg 10deg, var(--ray2) 10deg 15deg, transparent 15deg 20deg);
+  -webkit-mask-image: radial-gradient(ellipse 80% 62% at 50% var(--ray-y), #000 18%, transparent 74%);
+  mask-image: radial-gradient(ellipse 80% 62% at 50% var(--ray-y), #000 18%, transparent 74%);
+  --ray-y: calc(clamp(78px, 13vw, 130px) + .62 * clamp(64px, 17vw, 176px));
+}
+.finial {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  top: var(--top);
+  width: clamp(40px, 5.6vw, 62px);
+  height: clamp(40px, 5.6vw, 62px);
+  transform: translate(-50%, -54%);
+  filter: drop-shadow(0 2px 0 rgba(0, 0, 0, .35));
+}
+/* Twisted rope pillars */
+.pillar {
   position: absolute;
   z-index: 2;
-  width: clamp(52px, 9vw, 92px);
-  height: clamp(52px, 9vw, 92px);
+  top: calc(var(--top) + var(--arch) * .72);
+  bottom: clamp(40px, 7vw, 76px);
+  width: var(--pillar);
+  border-radius: 999px;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.5), rgba(0,0,0,0) 30%, rgba(255,255,255,.4) 47%, rgba(0,0,0,0) 64%, rgba(0,0,0,.5)),
+    repeating-linear-gradient(-58deg, #D3212D 0 7px, #FFFDF5 7px 9.5px, #F2558A 9.5px 12.5px, #D3212D 12.5px 18px);
+}
+.pillar.l { left: calc((var(--side) - var(--pillar)) / 2); }
+.pillar.r { right: calc((var(--side) - var(--pillar)) / 2); }
+.pillar::before,
+.pillar::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: calc(var(--pillar) * 1.7);
+  height: calc(var(--pillar) * 1.1);
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 32%, #FFF6C2 0 12%, #F5C518 38%, #B37A08 82%);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .35);
+}
+.pillar::before { top: calc(var(--pillar) * -.8); }
+.pillar::after { bottom: calc(var(--pillar) * -.8); }
+
+/* Roses sit in the corners beside the arch */
+.corner {
+  position: absolute;
+  z-index: 3;
   pointer-events: none;
 }
-.corner.tl { top: -14px; left: -14px; transform: rotate(-20deg); }
-.corner.tr { top: -14px; right: -14px; transform: rotate(20deg) scaleX(-1); }
-.corner.bl { bottom: -14px; left: -14px; transform: rotate(200deg) scaleX(-1); }
-.corner.br { bottom: -14px; right: -14px; transform: rotate(160deg); }
+.corner.tl, .corner.tr { top: 10px; width: clamp(62px, 11vw, 124px); height: clamp(62px, 11vw, 124px); }
+.corner.tl { left: 10px; transform: rotate(-12deg); }
+.corner.tr { right: 10px; transform: rotate(12deg) scaleX(-1); }
 
 .again {
   margin: 0;
@@ -168,7 +238,7 @@ i { font-style: italic; }
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: clamp(64px, 19vw, 176px);
+  font-size: clamp(64px, 17vw, 176px);
   line-height: 1;
 }
 .again-word { --a: var(--red); --b: var(--blue); }
@@ -220,10 +290,11 @@ i { font-style: italic; }
   gap: 2px 0;
 }
 .names li { display: flex; align-items: center; }
+.names .row-break { flex-basis: 100%; height: 0; }
 .names a {
   display: inline-block;
   padding: 6px 10px;
-  font: 600 clamp(28px, 6.4vw, 56px)/1.1 var(--sign);
+  font: 600 clamp(28px, 5.2vw, 52px)/1.1 var(--sign);
   text-transform: uppercase;
   letter-spacing: .03em;
   text-decoration: none;
@@ -239,9 +310,8 @@ i { font-style: italic; }
   height: clamp(18px, 3vw, 28px);
   flex: none;
 }
-.names li:nth-child(even) .star { --s1: var(--sky); --s2: var(--blue); }
+.names li:nth-child(odd) .star { --s1: var(--sky); --s2: var(--blue); }
 @media (max-width: 599px) {
-  .board { padding: 22px; background-size: 44px 22px, 44px 22px, 22px 44px, 22px 44px, auto; outline-offset: -7px; }
   .names { flex-direction: column; gap: 0; }
   .names .star { display: none; }
   .names a { padding: 3px 10px; font-size: 32px; }

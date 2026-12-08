@@ -2,6 +2,22 @@
 
 Newest first.
 
+## 1.1 — 8 December 2026
+
+**What changed**
+
+- The top of the page is now framed like the tour poster: an arched panel with sun rays behind "again", twisted red-and-white rope pillars with gold knobs, a gold star on the arch and roses in the corners, set on a dotted green (dark) or sky-blue (light) background.
+- The guest names sit in two rows of three on wider screens, like the painted board.
+- Sharing the link now shows the poster as a preview (the image and page address were relative before, so most apps showed nothing).
+- While a profile is open, the page behind it can't be reached with the keyboard or a screen reader, and focus goes back to the artist's card when you close it.
+- Opening or closing a profile can no longer get stuck when the browser tab is in the background.
+- Removed the old vine border images.
+
+**Why**
+
+- Shivam asked for the top frame and background to feel more like the Fred again.. poster without changing the rest. The poster's arch, rope columns, rays and roses are what make it read as Painter Kafeel's work, so the frame is built from those.
+- The review found the share preview, keyboard focus and stuck-transition problems, so they were fixed in the same pass.
+
 ## 1.0 — 8 December 2026
 
 **What changed**
