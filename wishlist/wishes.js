@@ -7,7 +7,7 @@
 // gone (optional): true when the shop no longer sells it at this link. The tile then says so and isn't a link.
 // photoFrom (optional): another shop's page for the same product, used only for the photo when the main shop blocks automated visits.
 
-window.WISHES_UPDATED = "2026-10-18";
+window.WISHES_UPDATED = "2026-12-08";
 
 window.WISHES = [
   // Clothing
@@ -20,6 +20,7 @@ window.WISHES = [
   { id: "universal-works-gower", cat: "clothing", brand: "Universal Works", name: "Black Not Shearling Gower Jacket", price: "£335", url: "https://universalworks.com/products/universal-works-gower-jacket-in-black-not-shearling?country=GB", gone: true },
   { id: "hackett-velospeed", cat: "clothing", brand: "Hackett", name: "Velospeed Jacket", note: "The exact one I saved has gone from Hackett’s site, so this links to the Velospeed range. Size XS.", price: "£490", url: "https://www.hackett.com/uk/en_gb/men/b/velospeed/" },
   { id: "zara-blue-jumper", cat: "clothing", brand: "Zara", name: "Blue wool blend jumper", price: "£49.99", url: "https://www.zara.com/uk/en/regular-fit-wool-blend-jumper-p02632306.html?v1=479751243", gone: true },
+  { id: "muji-flannel-pyjamas", cat: "clothing", brand: "MUJI", name: "Organic Cotton Flannel Pyjama Set", note: "Dark Navy Check, size XS.", price: "£31.45", was: "£44.95", url: "https://uk.muji.eu/products/Mens-Organic-Cotton-Flannel-Pyjama-Set-P-FB0ZD-F-000000?sku=4550723608565" },
 
   // Footwear
   { id: "vivobarefoot-primus-lite-iv", cat: "footwear", brand: "Vivobarefoot", name: "Primus Lite IV", note: "For running and training.", price: "£110", url: "https://www.vivobarefoot.com/uk/primus-lite-iv-mens?colour=Mineral", photoFrom: "https://www.rdrc.sg/products/vivobarefoot-primus-lite-iv-mineral-mens" },
@@ -32,6 +33,7 @@ window.WISHES = [
   { id: "dji-mini-5-pro", cat: "gadget", brand: "DJI", name: "DJI Mini 5 Pro", note: "The full combo with the smart remote. £1,129 with a 256 GB SD card and the 2-year care plan.", price: "£979", url: "https://www.dji.com/uk/mini-5-pro", image: "https://www-cdn.djiits.com/cms/uploads/3462d29fa23cf5d29fce9171fb2b6b9d@374*374.png" },
   { id: "ray-ban-meta", cat: "gadget", brand: "Ray-Ban Meta", name: "Ray-Ban Meta glasses", price: "£400+", url: "https://www.ray-ban.com/uk/ray-ban-meta-ai-glasses", photoFrom: "https://business.currys.co.uk/catalogue/cameras-smart-tech/smart-tech/smart-toys-and-gadgets/ray-ban-meta-meta-wayfarer-gen-2-glasses-shiny-black-with-green-lenses/N740821W" },
   { id: "lumie-sad-lamp", cat: "gadget", brand: "Lumie", name: "Task SAD lamp, golden yellow", price: "£279", url: "https://www.lumie.com/products/task-golden-yellow" },
+  { id: "positive-grid-spark-go", cat: "gadget", brand: "Positive Grid", name: "Spark GO", note: "A pocket guitar amp that doubles as a Bluetooth speaker.", price: "£95", url: "https://www.positivegrid.com/uk/products/spark-go" },
   { id: "vinyl-player", cat: "gadget", name: "A really good vinyl player", note: "Top quality. One with a speaker is great, or Bluetooth to a Sonos is enough." },
 
   // Home
