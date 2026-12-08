@@ -121,6 +121,14 @@ window.WISH_IMAGES = {
     "src": "img/moss-wool-parka.jpg",
     "w": 750
   },
+  "muji-flannel-pyjamas": {
+    "bg": "#e8e7e7",
+    "h": 1200,
+    "plain": true,
+    "small": "img/muji-flannel-pyjamas-s.jpg",
+    "src": "img/muji-flannel-pyjamas.jpg",
+    "w": 1200
+  },
   "ninja-crispi-pro": {
     "bg": "#f6f6f6",
     "h": 1200,
@@ -136,6 +144,14 @@ window.WISH_IMAGES = {
     "small": "img/onitsuka-tiger-s.jpg",
     "src": "img/onitsuka-tiger.jpg",
     "w": 1200
+  },
+  "positive-grid-spark-go": {
+    "bg": "#f6f6f6",
+    "h": 800,
+    "plain": true,
+    "small": "img/positive-grid-spark-go-s.jpg",
+    "src": "img/positive-grid-spark-go.jpg",
+    "w": 800
   },
   "ray-ban-meta": {
     "bg": "#f8f8f8",
