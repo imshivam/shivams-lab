@@ -1,9 +1,35 @@
 // Everything in the Lab. To add a project, copy one entry, change it, and keep the list newest first.
 // kind: "app" | "web" | "artifact". icon: a key in ICONS (icons.js). shot: optional image in assets/shots.
 
-window.LAB_UPDATED = "2026-12-06";
+window.LAB_UPDATED = "2026-12-08";
 
 window.PROJECTS = [
+  {
+    id: "fred-again-india",
+    tint: ["#F5C518", "#F2558A"],
+    tintDark: ["#1A1408", "#2A0E1A"],
+    name: "Fred again.. in India",
+    kind: "web",
+    platform: "Web page",
+    tagline: "Meet the six Indian artists who opened Fred again..'s first India tour.",
+    about:
+      "A page for the special guests on Fred again..'s December 2026 India tour: Baalti, Kampai, KHXDEEJ, Lush Lata, Parimal Shais and Rasa. Each has a profile with real photos, their story, the nights they played and sets you can watch on the page. It is drawn in the tour's own art direction, Painter Kafeel's hand-painted truck-art lettering.",
+    highlights: [
+      "A profile for each artist, with photos, sets and links",
+      "The back-to-back session with Fred again.., playable on the page",
+      "Tour nights marked played, tonight or coming up",
+      "Hand-painted look: 3D block letters, roses and stars",
+    ],
+    made: "December 2026",
+    updated: "2026-12-08",
+    version: "1.0",
+    stack: "HTML, CSS, JavaScript",
+    where: "~/Documents/fred-again-india",
+    icon: "fredAgainIndia",
+    links: [
+      { label: "Open Page", url: "https://imshivam.github.io/shivams-lab/fred-again-india/", primary: true },
+    ],
+  },
   {
     id: "event-preview",
     tint: ["#F5D0FE", "#A78BFA"],

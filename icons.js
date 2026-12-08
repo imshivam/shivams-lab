@@ -22,6 +22,14 @@
     `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
 
   const ICONS = {
+    fredAgainIndia: (u) => `
+      <rect width="100" height="100" fill="#0B0A08"/>
+      <rect x="9" y="9" width="82" height="82" rx="6" fill="none" stroke="#F2558A" stroke-width="3"/>
+      <rect x="15" y="15" width="70" height="70" rx="3" fill="none" stroke="#1F9D4C" stroke-width="2"/>
+      <g transform="translate(22 21) scale(.56)">
+        <g fill="#F5C518"><path d="M50 52L50 4L61.8 35.8Z"/><path d="M50 52L95.7 37.2L69 58.2Z"/><path d="M50 52L78.2 90.8L50 72Z"/><path d="M50 52L21.8 90.8L31 58.2Z"/><path d="M50 52L4.3 37.2L38.2 35.8Z"/></g>
+        <g fill="#D9861A"><path d="M50 52L61.8 35.8L95.7 37.2Z"/><path d="M50 52L69 58.2L78.2 90.8Z"/><path d="M50 52L50 72L21.8 90.8Z"/><path d="M50 52L31 58.2L4.3 37.2Z"/><path d="M50 52L38.2 35.8L50 4Z"/></g>
+      </g>`,
     eventPreview: (u) => `
       <defs>${lg(u + "b", "#7C3AED", "#2A1240", 1, 1)}${lg(u + "t", "#F5D0FE", "#FBCFE8", 1, 1)}</defs>
       <rect width="100" height="100" fill="url(#${u}b)"/>

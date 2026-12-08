@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.12",
+    date: "2026-12-08",
+    title: "Fred again.. in India",
+    summary: "A new page about the six Indian artists who opened Fred again..'s India tour.",
+    changes: [
+      "Added Fred again.. in India: a profile for each special guest, with real photos, their story, the nights they played and sets that play on the page.",
+    ],
+    why: "Shivam wanted to know the artists playing with Fred again.. on his first India tour, in the tour's hand-painted art direction.",
+    shots: [],
+  },
+  {
     version: "2.11",
     date: "2026-12-06",
     title: "Event preview",
