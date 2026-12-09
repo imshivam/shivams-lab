@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:55+00:00",
+ "updated": "2026-12-09T19:08+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-25",
@@ -47,6 +47,12 @@
      "venue": "Brixton Picturehouse",
      "times": [
       "2026-12-19T12:00"
+     ]
+    },
+    {
+     "venue": "Bromley Vue",
+     "times": [
+      "2026-12-17T08:55"
      ]
     },
     {
@@ -101,6 +107,7 @@
       "2026-12-16T10:15",
       "2026-12-16T17:00",
       "2026-12-17T17:15",
+      "2026-12-20T07:50",
       "2026-12-20T11:30",
       "2026-12-22T21:00"
      ]
@@ -130,6 +137,12 @@
      ]
     },
     {
+     "venue": "Finchley North Vue",
+     "times": [
+      "2026-12-17T11:45"
+     ]
+    },
+    {
      "venue": "Finsbury Picturehouse",
      "times": [
       "2026-12-20T18:15",
@@ -141,6 +154,8 @@
     {
      "venue": "Fulham Broadway Vue",
      "times": [
+      "2026-12-16T12:15",
+      "2026-12-17T12:15",
       "2026-12-17T13:40"
      ]
     },
@@ -254,6 +269,12 @@
      ]
     },
     {
+     "venue": "Piccadilly Circus Vue",
+     "times": [
+      "2026-12-17T13:00"
+     ]
+    },
+    {
      "venue": "Richmond Odeon",
      "times": [
       "2026-12-16T16:45",
@@ -276,10 +297,22 @@
      ]
     },
     {
+     "venue": "Shepherds Bush Westfield Vue",
+     "times": [
+      "2026-12-17T20:25"
+     ]
+    },
+    {
      "venue": "South Woodford Odeon",
      "times": [
       "2026-12-20T09:30",
       "2026-12-27T19:30"
+     ]
+    },
+    {
+     "venue": "Staines Vue",
+     "times": [
+      "2026-12-17T15:10"
      ]
     },
     {
@@ -338,6 +371,7 @@
     {
      "venue": "Watford Vue",
      "times": [
+      "2026-12-16T08:15",
       "2026-12-16T08:45",
       "2026-12-17T21:45"
      ]
@@ -354,6 +388,12 @@
      "times": [
       "2026-12-16T16:40",
       "2026-12-18T14:40"
+     ]
+    },
+    {
+     "venue": "White City Electric",
+     "times": [
+      "2026-12-29T12:00"
      ]
     },
     {
@@ -377,10 +417,17 @@
       "2026-12-17T18:00",
       "2026-12-18T15:40"
      ]
+    },
+    {
+     "venue": "Wood Green Vue",
+     "times": [
+      "2026-12-16T16:10",
+      "2026-12-17T18:40"
+     ]
     }
    ],
    "title": "Avengers: Doomsday",
-   "image": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
    "tmdb": 1003596,
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
    "released": "2026-12-16",
@@ -405,6 +452,14 @@
      "venue": "Acton Odeon",
      "times": [
       "2026-12-20T20:50"
+     ]
+    },
+    {
+     "venue": "Barbican Centre Barbican",
+     "times": [
+      "2026-12-19T11:15",
+      "2026-12-21T11:15",
+      "2026-12-28T12:15"
      ]
     },
     {
@@ -548,6 +603,12 @@
      ]
     },
     {
+     "venue": "Victoria Curzon",
+     "times": [
+      "2026-12-22T14:15"
+     ]
+    },
+    {
      "venue": "Wandsworth Cineworld",
      "times": [
       "2026-12-21T14:30"
@@ -566,6 +627,12 @@
      "venue": "Watford Cineworld",
      "times": [
       "2026-12-21T14:40"
+     ]
+    },
+    {
+     "venue": "White City Electric",
+     "times": [
+      "2026-12-22T14:00"
      ]
     },
     {
@@ -605,12 +672,6 @@
      ]
     },
     {
-     "venue": "Borehamwood Reel",
-     "times": [
-      "2026-12-08T16:50"
-     ]
-    },
-    {
      "venue": "Clapham Picturehouse",
      "times": [
       "2026-12-13T10:45"
@@ -631,7 +692,6 @@
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2026-12-08T17:00",
       "2026-12-13T13:40"
      ]
     },
@@ -644,7 +704,14 @@
     {
      "venue": "Finchley North Vue",
      "times": [
-      "2026-12-09T16:45"
+      "2026-12-09T16:45",
+      "2026-12-16T10:00"
+     ]
+    },
+    {
+     "venue": "Finchley Road O2 Vue",
+     "times": [
+      "2026-12-16T12:05"
      ]
     },
     {
@@ -703,6 +770,12 @@
      ]
     },
     {
+     "venue": "Shepherds Bush Westfield Vue",
+     "times": [
+      "2026-12-16T12:30"
+     ]
+    },
+    {
      "venue": "South Woodford Odeon",
      "times": [
       "2026-12-15T14:10"
@@ -711,6 +784,7 @@
     {
      "venue": "Staines Vue",
      "times": [
+      "2026-12-16T06:20",
       "2026-12-16T11:10"
      ]
     },
@@ -756,12 +830,6 @@
      "venue": "Wimbledon Odeon",
      "times": [
       "2026-12-13T13:00"
-     ]
-    },
-    {
-     "venue": "Wood Green Vue",
-     "times": [
-      "2026-12-09T12:15"
      ]
     }
    ],
@@ -816,6 +884,13 @@
      ]
     },
     {
+     "venue": "Bromley Vue",
+     "times": [
+      "2026-12-12T17:50",
+      "2026-12-15T19:30"
+     ]
+    },
+    {
      "venue": "Clapham Picturehouse",
      "times": [
       "2026-12-17T11:00"
@@ -848,8 +923,23 @@
      ]
     },
     {
+     "venue": "Finchley North Vue",
+     "times": [
+      "2026-12-12T12:10",
+      "2026-12-15T14:15"
+     ]
+    },
+    {
+     "venue": "Finchley Road O2 Vue",
+     "times": [
+      "2026-12-12T13:20",
+      "2026-12-15T16:40"
+     ]
+    },
+    {
      "venue": "Fulham Broadway Vue",
      "times": [
+      "2026-12-12T13:10",
       "2026-12-12T15:00",
       "2026-12-15T15:45"
      ]
@@ -863,7 +953,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-08T16:10",
       "2026-12-09T15:00",
       "2026-12-10T10:30",
       "2026-12-12T13:30",
@@ -895,16 +984,16 @@
      ]
     },
     {
-     "venue": "Piccadilly Circus Vue",
+     "venue": "Putney Odeon",
      "times": [
-      "2026-12-08T16:20"
+      "2026-12-15T16:00"
      ]
     },
     {
-     "venue": "Putney Odeon",
+     "venue": "Shepherds Bush Westfield Vue",
      "times": [
-      "2026-12-09T12:30",
-      "2026-12-15T16:00"
+      "2026-12-12T10:15",
+      "2026-12-15T17:50"
      ]
     },
     {
@@ -923,7 +1012,9 @@
     {
      "venue": "Staines Vue",
      "times": [
-      "2026-12-15T14:15"
+      "2026-12-12T10:35",
+      "2026-12-15T14:15",
+      "2026-12-15T17:15"
      ]
     },
     {
@@ -968,6 +1059,13 @@
      ]
     },
     {
+     "venue": "Watford Vue",
+     "times": [
+      "2026-12-12T15:55",
+      "2026-12-15T17:20"
+     ]
+    },
+    {
      "venue": "West End Odeon",
      "times": [
       "2026-12-09T16:00",
@@ -986,6 +1084,12 @@
      "times": [
       "2026-12-10T19:00",
       "2026-12-13T20:00"
+     ]
+    },
+    {
+     "venue": "Wood Green Vue",
+     "times": [
+      "2026-12-15T17:00"
      ]
     }
    ],
@@ -1019,33 +1123,9 @@
      ]
     },
     {
-     "venue": "Bromley Vue",
-     "times": [
-      "2026-12-09T14:15"
-     ]
-    },
-    {
-     "venue": "Croydon Valley Park Leisure Vue",
-     "times": [
-      "2026-12-09T13:20"
-     ]
-    },
-    {
-     "venue": "Eltham Vue",
-     "times": [
-      "2026-12-09T13:15"
-     ]
-    },
-    {
      "venue": "Finchley Road O2 Vue",
      "times": [
-      "2026-12-09T12:05"
-     ]
-    },
-    {
-     "venue": "Fulham Broadway Vue",
-     "times": [
-      "2026-12-09T14:15"
+      "2026-12-14T19:15"
      ]
     },
     {
@@ -1057,7 +1137,6 @@
     {
      "venue": "Harrow Vue",
      "times": [
-      "2026-12-09T11:55",
       "2026-12-14T18:10"
      ]
     },
@@ -1065,12 +1144,6 @@
      "venue": "Islington Odeon",
      "times": [
       "2026-12-13T15:20"
-     ]
-    },
-    {
-     "venue": "Islington Vue",
-     "times": [
-      "2026-12-08T15:15"
      ]
     },
     {
@@ -1092,6 +1165,13 @@
      ]
     },
     {
+     "venue": "Piccadilly Circus Vue",
+     "times": [
+      "2026-12-15T17:50",
+      "2026-12-16T13:20"
+     ]
+    },
+    {
      "venue": "Richmond Odeon",
      "times": [
       "2026-12-13T20:30"
@@ -1100,25 +1180,12 @@
     {
      "venue": "Shepherds Bush Westfield Vue",
      "times": [
-      "2026-12-09T12:25"
-     ]
-    },
-    {
-     "venue": "South Woodford Odeon",
-     "times": [
-      "2026-12-08T15:10"
-     ]
-    },
-    {
-     "venue": "Staines Vue",
-     "times": [
-      "2026-12-08T18:15"
+      "2026-12-14T19:45"
      ]
     },
     {
      "venue": "Stratford Westfield Vue",
      "times": [
-      "2026-12-09T12:25",
       "2026-12-14T19:30"
      ]
     },
@@ -1151,7 +1218,8 @@
     {
      "venue": "Watford Vue",
      "times": [
-      "2026-12-09T14:55"
+      "2026-12-09T14:55",
+      "2026-12-17T16:35"
      ]
     }
    ],
@@ -1299,12 +1367,6 @@
    "blurb": "Comedy. Stranded in a shopping mall, Santa and his wife take on a ruthless gangster",
    "shows": [
     {
-     "venue": "Barnet Everyman",
-     "times": [
-      "2026-12-08T17:15"
-     ]
-    },
-    {
      "venue": "Bluewater Showcase",
      "times": [
       "2026-12-09T19:30"
@@ -1377,12 +1439,6 @@
      ]
     },
     {
-     "venue": "Leicester Square Odeon",
-     "times": [
-      "2026-12-08T20:30"
-     ]
-    },
-    {
      "venue": "Leicester Square Vue",
      "times": [
       "2026-12-10T20:45"
@@ -1421,9 +1477,9 @@
     {
      "venue": "Walthamstow Forest Cinema",
      "times": [
-      "2026-12-08T17:25",
       "2026-12-10T17:30",
-      "2026-12-11T14:50"
+      "2026-12-11T14:50",
+      "2026-12-15T17:30"
      ]
     },
     {
@@ -1551,20 +1607,18 @@
     {
      "venue": "Bromley Vue",
      "times": [
-      "2026-12-08T16:45"
+      "2026-12-13T12:40"
      ]
     },
     {
      "venue": "Croydon Valley Park Leisure Vue",
      "times": [
-      "2026-12-08T16:55",
       "2026-12-13T12:05"
      ]
     },
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2026-12-09T11:30",
       "2026-12-10T17:00",
       "2026-12-12T13:15"
      ]
@@ -1573,12 +1627,6 @@
      "venue": "Edmonton Lee Valley Odeon",
      "times": [
       "2026-12-13T11:00"
-     ]
-    },
-    {
-     "venue": "Eltham Vue",
-     "times": [
-      "2026-12-08T16:30"
      ]
     },
     {
@@ -1594,15 +1642,20 @@
      ]
     },
     {
+     "venue": "Finchley North Vue",
+     "times": [
+      "2026-12-13T13:40"
+     ]
+    },
+    {
      "venue": "Finchley Road O2 Vue",
      "times": [
-      "2026-12-08T18:45"
+      "2026-12-13T14:40"
      ]
     },
     {
      "venue": "Fulham Broadway Vue",
      "times": [
-      "2026-12-08T20:10",
       "2026-12-13T13:15"
      ]
     },
@@ -1621,7 +1674,6 @@
     {
      "venue": "Harrow Vue",
      "times": [
-      "2026-12-08T16:35",
       "2026-12-13T12:10"
      ]
     },
@@ -1638,12 +1690,6 @@
       "2026-12-09T18:00",
       "2026-12-13T12:30",
       "2026-12-14T17:50"
-     ]
-    },
-    {
-     "venue": "Hounslow Cineworld",
-     "times": [
-      "2026-12-09T14:20"
      ]
     },
     {
@@ -1671,9 +1717,9 @@
      ]
     },
     {
-     "venue": "Leicester Square Vue",
+     "venue": "Piccadilly Circus Vue",
      "times": [
-      "2026-12-08T16:50"
+      "2026-12-13T11:50"
      ]
     },
     {
@@ -1685,14 +1731,13 @@
     {
      "venue": "Ruislip Cineworld",
      "times": [
-      "2026-12-09T14:20",
       "2026-12-10T14:20"
      ]
     },
     {
      "venue": "Shepherds Bush Westfield Vue",
      "times": [
-      "2026-12-08T19:30"
+      "2026-12-13T11:05"
      ]
     },
     {
@@ -1706,13 +1751,13 @@
      "venue": "Staines Vue",
      "times": [
       "2026-12-09T16:30",
+      "2026-12-13T10:10",
       "2026-12-13T11:35"
      ]
     },
     {
      "venue": "Stratford Westfield Vue",
      "times": [
-      "2026-12-08T15:50",
       "2026-12-13T13:35"
      ]
     },
@@ -1744,6 +1789,12 @@
      ]
     },
     {
+     "venue": "Victoria Curzon",
+     "times": [
+      "2026-12-22T14:45"
+     ]
+    },
+    {
      "venue": "Wandsworth Cineworld",
      "times": [
       "2026-12-10T17:00"
@@ -1752,7 +1803,7 @@
     {
      "venue": "Watford Vue",
      "times": [
-      "2026-12-08T19:30"
+      "2026-12-13T11:20"
      ]
     },
     {
@@ -1770,12 +1821,12 @@
     {
      "venue": "Wood Green Vue",
      "times": [
-      "2026-12-08T17:00"
+      "2026-12-13T12:15"
      ]
     }
    ],
    "title": "The Cat in the Hat",
-   "image": "https://image.tmdb.org/t/p/w1280/tqaEZxmZyzvN0bPXHRKmJHxXVVe.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
    "tmdb": 1117898,
    "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
    "released": "2026-10-31",
@@ -1805,7 +1856,6 @@
     {
      "venue": "Bluewater Showcase",
      "times": [
-      "2026-12-08T16:10",
       "2026-12-11T15:40",
       "2026-12-14T18:35"
      ]
@@ -1814,12 +1864,6 @@
      "venue": "Clapham Picturehouse",
      "times": [
       "2026-12-10T17:30"
-     ]
-    },
-    {
-     "venue": "Dulwich Picturehouse",
-     "times": [
-      "2026-12-09T11:00"
      ]
     },
     {
@@ -1843,12 +1887,6 @@
      ]
     },
     {
-     "venue": "Islington Odeon",
-     "times": [
-      "2026-12-08T20:20"
-     ]
-    },
-    {
      "venue": "Kingston Odeon",
      "times": [
       "2026-12-15T17:50"
@@ -1859,12 +1897,6 @@
      "times": [
       "2026-12-09T17:30",
       "2026-12-14T20:30"
-     ]
-    },
-    {
-     "venue": "Piccadilly Circus Vue",
-     "times": [
-      "2026-12-09T12:25"
      ]
     },
     {
@@ -1896,12 +1928,6 @@
      "venue": "Sutton Surrey Omniplex",
      "times": [
       "2026-12-14T16:20"
-     ]
-    },
-    {
-     "venue": "Swiss Cottage Odeon",
-     "times": [
-      "2026-12-08T18:00"
      ]
     },
     {
@@ -1940,21 +1966,15 @@
      ]
     },
     {
-     "venue": "Ealing Picturehouse",
-     "times": [
-      "2026-12-08T19:00"
-     ]
-    },
-    {
      "venue": "Barbican Centre Barbican",
      "times": [
-      "2026-12-10T20:15"
+      "2026-12-10T20:15",
+      "2026-12-14T17:25"
      ]
     },
     {
      "venue": "Crouch End Arthouse",
      "times": [
-      "2026-12-09T13:15",
       "2026-12-16T12:15"
      ]
     },
@@ -1968,12 +1988,6 @@
      "venue": "Epsom Picturehouse",
      "times": [
       "2026-12-11T13:50"
-     ]
-    },
-    {
-     "venue": "Finsbury Picturehouse",
-     "times": [
-      "2026-12-08T15:00"
      ]
     },
     {
@@ -2006,12 +2020,6 @@
      ]
     },
     {
-     "venue": "Notting Hill Electric",
-     "times": [
-      "2026-12-09T12:30"
-     ]
-    },
-    {
      "venue": "PeckhamPlex",
      "times": [
       "2026-12-14T20:40"
@@ -2027,12 +2035,6 @@
      "venue": "Richmond Odeon",
      "times": [
       "2026-12-10T20:40"
-     ]
-    },
-    {
-     "venue": "Whitechapel Genesis",
-     "times": [
-      "2026-12-08T18:00"
      ]
     }
    ],
@@ -2062,7 +2064,9 @@
      "venue": "Barbican Centre Barbican",
      "times": [
       "2026-12-12T10:30",
-      "2026-12-14T10:30"
+      "2026-12-12T13:15",
+      "2026-12-14T10:30",
+      "2026-12-14T14:50"
      ]
     },
     {
@@ -2074,7 +2078,6 @@
     {
      "venue": "Belsize Park Everyman",
      "times": [
-      "2026-12-08T20:30",
       "2026-12-16T10:00"
      ]
     },
@@ -2089,7 +2092,6 @@
     {
      "venue": "Borough Everyman",
      "times": [
-      "2026-12-09T10:15",
       "2026-12-16T13:00"
      ]
     },
@@ -2097,12 +2099,6 @@
      "venue": "Brixton Picturehouse",
      "times": [
       "2026-12-12T16:45"
-     ]
-    },
-    {
-     "venue": "Camden Curzon",
-     "times": [
-      "2026-12-08T18:00"
      ]
     },
     {
@@ -2135,7 +2131,6 @@
     {
      "venue": "Egham Everyman",
      "times": [
-      "2026-12-09T12:40",
       "2026-12-15T11:00",
       "2026-12-16T11:00"
      ]
@@ -2153,21 +2148,9 @@
      ]
     },
     {
-     "venue": "Finsbury Everyman",
-     "times": [
-      "2026-12-09T12:00"
-     ]
-    },
-    {
      "venue": "Finsbury Picturehouse",
      "times": [
       "2026-12-09T17:20"
-     ]
-    },
-    {
-     "venue": "Gerrards Cross Everyman",
-     "times": [
-      "2026-12-09T10:15"
      ]
     },
     {
@@ -2183,6 +2166,12 @@
      ]
     },
     {
+     "venue": "Hackney Castle",
+     "times": [
+      "2026-12-14T12:00"
+     ]
+    },
+    {
      "venue": "Hackney Picturehouse",
      "times": [
       "2026-12-10T15:20",
@@ -2192,7 +2181,6 @@
     {
      "venue": "Hampstead Everyman",
      "times": [
-      "2026-12-09T10:30",
       "2026-12-10T10:30",
       "2026-12-10T19:15"
      ]
@@ -2220,12 +2208,6 @@
      "venue": "King's Cross Everyman",
      "times": [
       "2026-12-16T13:30"
-     ]
-    },
-    {
-     "venue": "Kingston Curzon",
-     "times": [
-      "2026-12-09T13:40"
      ]
     },
     {
@@ -2269,7 +2251,6 @@
     {
      "venue": "Soho Curzon",
      "times": [
-      "2026-12-09T11:20",
       "2026-12-16T11:40"
      ]
     },
@@ -2420,7 +2401,6 @@
     {
      "venue": "Kilburn Kiln Cinema NW6",
      "times": [
-      "2026-12-09T11:00",
       "2026-12-09T17:00"
      ]
     }
@@ -2497,6 +2477,35 @@
    ]
   },
   {
+   "id": "primafacie",
+   "page": "https://www.yourlocalcinema.com/more.html",
+   "poster": "https://www.yourlocalcinema.com/primafacie.jpg",
+   "trailer": "https://www.youtube.com/watch?v=tnhynwj29Ew",
+   "rating": "15",
+   "runtime": "1h 46m",
+   "blurb": "Just as her career is taking off, a lawyer faces a life-altering event that forces her to reckon with her belief in the judicial system",
+   "shows": [
+    {
+     "venue": "Haymarket Odeon",
+     "times": [
+      "2026-12-15T14:20"
+     ]
+    }
+   ],
+   "title": "Prima Facie",
+   "image": "https://image.tmdb.org/t/p/w1280/6sVeW01ISakmuIFVCSZyVmLiVjH.jpg",
+   "tmdb": 1127282,
+   "overview": "Tessa is a brilliant British defence barrister dominating London’s ruthless courtrooms. Fierce, witty, and self-made, she defends men accused of sexual assault — until she is assaulted herself by a colleague from a powerful legal dynasty.  Suddenly, the system she trusted turns against her. As she faces the same tactics she once used in court, Tessa’s faith in justice unravels. Once in control, now exposed and disbelieved, she must fight to reclaim her voice and sense of self.",
+   "released": "2026-11-13",
+   "genre": "Drama",
+   "ratings": [
+    {
+     "source": "Letterboxd",
+     "value": "3.3 / 5"
+    }
+   ]
+  },
+  {
    "id": "wildwood",
    "page": "https://www.yourlocalcinema.com/more.html",
    "poster": "https://www.yourlocalcinema.com/wildwood.jpg",
@@ -2522,36 +2531,6 @@
     {
      "source": "Letterboxd",
      "value": "4.4 / 5"
-    }
-   ]
-  },
-  {
-   "id": "primafacie",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/primafacie.jpg",
-   "trailer": "https://www.youtube.com/watch?v=tnhynwj29Ew",
-   "rating": "15",
-   "runtime": "1h 46m",
-   "blurb": "Just as her career is taking off, a lawyer faces a life-altering event that forces her to reckon with her belief in the judicial system",
-   "shows": [
-    {
-     "venue": "Haymarket Odeon",
-     "times": [
-      "2026-12-08T14:45",
-      "2026-12-15T14:20"
-     ]
-    }
-   ],
-   "title": "Prima Facie",
-   "image": "https://image.tmdb.org/t/p/w1280/6sVeW01ISakmuIFVCSZyVmLiVjH.jpg",
-   "tmdb": 1127282,
-   "overview": "Tessa is a brilliant British defence barrister dominating London’s ruthless courtrooms. Fierce, witty, and self-made, she defends men accused of sexual assault — until she is assaulted herself by a colleague from a powerful legal dynasty.  Suddenly, the system she trusted turns against her. As she faces the same tactics she once used in court, Tessa’s faith in justice unravels. Once in control, now exposed and disbelieved, she must fight to reclaim her voice and sense of self.",
-   "released": "2026-11-13",
-   "genre": "Drama",
-   "ratings": [
-    {
-     "source": "Letterboxd",
-     "value": "3.3 / 5"
     }
    ]
   },
@@ -2585,6 +2564,25 @@
      "value": "3.6 / 5"
     }
    ]
+  },
+  {
+   "id": "thedevils",
+   "page": "https://www.yourlocalcinema.com/more.html",
+   "poster": "https://www.yourlocalcinema.com/thedevils.jpg",
+   "trailer": "https://www.youtube.com/watch?v=YXURZFQfZ10",
+   "rating": "18",
+   "runtime": "1h 54m",
+   "blurb": "Ken Russell's blasphemous masterpiece, restored to its intended fury",
+   "shows": [
+    {
+     "venue": "Waterloo BFI Southbank",
+     "times": [
+      "2026-12-15T18:10"
+     ]
+    }
+   ],
+   "title": "Ken Russell's The Devils",
+   "image": "https://i.ytimg.com/vi/YXURZFQfZ10/maxresdefault.jpg"
   },
   {
    "id": "iseebuildings",
