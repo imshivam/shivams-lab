@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:01+00:00",
+ "updated": "2026-12-11T22:09+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-25",
@@ -564,7 +564,7 @@
     }
    ],
    "title": "Avengers: Doomsday",
-   "image": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
    "tmdb": 1003596,
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
    "released": "2026-12-15",
@@ -1878,7 +1878,7 @@
    "tmdb": 1421903,
    "overview": "A harrowing tale of devotion, damnation and the devil within.",
    "released": "2026-12-24",
-   "genre": "Fantasy"
+   "genre": "Horror"
   },
   {
    "id": "violentnight",
