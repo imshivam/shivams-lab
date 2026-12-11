@@ -148,14 +148,29 @@ def enrich(f, today):
     path = backs[0]["file_path"] if backs else d.get("backdrop_path")
     if path:
         f["image"] = "https://image.tmdb.org/t/p/w1280" + path
+    ratings = []
     try:
         req = urllib.request.Request(f"https://letterboxd.com/tmdb/{m['id']}/", headers={"User-Agent": BROWSER_UA})
         page = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "replace")
         lb = re.search(r'name="twitter:data2" content="([\d.]+) out of 5"', page)
         if lb:
-            f["ratings"] = [{"source": "Letterboxd", "value": f"{float(lb.group(1)):.1f} / 5"}]
+            ratings.append({"source": "Letterboxd", "value": f"{float(lb.group(1)):.1f} / 5"})
     except Exception:
         pass
+    omdb_key = __import__("os").environ.get("OMDB_API_KEY", "")
+    if omdb_key and d.get("imdb_id"):
+        try:
+            q = urllib.parse.urlencode({"i": d["imdb_id"], "apikey": omdb_key})
+            o = json.loads(get("https://www.omdbapi.com/?" + q))
+            names = {"Internet Movie Database": ("IMDb", ""), "Rotten Tomatoes": ("Rotten Tomatoes", "Critics"), "Metacritic": ("Metacritic", "Critics")}
+            for r in o.get("Ratings", []):
+                if r["Source"] in names:
+                    src, kind = names[r["Source"]]
+                    ratings.append({"source": src, "kind": kind, "value": r["Value"].replace("/", " / ")})
+        except Exception as e:
+            print("skip omdb", f["id"], e, file=sys.stderr)
+    if ratings:
+        f["ratings"] = ratings
     time.sleep(0.3)
 
 

@@ -1,7 +1,7 @@
 // Everything in the Lab. To add a project, copy one entry, change it, and keep the list newest first.
 // kind: "app" | "web" | "artifact". icon: a key in ICONS (icons.js). shot: optional image in assets/shots.
 
-window.LAB_UPDATED = "2026-12-08";
+window.LAB_UPDATED = "2026-12-11";
 
 window.PROJECTS = [
   {
@@ -90,8 +90,8 @@ window.PROJECTS = [
     about: "Reads Your Local Cinema's listings of subtitled and captioned screenings every morning and keeps only the London-area shows that fit: weekday evenings from 5pm, any time at weekends and on bank holidays. Each show gives one travel time to decide with, plus public transport and walking distance, measured from work on weekdays and from home at weekends.",
     highlights: ["Only shows at times that work", "Nearest cinemas first, far ones tucked away", "One travel time, plus transport and walking", "Listings refresh every morning"],
     made: "November 2026",
-    updated: "2026-11-26",
-    version: "2.0",
+    updated: "2026-12-11",
+    version: "2.1",
     stack: "HTML, CSS, JavaScript, Python, GitHub Actions, TMDB, Letterboxd, TfL Journey Planner, OpenStreetMap",
     where: "shivams-lab/subtitled",
     icon: "subtitled",

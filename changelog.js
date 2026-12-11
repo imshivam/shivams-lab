@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.16",
+    date: "2026-12-11",
+    title: "Subtitled films: all the ratings",
+    summary: "Film pages now show IMDb, Rotten Tomatoes and Metacritic next to Letterboxd.",
+    changes: [
+      "Subtitled films 2.1: the morning update fetches IMDb, Rotten Tomatoes and Metacritic scores from OMDb.",
+    ],
+    why: "Shivam wanted all the ratings in one place when deciding on a film.",
+    shots: [],
+  },
+  {
     version: "2.15.1",
     date: "2026-12-08",
     title: "No more failed-run emails",

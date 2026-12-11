@@ -300,7 +300,7 @@ function renderFilm(f) {
           ${f.overview || f.blurb ? `<p class="desc">${esc(f.overview || f.blurb)}</p>` : ""}
           ${vid ? `<a class="trailer" href="${esc(f.trailer)}" target="_blank" rel="noopener"><span class="th"><img src="https://i.ytimg.com/vi/${esc(vid)}/hqdefault.jpg" alt=""><span class="play">▶</span></span><span>Watch trailer</span></a>` : ""}
           ${released ? `<p class="meta phone-only">Released <span style="color:var(--ink)">${released}</span></p>` : ""}
-          ${ratings.length ? `<p class="lbl">Ratings</p><div class="rcard">${ratings.map(r => `<div class="rr"><span class="ic">${esc(r.source.split(" ").map(w => w[0]).join("").slice(0, 2))}</span><p class="src">${esc(r.source)}</p><p class="sc">${esc(r.value)}</p></div>`).join("")}</div>` : ""}
+          ${ratings.length ? `<p class="lbl">Ratings</p><div class="rcard">${ratings.map(r => `<div class="rr"><span class="ic">${esc(r.source.split(" ").map(w => w[0]).join("").slice(0, 2))}</span><p class="src">${esc(r.source)}${r.kind ? ` <span style="color:var(--muted)">${esc(r.kind)}</span>` : ""}</p><p class="sc">${esc(r.value)}</p></div>`).join("")}</div>` : ""}
         </div>
       </div>
       <div class="shows-col" data-panel="shows" style="display:${tab === "shows" ? "flex" : "none"}">

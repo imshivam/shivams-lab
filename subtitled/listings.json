@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:02+00:00",
+ "updated": "2026-12-11T13:59+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-25",
@@ -1044,6 +1044,11 @@
     {
      "source": "Letterboxd",
      "value": "3.0 / 5"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "69%"
     }
    ]
   },
@@ -1059,7 +1064,6 @@
     {
      "venue": "Acton Odeon",
      "times": [
-      "2026-12-10T20:30",
       "2026-12-13T20:30",
       "2026-12-15T12:30"
      ]
@@ -1262,12 +1266,6 @@
      ]
     },
     {
-     "venue": "Streatham Odeon",
-     "times": [
-      "2026-12-10T20:40"
-     ]
-    },
-    {
      "venue": "Swiss Cottage Odeon",
      "times": [
       "2026-12-13T20:20",
@@ -1289,7 +1287,6 @@
     {
      "venue": "Uxbridge Odeon",
      "times": [
-      "2026-12-10T20:00",
       "2026-12-13T20:30"
      ]
     },
@@ -1342,6 +1339,21 @@
     {
      "source": "Letterboxd",
      "value": "3.9 / 5"
+    },
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "7.6 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "67%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "56 / 100"
     }
    ]
   },
@@ -1561,6 +1573,11 @@
     {
      "source": "Letterboxd",
      "value": "3.0 / 5"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "38%"
     }
    ]
   },
@@ -1773,6 +1790,16 @@
     {
      "source": "Letterboxd",
      "value": "3.6 / 5"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "77%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "69 / 100"
     }
    ]
   },
@@ -1851,7 +1878,7 @@
    "tmdb": 1421903,
    "overview": "A harrowing tale of devotion, damnation and the devil within.",
    "released": "2026-12-24",
-   "genre": "Horror"
+   "genre": "Fantasy"
   },
   {
    "id": "violentnight",
@@ -1862,12 +1889,6 @@
    "runtime": "1h 50m",
    "blurb": "Comedy. Stranded in a shopping mall, Santa and his wife take on a ruthless gangster",
    "shows": [
-    {
-     "venue": "Croydon Valley Park Leisure Vue",
-     "times": [
-      "2026-12-10T19:45"
-     ]
-    },
     {
      "venue": "Egham Everyman",
      "times": [
@@ -1893,27 +1914,14 @@
      ]
     },
     {
-     "venue": "Leicester Square Vue",
-     "times": [
-      "2026-12-10T20:45"
-     ]
-    },
-    {
      "venue": "Ruislip Cineworld",
      "times": [
       "2026-12-14T16:10"
      ]
     },
     {
-     "venue": "Shepherds Bush Westfield Vue",
-     "times": [
-      "2026-12-10T19:45"
-     ]
-    },
-    {
      "venue": "The Whiteley W1 Everyman",
      "times": [
-      "2026-12-10T21:00",
       "2026-12-16T21:15"
      ]
     },
@@ -1933,7 +1941,22 @@
    "ratings": [
     {
      "source": "Letterboxd",
-     "value": "2.8 / 5"
+     "value": "2.7 / 5"
+    },
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "6.2 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "43%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "48 / 100"
     }
    ]
   },
@@ -2261,6 +2284,21 @@
     {
      "source": "Letterboxd",
      "value": "3.0 / 5"
+    },
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "6.7 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "50%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "47 / 100"
     }
    ]
   },
@@ -2351,7 +2389,6 @@
     {
      "venue": "Putney Odeon",
      "times": [
-      "2026-12-10T20:45",
       "2026-12-14T20:00"
      ]
     },
@@ -2411,26 +2448,13 @@
     {
      "venue": "Barbican Centre Barbican",
      "times": [
-      "2026-12-10T20:15",
       "2026-12-14T17:25"
-     ]
-    },
-    {
-     "venue": "Barnet Everyman",
-     "times": [
-      "2026-12-10T20:45"
      ]
     },
     {
      "venue": "Crouch End Arthouse",
      "times": [
       "2026-12-16T12:15"
-     ]
-    },
-    {
-     "venue": "Crouch End Picturehouse",
-     "times": [
-      "2026-12-10T20:15"
      ]
     },
     {
@@ -2459,12 +2483,6 @@
      ]
     },
     {
-     "venue": "Holloway Odeon",
-     "times": [
-      "2026-12-10T20:20"
-     ]
-    },
-    {
      "venue": "Kilburn Kiln Cinema NW6",
      "times": [
       "2026-12-19T13:00",
@@ -2484,12 +2502,6 @@
      "times": [
       "2026-12-14T20:40"
      ]
-    },
-    {
-     "venue": "Richmond Odeon",
-     "times": [
-      "2026-12-10T20:40"
-     ]
     }
    ],
    "title": "Behemoth!",
@@ -2502,6 +2514,11 @@
     {
      "source": "Letterboxd",
      "value": "3.5 / 5"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "79%"
     }
    ]
   },
@@ -2601,7 +2618,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-10T19:45",
       "2026-12-11T19:45",
       "2026-12-12T20:00",
       "2026-12-13T15:45",
@@ -2692,7 +2708,6 @@
     {
      "venue": "Wimbledon Curzon",
      "times": [
-      "2026-12-10T19:40",
       "2026-12-17T14:20"
      ]
     },
@@ -2713,6 +2728,21 @@
     {
      "source": "Letterboxd",
      "value": "4.6 / 5"
+    },
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "7.9 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "97%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "98 / 100"
     }
    ]
   },
@@ -2826,6 +2856,21 @@
     {
      "source": "Letterboxd",
      "value": "3.7 / 5"
+    },
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "6.6 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "93%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "77 / 100"
     }
    ]
   },
@@ -2855,6 +2900,21 @@
     {
      "source": "Letterboxd",
      "value": "3.9 / 5"
+    },
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "7.2 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "93%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "72 / 100"
     }
    ]
   },
@@ -2884,6 +2944,21 @@
     {
      "source": "Letterboxd",
      "value": "4.3 / 5"
+    },
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "8.2 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "95%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "77 / 100"
     }
    ]
   },
@@ -2913,6 +2988,11 @@
     {
      "source": "Letterboxd",
      "value": "3.6 / 5"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "90%"
     }
    ]
   },
@@ -2942,6 +3022,11 @@
     {
      "source": "Letterboxd",
      "value": "3.3 / 5"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "35%"
     }
    ]
   },
@@ -2991,6 +3076,21 @@
     {
      "source": "Letterboxd",
      "value": "3.6 / 5"
+    },
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "7.0 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "87%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "68 / 100"
     }
    ]
   },
@@ -3020,6 +3120,21 @@
     {
      "source": "Letterboxd",
      "value": "4.4 / 5"
+    },
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "8.7 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "97%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "88 / 100"
     }
    ]
   },
@@ -3049,6 +3164,11 @@
     {
      "source": "Letterboxd",
      "value": "4.1 / 5"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "93%"
     }
    ]
   }

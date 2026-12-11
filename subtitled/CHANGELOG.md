@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.1 — 11 December 2026
+
+- The About tab's ratings now include IMDb, Rotten Tomatoes (Critics) and Metacritic (Critics), from OMDb, next to Letterboxd. Films too new to have scores show only what exists.
+
+Why: Shivam wanted all four ratings on the Film page to decide on a film.
+
 ## 2.0 — 26 November 2026
 
 The new design, chosen on the Claude Design canvas (direction A, inspired by mindmarket.com).
