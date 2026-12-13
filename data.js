@@ -1,9 +1,34 @@
 // Everything in the Lab. To add a project, copy one entry, change it, and keep the list newest first.
 // kind: "app" | "web" | "artifact". icon: a key in ICONS (icons.js). shot: optional image in assets/shots.
 
-window.LAB_UPDATED = "2026-12-11";
+window.LAB_UPDATED = "2026-12-13";
 
 window.PROJECTS = [
+  {
+    id: "box-office",
+    tint: ["#FFE7B8", "#F0A23C"],
+    tintDark: ["#3A2810", "#24180A"],
+    name: "Box Office Dashboards",
+    kind: "artifact",
+    platform: "Claude dashboard",
+    tagline: "How two Indian films did at the box office, next to their producers' other films.",
+    about:
+      "Two dashboards built from trade reports. One follows Ramayana: its running worldwide and India totals day by day, India earnings for each language version, and the budgets and grosses of its producers' other films. The other does the same for Lokah and every film Wayfarer Films has made, with its gross by region. Every number links back to where it came from.",
+    highlights: [
+      "Running totals through each film's run",
+      "Budget against box office for every film the producers made",
+      "Earnings split by language or region",
+      "Sources named for every number",
+    ],
+    made: "December 2026",
+    updated: "2026-12-12",
+    stack: "Claude dashboard (Data)",
+    icon: "boxOffice",
+    links: [
+      { label: "Ramayana", url: "https://claude.ai/artifact/2ScXuVG1i4krKG5xA3W9Y6", primary: true },
+      { label: "Lokah", url: "https://claude.ai/artifact/P55zVV2NPsMNRQP5XnN7Ts" },
+    ],
+  },
   {
     id: "fred-again-india",
     tint: ["#F5C518", "#F2558A"],
@@ -29,6 +54,28 @@ window.PROJECTS = [
     links: [
       { label: "Open Page", url: "https://imshivam.github.io/shivams-lab/fred-again-india/", primary: true },
     ],
+  },
+  {
+    id: "trip-planner",
+    private: true,
+    tint: ["#FDE2DD", "#CFE9F2"],
+    tintDark: ["#3A1A16", "#10303A"],
+    name: "Two-City Trip Planner",
+    kind: "artifact",
+    platform: "Claude artifact",
+    tagline: "A day-by-day plan for a trip around a design conference and a music festival.",
+    about:
+      "A wall-planner style page for a two-city trip with a short stop at home in between. A day-by-day timeline shows every date, toggles change how long each stay lasts, and the page keeps a live count of days away and days of leave needed.",
+    highlights: [
+      "Day-by-day timeline across both cities",
+      "Toggles for how long each stay lasts",
+      "Live count of days away and leave needed",
+    ],
+    made: "December 2026",
+    updated: "2026-12-08",
+    stack: "HTML, CSS, JavaScript",
+    icon: "tripPlanner",
+    links: [{ label: "Open", url: "https://claude.ai/artifact/FYpHbPKYqk5mqPZPGmD8TP", primary: true }],
   },
   {
     id: "event-preview",
@@ -167,10 +214,13 @@ window.PROJECTS = [
     about: "A weekly list of researched products and services for life at home in London, with feedback buttons Claude reads to shape the next list.",
     highlights: ["Ten picks a week, with prices and links", "Feedback buttons and a note on every item", "Your answers saved for Claude to read"],
     made: "October 2026",
-    updated: "2026-10-29",
+    updated: "2026-12-12",
     stack: "HTML, Claude artifact storage",
     icon: "lifeList",
-    links: [{ label: "Open", url: "https://claude.ai/artifact/3vRpYZeAtiYoXezQ92R8HA", primary: true }],
+    links: [
+      { label: "Open the 12 Dec List", url: "https://claude.ai/artifact/ULZw6n3pQZt2AW4cxMGRJJ", primary: true },
+      { label: "First List", url: "https://claude.ai/artifact/3vRpYZeAtiYoXezQ92R8HA" },
+    ],
   },
   {
     id: "referral-map",

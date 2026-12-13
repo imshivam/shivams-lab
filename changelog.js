@@ -2,6 +2,19 @@
 
 window.VERSIONS = [
   {
+    version: "2.17",
+    date: "2026-12-13",
+    title: "Box office and a trip plan",
+    summary: "Two box office dashboards, a private trip planner, and the newest Weekly Life List.",
+    changes: [
+      "Added Box Office Dashboards: Ramayana and Lokah, each next to their producers' other films.",
+      "Added Two-City Trip Planner, marked private.",
+      "Weekly Life List now opens the 12 Dec list, with the first list kept as a link.",
+    ],
+    why: "The weekly check found them in Claude. The trip plan involves travel and work, so it's private and its description leaves out dates, places and names.",
+    shots: [],
+  },
+  {
     version: "2.16",
     date: "2026-12-11",
     title: "Subtitled films: all the ratings",

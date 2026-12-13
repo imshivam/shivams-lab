@@ -321,6 +321,22 @@
       <path d="M50 26v52" stroke="#2F3A4C" stroke-width="3"/>
       <path d="M38 22l12 10 12-10" fill="#C9A77C"/>
       <path d="M36 44h28M36 60h28" stroke="#2F3A4C" stroke-width="2.5" opacity=".35"/>`,
+
+    boxOffice: (u) => `
+      <defs>${lg(u + "b", "#3A2810", "#1A1208", 1, 1)}${lg(u + "y", "#FFE7B8", "#F0A23C")}</defs>
+      <rect width="100" height="100" fill="url(#${u}b)"/>
+      <rect x="22" y="58" width="12" height="20" rx="3" fill="url(#${u}y)" opacity=".6"/>
+      <rect x="44" y="44" width="12" height="34" rx="3" fill="url(#${u}y)" opacity=".8"/>
+      <rect x="66" y="26" width="12" height="52" rx="3" fill="url(#${u}y)"/>
+      <path d="M18 24h3M18 32h3M18 40h3" stroke="#FFE7B8" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>`,
+
+    tripPlanner: (u) => `
+      <rect width="100" height="100" fill="#FAF8F4"/>
+      <rect x="14" y="30" width="72" height="44" rx="8" fill="#fff" stroke="#E4E6EA" stroke-width="2"/>
+      <rect x="20" y="44" width="24" height="18" rx="4" fill="#C0362C"/>
+      <rect x="46" y="44" width="8" height="18" rx="3" fill="#C9CDD4"/>
+      <rect x="56" y="44" width="24" height="18" rx="4" fill="#0B6E8C"/>
+      <path d="M14 38h72" stroke="#E4E6EA" stroke-width="2"/>`,
   };
 
   let seq = 0;
