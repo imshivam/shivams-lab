@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:54+00:00",
+ "updated": "2026-12-13T20:05+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-25",
@@ -1093,7 +1093,6 @@
     {
      "venue": "Bromley Vue",
      "times": [
-      "2026-12-12T17:50",
       "2026-12-15T19:30"
      ]
     },
@@ -1127,12 +1126,6 @@
      "venue": "Epsom Odeon",
      "times": [
       "2026-12-13T20:30"
-     ]
-    },
-    {
-     "venue": "Epsom Picturehouse",
-     "times": [
-      "2026-12-12T19:30"
      ]
     },
     {
@@ -2130,7 +2123,7 @@
     }
    ],
    "title": "Behemoth!",
-   "image": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/1ZEuaTo0pwpg3Gnzs52vwq3CeSX.jpg",
    "tmdb": 1452168,
    "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
    "released": "2026-12-02",
@@ -2189,12 +2182,6 @@
      ]
     },
     {
-     "venue": "Brixton Picturehouse",
-     "times": [
-      "2026-12-12T16:45"
-     ]
-    },
-    {
      "venue": "Canary Wharf Everyman",
      "times": [
       "2026-12-15T12:15"
@@ -2234,7 +2221,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-12T20:00",
       "2026-12-13T15:45",
       "2026-12-15T16:00",
       "2026-12-17T19:30"
@@ -2544,7 +2530,7 @@
    "image": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
    "tmdb": 1300926,
    "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-   "released": "2026-12-06",
+   "released": "2026-12-23",
    "genre": "Adventure"
   },
   {
@@ -2880,7 +2866,7 @@
    "tmdb": 804370,
    "overview": "Ten-year-old Arco lives in a far future. During his first flight in his rainbow suit, he loses control and falls into the past. Iris, a girl his age from 2075, comes to his rescue and tries by any means to help send him back to his own era.",
    "released": "2025-10-22",
-   "genre": "Adventure",
+   "genre": "Animation",
    "ratings": [
     {
      "source": "Letterboxd",
