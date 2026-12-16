@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:58+00:00",
+ "updated": "2026-12-16T01:23+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-25",
@@ -31,7 +31,15 @@
      "venue": "Ealing Picturehouse",
      "times": [
       "2026-12-16T17:45",
-      "2026-12-17T15:45"
+      "2026-12-17T15:45",
+      "2026-12-20T10:00",
+      "2026-12-22T16:30"
+     ]
+    },
+    {
+     "venue": "Aldgate Curzon",
+     "times": [
+      "2026-12-19T10:00"
      ]
     },
     {
@@ -49,10 +57,18 @@
      ]
     },
     {
+     "venue": "Bexleyheath Cineworld",
+     "times": [
+      "2026-12-20T13:50",
+      "2026-12-21T18:00"
+     ]
+    },
+    {
      "venue": "Bluewater Showcase",
      "times": [
       "2026-12-17T08:50",
       "2026-12-17T12:10",
+      "2026-12-19T12:05",
       "2026-12-22T16:20",
       "2026-12-23T20:00"
      ]
@@ -67,7 +83,8 @@
     {
      "venue": "Brixton Picturehouse",
      "times": [
-      "2026-12-19T12:00"
+      "2026-12-19T12:00",
+      "2026-12-22T16:40"
      ]
     },
     {
@@ -79,19 +96,20 @@
     {
      "venue": "Camden Curzon",
      "times": [
-      "2026-12-17T16:40"
+      "2026-12-17T16:40",
+      "2026-12-22T20:30"
      ]
     },
     {
      "venue": "Canary Wharf Everyman",
      "times": [
-      "2026-12-17T12:00"
+      "2026-12-20T10:00"
      ]
     },
     {
      "venue": "Chelsea Everyman",
      "times": [
-      "2026-12-17T10:15"
+      "2026-12-20T10:00"
      ]
     },
     {
@@ -103,13 +121,16 @@
     {
      "venue": "Clapham Picturehouse",
      "times": [
-      "2026-12-17T17:00"
+      "2026-12-17T17:00",
+      "2026-12-20T11:50"
      ]
     },
     {
      "venue": "Crouch End Picturehouse",
      "times": [
-      "2026-12-17T19:00"
+      "2026-12-17T19:00",
+      "2026-12-18T10:45",
+      "2026-12-22T16:05"
      ]
     },
     {
@@ -121,7 +142,7 @@
     {
      "venue": "Crystal Palace Everyman",
      "times": [
-      "2026-12-17T11:00"
+      "2026-12-18T11:30"
      ]
     },
     {
@@ -131,13 +152,17 @@
       "2026-12-16T16:15",
       "2026-12-16T20:00",
       "2026-12-17T20:00",
+      "2026-12-18T11:30",
+      "2026-12-18T16:00",
       "2026-12-18T19:45",
       "2026-12-19T12:20",
       "2026-12-20T19:50",
       "2026-12-21T16:20",
       "2026-12-22T13:20",
       "2026-12-26T19:30",
-      "2026-12-30T19:40"
+      "2026-12-28T15:50",
+      "2026-12-30T13:10",
+      "2026-12-30T19:30"
      ]
     },
     {
@@ -148,26 +173,31 @@
       "2026-12-17T17:15",
       "2026-12-20T07:50",
       "2026-12-20T11:30",
-      "2026-12-22T21:00"
+      "2026-12-21T21:40",
+      "2026-12-22T21:00",
+      "2026-12-23T18:30"
      ]
     },
     {
      "venue": "Egham Everyman",
      "times": [
-      "2026-12-17T10:00"
+      "2026-12-20T16:00"
      ]
     },
     {
      "venue": "Eltham Vue",
      "times": [
-      "2026-12-17T13:40"
+      "2026-12-17T13:40",
+      "2026-12-22T16:55",
+      "2026-12-23T16:40"
      ]
     },
     {
      "venue": "Enfield Cineworld",
      "times": [
       "2026-12-16T16:10",
-      "2026-12-18T13:30"
+      "2026-12-18T13:30",
+      "2026-12-20T18:50"
      ]
     },
     {
@@ -176,14 +206,23 @@
       "2026-12-16T16:20",
       "2026-12-17T17:10",
       "2026-12-20T09:30",
+      "2026-12-21T21:40",
       "2026-12-22T21:00",
+      "2026-12-23T18:00",
       "2026-12-27T19:30"
+     ]
+    },
+    {
+     "venue": "Epsom Picturehouse",
+     "times": [
+      "2026-12-22T10:20"
      ]
     },
     {
      "venue": "Esher Everyman",
      "times": [
-      "2026-12-17T16:15"
+      "2026-12-17T16:15",
+      "2026-12-20T10:30"
      ]
     },
     {
@@ -212,15 +251,23 @@
     {
      "venue": "Finsbury Everyman",
      "times": [
-      "2026-12-20T11:15"
+      "2026-12-20T11:15",
+      "2026-12-28T20:30"
      ]
     },
     {
      "venue": "Finsbury Picturehouse",
      "times": [
+      "2026-12-18T14:00",
+      "2026-12-19T13:40",
+      "2026-12-20T13:00",
       "2026-12-20T18:15",
+      "2026-12-21T15:45",
       "2026-12-22T12:20",
-      "2026-12-23T12:20",
+      "2026-12-22T15:45",
+      "2026-12-23T12:15",
+      "2026-12-24T10:45",
+      "2026-12-24T13:30",
       "2026-12-24T16:00"
      ]
     },
@@ -234,7 +281,9 @@
     {
      "venue": "Gerrards Cross Everyman",
      "times": [
-      "2026-12-17T17:15"
+      "2026-12-17T17:15",
+      "2026-12-20T13:45",
+      "2026-12-22T17:45"
      ]
     },
     {
@@ -243,6 +292,7 @@
       "2026-12-16T10:20",
       "2026-12-17T17:15",
       "2026-12-20T11:20",
+      "2026-12-23T18:30",
       "2026-12-27T19:30"
      ]
     },
@@ -253,7 +303,14 @@
       "2026-12-16T18:00",
       "2026-12-16T19:30",
       "2026-12-17T18:00",
-      "2026-12-17T19:00"
+      "2026-12-17T19:00",
+      "2026-12-18T15:30",
+      "2026-12-19T19:15",
+      "2026-12-20T18:00",
+      "2026-12-21T12:15",
+      "2026-12-22T12:15",
+      "2026-12-23T13:30",
+      "2026-12-24T16:00"
      ]
     },
     {
@@ -262,7 +319,8 @@
       "2026-12-16T15:30",
       "2026-12-17T14:50",
       "2026-12-18T15:30",
-      "2026-12-20T15:30"
+      "2026-12-20T15:30",
+      "2026-12-24T13:50"
      ]
     },
     {
@@ -274,13 +332,14 @@
     {
      "venue": "Hampstead Everyman",
      "times": [
-      "2026-12-17T12:30"
+      "2026-12-20T09:45"
      ]
     },
     {
      "venue": "Harrow Vue",
      "times": [
-      "2026-12-17T12:20"
+      "2026-12-17T12:20",
+      "2026-12-19T15:25"
      ]
     },
     {
@@ -298,7 +357,9 @@
      "venue": "Haymarket Odeon",
      "times": [
       "2026-12-16T17:00",
-      "2026-12-17T21:15"
+      "2026-12-17T21:15",
+      "2026-12-20T10:20",
+      "2026-12-23T13:00"
      ]
     },
     {
@@ -307,7 +368,8 @@
       "2026-12-17T15:40",
       "2026-12-17T23:10",
       "2026-12-20T09:30",
-      "2026-12-22T21:00"
+      "2026-12-22T21:00",
+      "2026-12-24T10:20"
      ]
     },
     {
@@ -327,6 +389,13 @@
      ]
     },
     {
+     "venue": "Islington Odeon",
+     "times": [
+      "2026-12-20T13:30",
+      "2026-12-22T11:40"
+     ]
+    },
+    {
      "venue": "King's Cross Everyman",
      "times": [
       "2026-12-17T21:00"
@@ -335,7 +404,8 @@
     {
      "venue": "Kingston Curzon",
      "times": [
-      "2026-12-16T14:00"
+      "2026-12-16T14:00",
+      "2026-12-24T16:00"
      ]
     },
     {
@@ -351,6 +421,7 @@
       "2026-12-18T10:00",
       "2026-12-20T09:30",
       "2026-12-20T10:30",
+      "2026-12-21T21:15",
       "2026-12-22T20:45",
       "2026-12-23T18:00"
      ]
@@ -362,7 +433,15 @@
       "2026-12-18T13:00",
       "2026-12-20T13:00",
       "2026-12-22T17:00",
-      "2026-12-23T11:00"
+      "2026-12-23T09:00",
+      "2026-12-23T11:00",
+      "2026-12-24T13:00"
+     ]
+    },
+    {
+     "venue": "Leicester Square Odeon",
+     "times": [
+      "2026-12-21T18:15"
      ]
     },
     {
@@ -374,7 +453,21 @@
     {
      "venue": "Maida Vale Everyman",
      "times": [
-      "2026-12-17T09:30"
+      "2026-12-17T09:30",
+      "2026-12-20T09:30",
+      "2026-12-22T12:00"
+     ]
+    },
+    {
+     "venue": "Muswell Hill Everyman",
+     "times": [
+      "2026-12-20T13:45"
+     ]
+    },
+    {
+     "venue": "Norwood Picturehouse",
+     "times": [
+      "2026-12-18T17:30"
      ]
     },
     {
@@ -384,11 +477,19 @@
      ]
     },
     {
+     "venue": "Putney Odeon",
+     "times": [
+      "2026-12-20T14:00",
+      "2026-12-22T19:15"
+     ]
+    },
+    {
      "venue": "Richmond Odeon",
      "times": [
       "2026-12-16T16:45",
       "2026-12-17T20:40",
-      "2026-12-20T09:30"
+      "2026-12-20T09:30",
+      "2026-12-22T18:00"
      ]
     },
     {
@@ -403,7 +504,8 @@
      "venue": "Shaftesbury Avenue Picturehouse",
      "times": [
       "2026-12-16T09:20",
-      "2026-12-17T14:45"
+      "2026-12-17T14:45",
+      "2026-12-20T10:00"
      ]
     },
     {
@@ -416,6 +518,8 @@
      "venue": "South Woodford Odeon",
      "times": [
       "2026-12-20T09:30",
+      "2026-12-21T18:00",
+      "2026-12-23T17:15",
       "2026-12-27T19:30"
      ]
     },
@@ -442,6 +546,9 @@
      "times": [
       "2026-12-16T16:40",
       "2026-12-17T17:10",
+      "2026-12-20T09:30",
+      "2026-12-21T21:00",
+      "2026-12-23T17:15",
       "2026-12-27T19:30"
      ]
     },
@@ -454,17 +561,29 @@
      ]
     },
     {
+     "venue": "The Whiteley W1 Everyman",
+     "times": [
+      "2026-12-20T13:00",
+      "2026-12-22T17:45"
+     ]
+    },
+    {
      "venue": "Thurrock Vue",
      "times": [
       "2026-12-16T11:25",
-      "2026-12-17T18:45"
+      "2026-12-17T18:45",
+      "2026-12-19T15:20",
+      "2026-12-22T18:10",
+      "2026-12-23T20:35"
      ]
     },
     {
      "venue": "Tottenham Court Rd Odeon",
      "times": [
       "2026-12-16T14:20",
-      "2026-12-17T10:00"
+      "2026-12-17T10:00",
+      "2026-12-21T14:20",
+      "2026-12-22T21:40"
      ]
     },
     {
@@ -473,7 +592,8 @@
       "2026-12-16T10:20",
       "2026-12-17T17:10",
       "2026-12-20T09:30",
-      "2026-12-22T20:40"
+      "2026-12-22T20:40",
+      "2026-12-23T18:00"
      ]
     },
     {
@@ -530,7 +650,15 @@
     {
      "venue": "Whitechapel Genesis",
      "times": [
-      "2026-12-17T17:05"
+      "2026-12-17T17:05",
+      "2026-12-22T14:25",
+      "2026-12-24T16:00"
+     ]
+    },
+    {
+     "venue": "Wimbledon Curzon",
+     "times": [
+      "2026-12-20T10:00"
      ]
     },
     {
@@ -561,10 +689,10 @@
     }
    ],
    "title": "Avengers: Doomsday",
-   "image": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
    "tmdb": 1003596,
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "released": "2026-12-15",
+   "released": "2026-12-16",
    "genre": "Science Fiction"
   },
   {
@@ -589,17 +717,36 @@
      ]
     },
     {
+     "venue": "Ealing Picturehouse",
+     "times": [
+      "2026-12-22T12:30",
+      "2026-12-23T16:00"
+     ]
+    },
+    {
+     "venue": "Baker Street Everyman",
+     "times": [
+      "2026-12-20T10:30"
+     ]
+    },
+    {
      "venue": "Barbican Centre Barbican",
      "times": [
-      "2026-12-21T11:15",
-      "2026-12-28T12:15",
-      "2026-12-19T11:15"
+      "2026-12-18T14:35",
+      "2026-12-21T17:20",
+      "2026-12-22T17:45"
      ]
     },
     {
      "venue": "Barnet Everyman",
      "times": [
-      "2026-12-22T09:00"
+      "2026-12-21T09:15"
+     ]
+    },
+    {
+     "venue": "Belsize Park Everyman",
+     "times": [
+      "2026-12-22T17:00"
      ]
     },
     {
@@ -609,9 +756,35 @@
      ]
     },
     {
+     "venue": "Bluewater Showcase",
+     "times": [
+      "2026-12-21T19:40"
+     ]
+    },
+    {
      "venue": "Borough Everyman",
      "times": [
       "2026-12-22T17:00"
+     ]
+    },
+    {
+     "venue": "Brixton Picturehouse",
+     "times": [
+      "2026-12-23T11:30"
+     ]
+    },
+    {
+     "venue": "Camden Curzon",
+     "times": [
+      "2026-12-18T17:00",
+      "2026-12-21T20:50",
+      "2026-12-24T14:30"
+     ]
+    },
+    {
+     "venue": "Canary Wharf Everyman",
+     "times": [
+      "2026-12-22T18:00"
      ]
     },
     {
@@ -621,12 +794,27 @@
      ]
     },
     {
+     "venue": "Crouch End Picturehouse",
+     "times": [
+      "2026-12-23T20:20",
+      "2026-12-24T11:15"
+     ]
+    },
+    {
+     "venue": "Crystal Palace Everyman",
+     "times": [
+      "2026-12-22T21:30"
+     ]
+    },
+    {
      "venue": "Dulwich Picturehouse",
      "times": [
       "2026-12-18T10:00",
       "2026-12-19T16:15",
       "2026-12-22T17:00",
       "2026-12-24T18:40",
+      "2026-12-26T12:20",
+      "2026-12-31T11:00",
       "2026-12-31T18:30"
      ]
     },
@@ -637,8 +825,22 @@
      ]
     },
     {
+     "venue": "Egham Everyman",
+     "times": [
+      "2026-12-22T17:30"
+     ]
+    },
+    {
+     "venue": "Eltham Vue",
+     "times": [
+      "2026-12-20T15:55",
+      "2026-12-24T17:15"
+     ]
+    },
+    {
      "venue": "Enfield Cineworld",
      "times": [
+      "2026-12-19T10:30",
       "2026-12-19T14:10",
       "2026-12-21T14:10"
      ]
@@ -650,6 +852,18 @@
      ]
     },
     {
+     "venue": "Epsom Picturehouse",
+     "times": [
+      "2026-12-20T11:00"
+     ]
+    },
+    {
+     "venue": "Esher Everyman",
+     "times": [
+      "2026-12-23T17:00"
+     ]
+    },
+    {
      "venue": "Feltham Cineworld",
      "times": [
       "2026-12-21T20:10"
@@ -658,7 +872,8 @@
     {
      "venue": "Finsbury Everyman",
      "times": [
-      "2026-12-22T15:00"
+      "2026-12-22T15:00",
+      "2026-12-30T17:45"
      ]
     },
     {
@@ -668,15 +883,35 @@
       "2026-12-21T15:30",
       "2026-12-22T15:30",
       "2026-12-23T15:30",
-      "2026-12-24T12:45",
-      "2026-12-24T16:20",
+      "2026-12-23T16:30",
+      "2026-12-24T13:00",
+      "2026-12-24T16:30",
       "2026-12-26T16:00"
+     ]
+    },
+    {
+     "venue": "Gerrards Cross Everyman",
+     "times": [
+      "2026-12-22T11:30"
      ]
     },
     {
      "venue": "Greenwich Odeon",
      "times": [
-      "2026-12-20T19:10"
+      "2026-12-20T19:10",
+      "2026-12-21T19:20"
+     ]
+    },
+    {
+     "venue": "Greenwich Picturehouse",
+     "times": [
+      "2026-12-18T19:45",
+      "2026-12-19T12:20",
+      "2026-12-20T14:30",
+      "2026-12-21T16:00",
+      "2026-12-22T15:40",
+      "2026-12-23T17:45",
+      "2026-12-24T10:40"
      ]
     },
     {
@@ -689,14 +924,39 @@
     {
      "venue": "Hackney Picturehouse",
      "times": [
-      "2026-12-24T13:00",
+      "2026-12-22T12:00",
+      "2026-12-22T14:45",
       "2026-12-24T13:15"
+     ]
+    },
+    {
+     "venue": "Hampstead Everyman",
+     "times": [
+      "2026-12-22T17:00"
+     ]
+    },
+    {
+     "venue": "Harrow Vue",
+     "times": [
+      "2026-12-21T19:30"
      ]
     },
     {
      "venue": "Hatfield Odeon",
      "times": [
       "2026-12-20T20:20"
+     ]
+    },
+    {
+     "venue": "Haymarket Odeon",
+     "times": [
+      "2026-12-22T17:15"
+     ]
+    },
+    {
+     "venue": "Holloway Odeon",
+     "times": [
+      "2026-12-21T11:50"
      ]
     },
     {
@@ -707,9 +967,27 @@
      ]
     },
     {
+     "venue": "Islington Odeon",
+     "times": [
+      "2026-12-24T16:30"
+     ]
+    },
+    {
+     "venue": "Islington Screen On The Green Everyman",
+     "times": [
+      "2026-12-23T10:15"
+     ]
+    },
+    {
      "venue": "Kensal Rise Lexi",
      "times": [
-      "2026-12-21T17:20"
+      "2026-12-23T15:00"
+     ]
+    },
+    {
+     "venue": "Kingston Curzon",
+     "times": [
+      "2026-12-22T11:20"
      ]
     },
     {
@@ -727,9 +1005,35 @@
      ]
     },
     {
+     "venue": "Maida Vale Everyman",
+     "times": [
+      "2026-12-23T12:00",
+      "2026-12-24T18:30"
+     ]
+    },
+    {
+     "venue": "Muswell Hill Everyman",
+     "times": [
+      "2026-12-22T20:45",
+      "2026-12-23T12:00"
+     ]
+    },
+    {
+     "venue": "Norwood Picturehouse",
+     "times": [
+      "2026-12-20T19:00"
+     ]
+    },
+    {
      "venue": "Notting Hill Electric",
      "times": [
       "2026-12-29T13:15"
+     ]
+    },
+    {
+     "venue": "Putney Odeon",
+     "times": [
+      "2026-12-24T09:45"
      ]
     },
     {
@@ -742,8 +1046,16 @@
      ]
     },
     {
+     "venue": "Richmond Curzon",
+     "times": [
+      "2026-12-20T13:15",
+      "2026-12-22T13:45"
+     ]
+    },
+    {
      "venue": "Richmond Odeon",
      "times": [
+      "2026-12-20T12:00",
       "2026-12-20T20:20"
      ]
     },
@@ -752,6 +1064,13 @@
      "times": [
       "2026-12-19T13:10",
       "2026-12-21T13:10"
+     ]
+    },
+    {
+     "venue": "Shaftesbury Avenue Picturehouse",
+     "times": [
+      "2026-12-19T16:45",
+      "2026-12-24T13:30"
      ]
     },
     {
@@ -773,6 +1092,25 @@
      ]
     },
     {
+     "venue": "The Whiteley W1 Everyman",
+     "times": [
+      "2026-12-21T11:30",
+      "2026-12-21T13:30"
+     ]
+    },
+    {
+     "venue": "Thurrock Vue",
+     "times": [
+      "2026-12-21T18:50"
+     ]
+    },
+    {
+     "venue": "Tottenham Court Rd Odeon",
+     "times": [
+      "2026-12-23T13:15"
+     ]
+    },
+    {
      "venue": "Uxbridge Odeon",
      "times": [
       "2026-12-20T21:20"
@@ -782,6 +1120,12 @@
      "venue": "Victoria Curzon",
      "times": [
       "2026-12-22T14:15"
+     ]
+    },
+    {
+     "venue": "Walton On Thames Everyman",
+     "times": [
+      "2026-12-20T10:15"
      ]
     },
     {
@@ -801,10 +1145,16 @@
      ]
     },
     {
-     "venue": "Watford Cineworld",
+     "venue": "Wembley Cineworld",
      "times": [
-      "2026-12-19T14:40",
-      "2026-12-21T14:40"
+      "2026-12-20T20:00"
+     ]
+    },
+    {
+     "venue": "West End Odeon",
+     "times": [
+      "2026-12-20T11:00",
+      "2026-12-21T21:30"
      ]
     },
     {
@@ -814,17 +1164,29 @@
      ]
     },
     {
+     "venue": "Whitechapel Genesis",
+     "times": [
+      "2026-12-22T17:25"
+     ]
+    },
+    {
      "venue": "Wimbledon Odeon",
      "times": [
-      "2026-12-20T21:20"
+      "2026-12-20T21:20",
+      "2026-12-23T19:20"
      ]
     },
     {
      "venue": "Wood Green Cineworld",
      "times": [
       "2026-12-19T13:20",
-      "2026-12-21T13:20",
       "2026-12-21T18:20"
+     ]
+    },
+    {
+     "venue": "Wood Green Vue",
+     "times": [
+      "2026-12-21T17:20"
      ]
     }
    ],
@@ -847,7 +1209,8 @@
     {
      "venue": "Bluewater Showcase",
      "times": [
-      "2026-12-15T17:20"
+      "2026-12-15T17:20",
+      "2026-12-18T17:30"
      ]
     },
     {
@@ -857,16 +1220,24 @@
      ]
     },
     {
+     "venue": "Edmonton Lee Valley Odeon",
+     "times": [
+      "2026-12-22T11:40"
+     ]
+    },
+    {
      "venue": "Eltham Vue",
      "times": [
       "2026-12-16T11:00",
-      "2026-12-17T12:25"
+      "2026-12-17T12:25",
+      "2026-12-21T11:20"
      ]
     },
     {
      "venue": "Epsom Odeon",
      "times": [
-      "2026-12-15T14:45"
+      "2026-12-15T14:45",
+      "2026-12-22T10:45"
      ]
     },
     {
@@ -955,15 +1326,22 @@
      ]
     },
     {
-     "venue": "Uxbridge Odeon",
+     "venue": "Sutton Surrey Omniplex",
      "times": [
-      "2026-12-15T12:50"
+      "2026-12-19T10:00",
+      "2026-12-20T10:00"
      ]
     },
     {
-     "venue": "Wembley Cineworld",
+     "venue": "Thurrock Vue",
      "times": [
-      "2026-12-14T16:40"
+      "2026-12-20T13:25"
+     ]
+    },
+    {
+     "venue": "Uxbridge Odeon",
+     "times": [
+      "2026-12-15T12:50"
      ]
     }
    ],
@@ -1015,12 +1393,6 @@
      ]
     },
     {
-     "venue": "Borough Everyman",
-     "times": [
-      "2026-12-15T10:30"
-     ]
-    },
-    {
      "venue": "Bromley Vue",
      "times": [
       "2026-12-15T19:30"
@@ -1039,22 +1411,9 @@
      ]
     },
     {
-     "venue": "Edmonton Lee Valley Odeon",
-     "times": [
-      "2026-12-15T12:00"
-     ]
-    },
-    {
      "venue": "Eltham Vue",
      "times": [
-      "2026-12-14T15:05",
       "2026-12-15T19:15"
-     ]
-    },
-    {
-     "venue": "Esher Everyman",
-     "times": [
-      "2026-12-15T10:00"
      ]
     },
     {
@@ -1070,6 +1429,12 @@
      ]
     },
     {
+     "venue": "Finsbury Picturehouse",
+     "times": [
+      "2026-12-21T12:45"
+     ]
+    },
+    {
      "venue": "Fulham Broadway Vue",
      "times": [
       "2026-12-15T15:45"
@@ -1078,14 +1443,7 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-15T10:30",
       "2026-12-17T11:45"
-     ]
-    },
-    {
-     "venue": "Hampstead Everyman",
-     "times": [
-      "2026-12-15T09:30"
      ]
     },
     {
@@ -1127,7 +1485,7 @@
     {
      "venue": "Sidcup Castle",
      "times": [
-      "2026-12-14T16:40"
+      "2026-12-21T19:45"
      ]
     },
     {
@@ -1156,12 +1514,6 @@
      ]
     },
     {
-     "venue": "The Whiteley W1 Everyman",
-     "times": [
-      "2026-12-14T12:00"
-     ]
-    },
-    {
      "venue": "Thurrock Vue",
      "times": [
       "2026-12-15T18:25"
@@ -1177,12 +1529,6 @@
      "venue": "Watford Vue",
      "times": [
       "2026-12-15T17:20"
-     ]
-    },
-    {
-     "venue": "West End Odeon",
-     "times": [
-      "2026-12-14T19:30"
      ]
     },
     {
@@ -1244,12 +1590,6 @@
      ]
     },
     {
-     "venue": "Chelsea Everyman",
-     "times": [
-      "2026-12-15T10:30"
-     ]
-    },
-    {
      "venue": "Crystal Palace Everyman",
      "times": [
       "2026-12-17T09:30"
@@ -1262,15 +1602,15 @@
      ]
     },
     {
-     "venue": "Eltham Vue",
-     "times": [
-      "2026-12-16T20:40"
-     ]
-    },
-    {
      "venue": "Enfield Cineworld",
      "times": [
       "2026-12-17T16:50"
+     ]
+    },
+    {
+     "venue": "Epsom Picturehouse",
+     "times": [
+      "2026-12-19T20:30"
      ]
     },
     {
@@ -1280,27 +1620,9 @@
      ]
     },
     {
-     "venue": "Finchley Road O2 Vue",
-     "times": [
-      "2026-12-14T19:15"
-     ]
-    },
-    {
-     "venue": "Gerrards Cross Everyman",
-     "times": [
-      "2026-12-15T10:00"
-     ]
-    },
-    {
      "venue": "Greenwich Odeon",
      "times": [
       "2026-12-16T17:30"
-     ]
-    },
-    {
-     "venue": "Greenwich O2 Cineworld",
-     "times": [
-      "2026-12-14T14:40"
      ]
     },
     {
@@ -1310,27 +1632,16 @@
      ]
     },
     {
-     "venue": "Harrow Vue",
+     "venue": "Islington Odeon",
      "times": [
-      "2026-12-14T18:10"
-     ]
-    },
-    {
-     "venue": "King's Cross Everyman",
-     "times": [
-      "2026-12-14T12:15"
-     ]
-    },
-    {
-     "venue": "Leicester Square Cineworld",
-     "times": [
-      "2026-12-14T14:50"
+      "2026-12-23T09:20"
      ]
     },
     {
      "venue": "Leicester Square Odeon",
      "times": [
-      "2026-12-17T14:45"
+      "2026-12-17T14:45",
+      "2026-12-22T15:30"
      ]
     },
     {
@@ -1347,40 +1658,28 @@
      ]
     },
     {
-     "venue": "Ruislip Cineworld",
+     "venue": "Richmond Odeon",
      "times": [
-      "2026-12-14T17:40"
-     ]
-    },
-    {
-     "venue": "Shepherds Bush Westfield Vue",
-     "times": [
-      "2026-12-14T19:45"
+      "2026-12-21T21:30"
      ]
     },
     {
      "venue": "Stratford International Everyman",
      "times": [
-      "2026-12-17T09:15",
-      "2026-12-15T10:30"
+      "2026-12-17T09:15"
      ]
     },
     {
-     "venue": "Stratford Westfield Vue",
+     "venue": "Sutton Surrey Omniplex",
      "times": [
-      "2026-12-14T19:30"
-     ]
-    },
-    {
-     "venue": "Swiss Cottage Odeon",
-     "times": [
-      "2026-12-14T20:20"
+      "2026-12-21T17:40"
      ]
     },
     {
      "venue": "Tottenham Court Rd Odeon",
      "times": [
-      "2026-12-15T20:15"
+      "2026-12-15T20:15",
+      "2026-12-20T12:50"
      ]
     },
     {
@@ -1420,8 +1719,28 @@
      ]
     },
     {
+     "venue": "Bluewater Showcase",
+     "times": [
+      "2026-12-24T11:25"
+     ]
+    },
+    {
+     "venue": "Crouch End Picturehouse",
+     "times": [
+      "2026-12-24T10:00"
+     ]
+    },
+    {
+     "venue": "Dulwich Picturehouse",
+     "times": [
+      "2026-12-27T13:20",
+      "2026-12-29T16:50"
+     ]
+    },
+    {
      "venue": "Edmonton Lee Valley Odeon",
      "times": [
+      "2026-12-24T13:30",
       "2026-12-25T11:50",
       "2026-12-28T20:40"
      ]
@@ -1429,7 +1748,14 @@
     {
      "venue": "Epsom Odeon",
      "times": [
+      "2026-12-24T09:00",
       "2026-12-28T20:40"
+     ]
+    },
+    {
+     "venue": "Finsbury Picturehouse",
+     "times": [
+      "2026-12-23T12:30"
      ]
     },
     {
@@ -1449,6 +1775,7 @@
     {
      "venue": "Hatfield Odeon",
      "times": [
+      "2026-12-24T10:30",
       "2026-12-28T20:40"
      ]
     },
@@ -1466,6 +1793,18 @@
      ]
     },
     {
+     "venue": "Leicester Square Odeon",
+     "times": [
+      "2026-12-23T11:30"
+     ]
+    },
+    {
+     "venue": "Richmond Odeon",
+     "times": [
+      "2026-12-23T18:30"
+     ]
+    },
+    {
      "venue": "Ruislip Cineworld",
      "times": [
       "2026-12-27T14:20"
@@ -1474,6 +1813,7 @@
     {
      "venue": "South Woodford Odeon",
      "times": [
+      "2026-12-24T16:30",
       "2026-12-28T20:40"
      ]
     },
@@ -1486,12 +1826,26 @@
     {
      "venue": "Streatham Odeon",
      "times": [
+      "2026-12-24T09:15",
       "2026-12-28T20:40"
+     ]
+    },
+    {
+     "venue": "Thurrock Vue",
+     "times": [
+      "2026-12-24T18:00"
+     ]
+    },
+    {
+     "venue": "Tottenham Court Rd Odeon",
+     "times": [
+      "2026-12-24T20:30"
      ]
     },
     {
      "venue": "Uxbridge Odeon",
      "times": [
+      "2026-12-24T19:40",
       "2026-12-28T20:40"
      ]
     },
@@ -1508,6 +1862,12 @@
      ]
     },
     {
+     "venue": "West End Odeon",
+     "times": [
+      "2026-12-24T11:30"
+     ]
+    },
+    {
      "venue": "West India Quay Cineworld",
      "times": [
       "2026-12-27T14:50"
@@ -1516,6 +1876,7 @@
     {
      "venue": "Wimbledon Odeon",
      "times": [
+      "2026-12-24T13:30",
       "2026-12-28T20:40"
      ]
     }
@@ -1543,18 +1904,6 @@
      ]
     },
     {
-     "venue": "Crouch End Picturehouse",
-     "times": [
-      "2026-12-15T11:00"
-     ]
-    },
-    {
-     "venue": "Epsom Picturehouse",
-     "times": [
-      "2026-12-14T19:45"
-     ]
-    },
-    {
      "venue": "Hackney Picturehouse",
      "times": [
       "2026-12-17T14:45"
@@ -1575,14 +1924,13 @@
     {
      "venue": "Richmond Curzon",
      "times": [
-      "2026-12-14T15:00",
       "2026-12-16T20:30"
      ]
     },
     {
-     "venue": "Victoria Curzon",
+     "venue": "Soho Curzon",
      "times": [
-      "2026-12-14T20:45"
+      "2026-12-22T10:40"
      ]
     },
     {
@@ -1702,42 +2050,6 @@
      "times": [
       "2026-12-15T21:00"
      ]
-    },
-    {
-     "venue": "Enfield Cineworld",
-     "times": [
-      "2026-12-14T15:30"
-     ]
-    },
-    {
-     "venue": "Feltham Cineworld",
-     "times": [
-      "2026-12-14T21:00"
-     ]
-    },
-    {
-     "venue": "Islington Odeon",
-     "times": [
-      "2026-12-14T20:40"
-     ]
-    },
-    {
-     "venue": "Ruislip Cineworld",
-     "times": [
-      "2026-12-14T16:10"
-     ]
-    },
-    {
-     "venue": "The Whiteley W1 Everyman",
-     "times": [
-      "2026-12-16T21:15"
-     ]
-    },
-    {
-     "venue": "West India Quay Cineworld",
-     "times": [
-      "2026-12-14T18:00"
-     ]
     }
    ],
    "title": "Violent Night 2",
@@ -1780,27 +2092,27 @@
      ]
     },
     {
-     "venue": "Bexleyheath Cineworld",
+     "venue": "Barnet Everyman",
      "times": [
-      "2026-12-14T17:40"
+      "2026-12-23T09:15"
      ]
     },
     {
      "venue": "Bluewater Showcase",
      "times": [
-      "2026-12-14T18:35"
+      "2026-12-20T15:20"
      ]
     },
     {
-     "venue": "Epsom Odeon",
+     "venue": "Chelsea Everyman",
      "times": [
-      "2026-12-14T20:30"
+      "2026-12-21T21:15"
      ]
     },
     {
-     "venue": "Finsbury Everyman",
+     "venue": "Epsom Picturehouse",
      "times": [
-      "2026-12-14T15:45"
+      "2026-12-21T16:10"
      ]
     },
     {
@@ -1812,13 +2124,7 @@
     {
      "venue": "Leicester Square Odeon",
      "times": [
-      "2026-12-14T20:30"
-     ]
-    },
-    {
-     "venue": "Putney Odeon",
-     "times": [
-      "2026-12-14T20:00"
+      "2026-12-20T17:00"
      ]
     },
     {
@@ -1828,27 +2134,21 @@
      ]
     },
     {
-     "venue": "South Woodford Odeon",
+     "venue": "Sidcup Castle",
      "times": [
-      "2026-12-14T20:10"
-     ]
-    },
-    {
-     "venue": "Streatham Odeon",
-     "times": [
-      "2026-12-14T20:30"
-     ]
-    },
-    {
-     "venue": "Sutton Surrey Omniplex",
-     "times": [
-      "2026-12-14T16:20"
+      "2026-12-19T12:20"
      ]
     },
     {
      "venue": "The Whiteley W1 Everyman",
      "times": [
       "2026-12-16T12:45"
+     ]
+    },
+    {
+     "venue": "Uxbridge Odeon",
+     "times": [
+      "2026-12-21T12:50"
      ]
     }
    ],
@@ -1868,12 +2168,6 @@
    "runtime": "2h 7m",
    "blurb": "Musical drama starring Pedro Pascal as a renowned cellist",
    "shows": [
-    {
-     "venue": "Barbican Centre Barbican",
-     "times": [
-      "2026-12-14T17:25"
-     ]
-    },
     {
      "venue": "Crouch End Arthouse",
      "times": [
@@ -1904,12 +2198,6 @@
      "times": [
       "2026-12-16T11:40"
      ]
-    },
-    {
-     "venue": "PeckhamPlex",
-     "times": [
-      "2026-12-14T20:40"
-     ]
     }
    ],
    "title": "Behemoth!",
@@ -1936,15 +2224,17 @@
    "blurb": "Documentary. Before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move",
    "shows": [
     {
-     "venue": "Barbican Centre Barbican",
+     "venue": "Aldgate Curzon",
      "times": [
-      "2026-12-14T14:50"
+      "2026-12-24T17:20"
      ]
     },
     {
-     "venue": "Barnet Everyman",
+     "venue": "Barbican Centre Barbican",
      "times": [
-      "2026-12-14T12:30"
+      "2026-12-19T19:45",
+      "2026-12-21T15:00",
+      "2026-12-23T18:20"
      ]
     },
     {
@@ -1957,7 +2247,9 @@
      "venue": "Bloomsbury Renoir Curzon",
      "times": [
       "2026-12-15T20:30",
-      "2026-12-17T20:10"
+      "2026-12-17T20:10",
+      "2026-12-19T11:45",
+      "2026-12-21T19:50"
      ]
     },
     {
@@ -1979,6 +2271,12 @@
      ]
     },
     {
+     "venue": "Clapham Picturehouse",
+     "times": [
+      "2026-12-22T15:40"
+     ]
+    },
+    {
      "venue": "Crystal Palace Everyman",
      "times": [
       "2026-12-15T12:40"
@@ -1997,6 +2295,12 @@
      ]
     },
     {
+     "venue": "Finsbury Picturehouse",
+     "times": [
+      "2026-12-19T15:45"
+     ]
+    },
+    {
      "venue": "Greenwich Picturehouse",
      "times": [
       "2026-12-15T16:00",
@@ -2006,13 +2310,19 @@
     {
      "venue": "Hackney Castle",
      "times": [
-      "2026-12-14T12:00"
+      "2026-12-21T12:00"
      ]
     },
     {
      "venue": "Hackney Picturehouse",
      "times": [
-      "2026-12-14T14:50"
+      "2026-12-23T12:00"
+     ]
+    },
+    {
+     "venue": "Haymarket Odeon",
+     "times": [
+      "2026-12-21T13:45"
      ]
     },
     {
@@ -2024,26 +2334,27 @@
     {
      "venue": "Hoxton Curzon",
      "times": [
-      "2026-12-17T19:40"
+      "2026-12-17T19:40",
+      "2026-12-18T20:00"
+     ]
+    },
+    {
+     "venue": "Islington Odeon",
+     "times": [
+      "2026-12-21T18:40"
      ]
     },
     {
      "venue": "Islington Screen On The Green Everyman",
      "times": [
       "2026-12-17T10:45",
-      "2026-12-15T10:45"
+      "2027-01-05T10:00"
      ]
     },
     {
      "venue": "King's Cross Everyman",
      "times": [
       "2026-12-16T13:30"
-     ]
-    },
-    {
-     "venue": "Maida Vale Everyman",
-     "times": [
-      "2026-12-15T09:25"
      ]
     },
     {
@@ -2056,6 +2367,7 @@
      "venue": "Shaftesbury Avenue Picturehouse",
      "times": [
       "2026-12-16T19:30",
+      "2026-12-22T18:45",
       "2026-12-25T11:40"
      ]
     },
@@ -2081,12 +2393,6 @@
      "venue": "Wimbledon Curzon",
      "times": [
       "2026-12-17T14:20"
-     ]
-    },
-    {
-     "venue": "Wimbledon Odeon",
-     "times": [
-      "2026-12-15T12:00"
      ]
     }
    ],
@@ -2138,7 +2444,14 @@
     {
      "venue": "Bloomsbury Renoir Curzon",
      "times": [
-      "2026-12-14T14:10"
+      "2026-12-22T12:30",
+      "2026-12-23T18:10"
+     ]
+    },
+    {
+     "venue": "Hackney Castle",
+     "times": [
+      "2026-12-19T16:15"
      ]
     },
     {
@@ -2151,6 +2464,12 @@
      "venue": "Hammersmith Riverside",
      "times": [
       "2026-12-16T18:00"
+     ]
+    },
+    {
+     "venue": "Hoxton Curzon",
+     "times": [
+      "2026-12-21T15:00"
      ]
     },
     {
@@ -2168,7 +2487,8 @@
     {
      "venue": "Kingston Curzon",
      "times": [
-      "2026-12-15T17:20"
+      "2026-12-15T17:20",
+      "2026-12-23T20:40"
      ]
     },
     {
@@ -2178,22 +2498,23 @@
      ]
     },
     {
-     "venue": "Shaftesbury Avenue Picturehouse",
+     "venue": "PeckhamPlex",
      "times": [
-      "2026-12-14T15:00"
+      "2026-12-22T20:50"
      ]
     },
     {
      "venue": "Soho Curzon",
      "times": [
-      "2026-12-15T10:45"
+      "2026-12-21T11:00"
      ]
     },
     {
      "venue": "Waterloo BFI Southbank",
      "times": [
       "2026-12-17T17:55",
-      "2026-12-30T12:45"
+      "2026-12-30T12:45",
+      "2027-01-05T17:50"
      ]
     }
    ],
@@ -2253,15 +2574,35 @@
     {
      "venue": "Greenwich Odeon",
      "times": [
+      "2026-12-22T12:30",
       "2026-12-27T11:40",
       "2026-12-29T11:40"
      ]
     },
     {
+     "venue": "Harrow Vue",
+     "times": [
+      "2026-12-23T11:50"
+     ]
+    },
+    {
      "venue": "Hatfield Odeon",
      "times": [
+      "2026-12-22T13:10",
       "2026-12-27T11:40",
       "2026-12-29T14:10"
+     ]
+    },
+    {
+     "venue": "Holloway Odeon",
+     "times": [
+      "2026-12-23T09:40"
+     ]
+    },
+    {
+     "venue": "Richmond Odeon",
+     "times": [
+      "2026-12-24T09:50"
      ]
     },
     {
@@ -2274,6 +2615,7 @@
     {
      "venue": "Streatham Odeon",
      "times": [
+      "2026-12-22T11:30",
       "2026-12-27T11:40",
       "2026-12-29T11:40"
      ]
@@ -2303,15 +2645,15 @@
    "blurb": "A mischievous Cat takes on a mission to cheer up siblings Gabby and Sebastian",
    "shows": [
     {
-     "venue": "Bluewater Showcase",
+     "venue": "Epsom Picturehouse",
      "times": [
-      "2026-12-16T16:25"
+      "2026-12-18T10:30"
      ]
     },
     {
-     "venue": "Holloway Odeon",
+     "venue": "Harrow Vue",
      "times": [
-      "2026-12-14T17:50"
+      "2026-12-20T12:15"
      ]
     },
     {
@@ -2321,15 +2663,27 @@
      ]
     },
     {
-     "venue": "Muswell Hill Everyman",
+     "venue": "Kingston Odeon",
      "times": [
-      "2026-12-15T09:45"
+      "2026-12-22T10:20"
      ]
     },
     {
-     "venue": "Victoria Curzon",
+     "venue": "PeckhamPlex",
      "times": [
-      "2026-12-22T14:45"
+      "2026-12-20T12:30"
+     ]
+    },
+    {
+     "venue": "South Woodford Odeon",
+     "times": [
+      "2026-12-22T09:30"
+     ]
+    },
+    {
+     "venue": "Wimbledon Odeon",
+     "times": [
+      "2026-12-21T11:40"
      ]
     }
    ],
@@ -2367,27 +2721,15 @@
    "blurb": "George considers suicide, when a guardian angel intervenes showing him what his hometown would be like without him",
    "shows": [
     {
-     "venue": "Chelsea Everyman",
+     "venue": "Covent Garden Garden cinema",
      "times": [
-      "2026-12-14T12:00"
+      "2026-12-22T15:00"
      ]
     },
     {
-     "venue": "Crystal Palace Everyman",
+     "venue": "King's Cross Everyman",
      "times": [
-      "2026-12-14T12:00"
-     ]
-    },
-    {
-     "venue": "Hampstead Everyman",
-     "times": [
-      "2026-12-14T13:00"
-     ]
-    },
-    {
-     "venue": "Islington Screen On The Green Everyman",
-     "times": [
-      "2026-12-14T12:15"
+      "2026-12-15T12:15"
      ]
     },
     {
@@ -2448,32 +2790,42 @@
    ]
   },
   {
-   "id": "beingheumann",
+   "id": "primetime",
    "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/beingheumann.jpg",
-   "trailer": "https://www.youtube.com/watch?v=CQp2pUXLvJk",
-   "rating": "12A",
-   "runtime": "2h 07m",
-   "blurb": "True story of Judith Heumann, the activist who helped fight for laws for individuals with disabilities",
+   "poster": "https://www.yourlocalcinema.com/primetime.jpg",
+   "trailer": "https://www.youtube.com/watch?v=5fHXyqQOKL8",
+   "rating": "18",
+   "runtime": "1h 49m",
+   "blurb": "Thriller. Robert Pattinson stars as a journalist on reality TV series 'To Catch a Predator'",
    "shows": [
     {
-     "venue": "Hertford Beam The Wash",
+     "venue": "Haymarket Odeon",
      "times": [
-      "2027-01-21T19:00"
+      "2026-12-17T14:30"
      ]
     }
    ],
-   "title": "Being Heumann",
-   "image": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-   "tmdb": 1050981,
-   "overview": "Scrappy, defiant, and done being treated like a burden, Judy Heumann turns her outrage into a revolution. In 1977, she and more than 100 disability rights protestors send a very loud message: The system is broken—not us.",
-   "released": "2026-11-06",
-   "genre": "Drama",
+   "title": "Primetime",
+   "image": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+   "tmdb": 1375441,
+   "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
+   "released": "2026-09-23",
+   "genre": "Thriller",
    "ratings": [
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "7.0 / 10"
+    },
     {
      "source": "Rotten Tomatoes",
      "kind": "Critics",
-     "value": "90%"
+     "value": "87%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "68 / 100"
     }
    ]
   },
@@ -2504,87 +2856,6 @@
      "source": "Rotten Tomatoes",
      "kind": "Critics",
      "value": "35%"
-    }
-   ]
-  },
-  {
-   "id": "primetime",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/primetime.jpg",
-   "trailer": "https://www.youtube.com/watch?v=5fHXyqQOKL8",
-   "rating": "18",
-   "runtime": "1h 49m",
-   "blurb": "Thriller. Robert Pattinson stars as a journalist on reality TV series 'To Catch a Predator'",
-   "shows": [
-    {
-     "venue": "Haymarket Odeon",
-     "times": [
-      "2026-12-14T20:30",
-      "2026-12-17T14:30"
-     ]
-    }
-   ],
-   "title": "Primetime",
-   "image": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
-   "tmdb": 1375441,
-   "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
-   "released": "2026-09-23",
-   "genre": "Thriller",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "kind": "",
-     "value": "7.0 / 10"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "87%"
-    },
-    {
-     "source": "Metacritic",
-     "kind": "Critics",
-     "value": "68 / 100"
-    }
-   ]
-  },
-  {
-   "id": "wildwood",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/wildwood.jpg",
-   "trailer": "https://www.youtube.com/watch?v=VViTryB90bw",
-   "rating": "12A",
-   "runtime": "2h 20m",
-   "blurb": "Adventure. Prue launches a rescue mission into an enchanted forest to rescue her baby brother",
-   "shows": [
-    {
-     "venue": "Dulwich Picturehouse",
-     "times": [
-      "2026-12-14T16:50"
-     ]
-    }
-   ],
-   "title": "Wildwood",
-   "image": "https://image.tmdb.org/t/p/w1280/78R00KAKlasWHJOUnKynItIQvuD.jpg",
-   "tmdb": 791523,
-   "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-   "released": "2026-10-22",
-   "genre": "Animation",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "kind": "",
-     "value": "8.7 / 10"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "97%"
-    },
-    {
-     "source": "Metacritic",
-     "kind": "Critics",
-     "value": "88 / 100"
     }
    ]
   },
