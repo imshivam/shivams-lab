@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:08+00:00",
+ "updated": "2026-12-17T11:48+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-25",
@@ -31,7 +31,6 @@
     {
      "venue": "Ealing Picturehouse",
      "times": [
-      "2026-12-16T17:45",
       "2026-12-17T15:45",
       "2026-12-20T10:00",
       "2026-12-22T16:30"
@@ -150,8 +149,6 @@
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2026-12-16T16:15",
-      "2026-12-16T20:00",
       "2026-12-17T20:00",
       "2026-12-18T11:30",
       "2026-12-18T16:00",
@@ -169,7 +166,6 @@
     {
      "venue": "Edmonton Lee Valley Odeon",
      "times": [
-      "2026-12-16T17:00",
       "2026-12-17T17:15",
       "2026-12-20T07:50",
       "2026-12-20T11:30",
@@ -195,7 +191,6 @@
     {
      "venue": "Enfield Cineworld",
      "times": [
-      "2026-12-16T16:10",
       "2026-12-18T13:30",
       "2026-12-20T18:50",
       "2026-12-24T18:30"
@@ -204,7 +199,6 @@
     {
      "venue": "Epsom Odeon",
      "times": [
-      "2026-12-16T16:20",
       "2026-12-17T17:10",
       "2026-12-20T09:30",
       "2026-12-21T21:40",
@@ -229,9 +223,6 @@
     {
      "venue": "Feltham Cineworld",
      "times": [
-      "2026-12-16T14:00",
-      "2026-12-16T16:40",
-      "2026-12-16T17:30",
       "2026-12-16T21:30",
       "2026-12-17T20:30",
       "2026-12-18T13:50",
@@ -243,7 +234,6 @@
     {
      "venue": "Finchley North Vue",
      "times": [
-      "2026-12-16T15:05",
       "2026-12-17T11:45",
       "2026-12-17T15:05",
       "2026-12-22T21:40"
@@ -274,7 +264,6 @@
     {
      "venue": "Fulham Broadway Vue",
      "times": [
-      "2026-12-16T12:15",
       "2026-12-17T12:15"
      ]
     },
@@ -297,9 +286,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-16T15:15",
-      "2026-12-16T18:00",
-      "2026-12-16T19:30",
       "2026-12-17T18:00",
       "2026-12-17T19:00",
       "2026-12-18T15:30",
@@ -316,7 +302,6 @@
     {
      "venue": "Greenwich O2 Cineworld",
      "times": [
-      "2026-12-16T15:30",
       "2026-12-17T14:50",
       "2026-12-18T15:30",
       "2026-12-20T15:30",
@@ -345,7 +330,6 @@
     {
      "venue": "Hatfield Odeon",
      "times": [
-      "2026-12-16T20:30",
       "2026-12-17T17:10",
       "2026-12-20T09:30",
       "2026-12-21T20:00",
@@ -355,7 +339,6 @@
     {
      "venue": "Haymarket Odeon",
      "times": [
-      "2026-12-16T17:00",
       "2026-12-17T21:15",
       "2026-12-20T10:20",
       "2026-12-23T13:00"
@@ -374,7 +357,6 @@
     {
      "venue": "Hounslow Cineworld",
      "times": [
-      "2026-12-16T16:40",
       "2026-12-18T15:40",
       "2026-12-19T15:40"
      ]
@@ -382,7 +364,6 @@
     {
      "venue": "Ilford Cineworld",
      "times": [
-      "2026-12-16T16:40",
       "2026-12-18T14:10",
       "2026-12-20T14:10"
      ]
@@ -410,14 +391,12 @@
     {
      "venue": "Kingston Curzon",
      "times": [
-      "2026-12-16T14:00",
       "2026-12-24T16:00"
      ]
     },
     {
      "venue": "Kingston Odeon",
      "times": [
-      "2026-12-16T19:45",
       "2026-12-16T22:45",
       "2026-12-17T10:00",
       "2026-12-17T13:45",
@@ -492,7 +471,6 @@
     {
      "venue": "Richmond Odeon",
      "times": [
-      "2026-12-16T16:45",
       "2026-12-17T20:40",
       "2026-12-20T09:30",
       "2026-12-22T18:00"
@@ -501,7 +479,6 @@
     {
      "venue": "Ruislip Cineworld",
      "times": [
-      "2026-12-16T16:40",
       "2026-12-18T14:30",
       "2026-12-20T14:30"
      ]
@@ -552,7 +529,6 @@
     {
      "venue": "Streatham Odeon",
      "times": [
-      "2026-12-16T16:40",
       "2026-12-17T17:10",
       "2026-12-20T09:30",
       "2026-12-21T21:00",
@@ -587,7 +563,6 @@
     {
      "venue": "Tottenham Court Rd Odeon",
      "times": [
-      "2026-12-16T14:20",
       "2026-12-17T10:00",
       "2026-12-21T14:20",
       "2026-12-22T21:40"
@@ -617,7 +592,6 @@
     {
      "venue": "Wandsworth Cineworld",
      "times": [
-      "2026-12-16T16:10",
       "2026-12-18T15:30",
       "2026-12-20T14:30"
      ]
@@ -625,7 +599,6 @@
     {
      "venue": "Watford Cineworld",
      "times": [
-      "2026-12-16T16:40",
       "2026-12-18T13:50",
       "2026-12-20T13:50"
      ]
@@ -641,7 +614,6 @@
     {
      "venue": "Wembley Cineworld",
      "times": [
-      "2026-12-16T16:40",
       "2026-12-18T14:10",
       "2026-12-20T14:10"
      ]
@@ -649,7 +621,6 @@
     {
      "venue": "West India Quay Cineworld",
      "times": [
-      "2026-12-16T16:40",
       "2026-12-18T14:40"
      ]
     },
@@ -693,7 +664,6 @@
     {
      "venue": "Wood Green Vue",
      "times": [
-      "2026-12-16T16:10",
       "2026-12-17T18:40"
      ]
     }
@@ -1285,33 +1255,9 @@
      ]
     },
     {
-     "venue": "Finchley Road O2 Vue",
-     "times": [
-      "2026-12-16T12:05"
-     ]
-    },
-    {
-     "venue": "Islington Vue",
-     "times": [
-      "2026-12-16T16:40"
-     ]
-    },
-    {
      "venue": "Kensal Rise Lexi",
      "times": [
       "2026-12-23T12:40"
-     ]
-    },
-    {
-     "venue": "PeckhamPlex",
-     "times": [
-      "2026-12-16T18:00"
-     ]
-    },
-    {
-     "venue": "Shepherds Bush Westfield Vue",
-     "times": [
-      "2026-12-16T12:30"
      ]
     },
     {
@@ -1331,12 +1277,6 @@
      "venue": "Thurrock Vue",
      "times": [
       "2026-12-20T13:25"
-     ]
-    },
-    {
-     "venue": "Walthamstow Forest Cinema",
-     "times": [
-      "2026-12-15T11:10"
      ]
     }
    ],
@@ -1370,12 +1310,6 @@
      ]
     },
     {
-     "venue": "Borehamwood Reel",
-     "times": [
-      "2026-11-24T16:40"
-     ]
-    },
-    {
      "venue": "Clapham Picturehouse",
      "times": [
       "2026-12-17T11:00"
@@ -1402,14 +1336,7 @@
     {
      "venue": "Sidcup Castle",
      "times": [
-      "2026-12-14T16:40",
       "2026-12-21T19:45"
-     ]
-    },
-    {
-     "venue": "White City Electric",
-     "times": [
-      "2026-12-15T13:00"
      ]
     }
    ],
@@ -1453,12 +1380,6 @@
      ]
     },
     {
-     "venue": "Egham Everyman",
-     "times": [
-      "2026-12-16T14:45"
-     ]
-    },
-    {
      "venue": "Epsom Picturehouse",
      "times": [
       "2026-12-19T20:30"
@@ -1468,12 +1389,6 @@
      "venue": "Gerrards Cross Everyman",
      "times": [
       "2026-12-17T14:30"
-     ]
-    },
-    {
-     "venue": "Greenwich Odeon",
-     "times": [
-      "2026-12-16T17:30"
      ]
     },
     {
@@ -1492,7 +1407,6 @@
     {
      "venue": "Piccadilly Circus Vue",
      "times": [
-      "2026-12-16T13:20",
       "2026-12-20T09:40"
      ]
     },
@@ -1518,12 +1432,6 @@
      "venue": "Tottenham Court Rd Odeon",
      "times": [
       "2026-12-20T12:50"
-     ]
-    },
-    {
-     "venue": "Walthamstow Forest Cinema",
-     "times": [
-      "2026-12-16T13:30"
      ]
     },
     {
@@ -1799,12 +1707,6 @@
      ]
     },
     {
-     "venue": "Richmond Curzon",
-     "times": [
-      "2026-12-16T20:30"
-     ]
-    },
-    {
      "venue": "Soho Curzon",
      "times": [
       "2026-12-22T10:40"
@@ -1914,46 +1816,6 @@
    "genre": "Horror"
   },
   {
-   "id": "violentnight",
-   "page": "https://www.yourlocalcinema.com/violentnight.html",
-   "poster": "https://www.yourlocalcinema.com/violentnight.jpg",
-   "trailer": "https://www.youtube.com/watch?v=FmM2giDwLAE",
-   "rating": "15",
-   "runtime": "1h 50m",
-   "blurb": "Comedy. Stranded in a shopping mall, Santa and his wife take on a ruthless gangster",
-   "shows": [
-    {
-     "venue": "Walthamstow Forest Cinema",
-     "times": [
-      "2026-12-15T17:30"
-     ]
-    }
-   ],
-   "title": "Violent Night 2",
-   "image": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-   "tmdb": 1078446,
-   "overview": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-   "released": "2026-12-02",
-   "genre": "Action",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "kind": "",
-     "value": "6.2 / 10"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "43%"
-    },
-    {
-     "source": "Metacritic",
-     "kind": "Critics",
-     "value": "48 / 100"
-    }
-   ]
-  },
-  {
    "id": "ebenezer",
    "page": "https://www.yourlocalcinema.com/ebenezer.html",
    "poster": "https://www.yourlocalcinema.com/ebenezer.jpg",
@@ -2017,12 +1879,6 @@
      ]
     },
     {
-     "venue": "The Whiteley W1 Everyman",
-     "times": [
-      "2026-12-16T12:45"
-     ]
-    },
-    {
      "venue": "Uxbridge Odeon",
      "times": [
       "2026-12-21T12:50"
@@ -2031,7 +1887,6 @@
     {
      "venue": "Walthamstow Forest Cinema",
      "times": [
-      "2026-12-15T17:25",
       "2026-12-22T16:55"
      ]
     }
@@ -2059,12 +1914,6 @@
      ]
     },
     {
-     "venue": "Crouch End Arthouse",
-     "times": [
-      "2026-12-16T12:15"
-     ]
-    },
-    {
      "venue": "Kilburn Kiln Cinema NW6",
      "times": [
       "2026-12-19T13:00",
@@ -2074,7 +1923,7 @@
     {
      "venue": "Muswell Hill Everyman",
      "times": [
-      "2026-12-16T11:40"
+      "2026-12-17T10:00"
      ]
     }
    ],
@@ -2116,12 +1965,6 @@
      ]
     },
     {
-     "venue": "Belsize Park Everyman",
-     "times": [
-      "2026-12-16T10:00"
-     ]
-    },
-    {
      "venue": "Bloomsbury Renoir Curzon",
      "times": [
       "2026-12-17T20:10",
@@ -2130,27 +1973,9 @@
      ]
     },
     {
-     "venue": "Borough Everyman",
-     "times": [
-      "2026-12-16T13:00"
-     ]
-    },
-    {
      "venue": "Clapham Picturehouse",
      "times": [
       "2026-12-22T15:40"
-     ]
-    },
-    {
-     "venue": "Egham Everyman",
-     "times": [
-      "2026-12-16T11:00"
-     ]
-    },
-    {
-     "venue": "Esher Everyman",
-     "times": [
-      "2026-12-16T11:00"
      ]
     },
     {
@@ -2204,41 +2029,15 @@
      ]
     },
     {
-     "venue": "King's Cross Everyman",
-     "times": [
-      "2026-12-16T13:30"
-     ]
-    },
-    {
-     "venue": "Norwood Picturehouse",
-     "times": [
-      "2026-12-16T19:30"
-     ]
-    },
-    {
      "venue": "Shaftesbury Avenue Picturehouse",
      "times": [
-      "2026-12-16T19:30",
       "2026-12-22T18:45",
       "2026-12-25T11:40"
      ]
     },
     {
-     "venue": "Soho Curzon",
-     "times": [
-      "2026-12-16T11:40"
-     ]
-    },
-    {
-     "venue": "Stratford International Everyman",
-     "times": [
-      "2026-12-16T14:30"
-     ]
-    },
-    {
      "venue": "Victoria Curzon",
      "times": [
-      "2026-12-16T20:15",
       "2026-12-19T12:45"
      ]
     },
@@ -2308,18 +2107,6 @@
      ]
     },
     {
-     "venue": "Hackney Picturehouse",
-     "times": [
-      "2026-12-16T12:30"
-     ]
-    },
-    {
-     "venue": "Hammersmith Riverside",
-     "times": [
-      "2026-12-16T18:00"
-     ]
-    },
-    {
      "venue": "Hoxton Curzon",
      "times": [
       "2026-12-21T15:00"
@@ -2344,21 +2131,9 @@
      ]
     },
     {
-     "venue": "Notting Hill Electric",
-     "times": [
-      "2026-12-15T12:45"
-     ]
-    },
-    {
      "venue": "PeckhamPlex",
      "times": [
       "2026-12-22T20:50"
-     ]
-    },
-    {
-     "venue": "Sidcup Castle",
-     "times": [
-      "2026-12-13T13:30"
      ]
     },
     {
@@ -2737,25 +2512,6 @@
    ]
   },
   {
-   "id": "thedevils",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/thedevils.jpg",
-   "trailer": "https://www.youtube.com/watch?v=YXURZFQfZ10",
-   "rating": "18",
-   "runtime": "1h 54m",
-   "blurb": "Ken Russell's blasphemous masterpiece, restored to its intended fury",
-   "shows": [
-    {
-     "venue": "Waterloo BFI Southbank",
-     "times": [
-      "2026-12-15T18:10"
-     ]
-    }
-   ],
-   "title": "Ken Russell's The Devils",
-   "image": "https://i.ytimg.com/vi/YXURZFQfZ10/maxresdefault.jpg"
-  },
-  {
    "id": "wildhorsenine",
    "page": "https://www.yourlocalcinema.com/more.html",
    "poster": "https://www.yourlocalcinema.com/wildhorsenine.jpg",
@@ -2765,9 +2521,9 @@
    "blurb": "Dark comedy with John Malkovich and Sam Rockwell. A trio of CIA agents snipe and bicker as they await their latest mission",
    "shows": [
     {
-     "venue": "Islington Screen On The Green Everyman",
+     "venue": "Shaftesbury Avenue Picturehouse",
      "times": [
-      "2026-12-16T09:45"
+      "2026-12-21T11:40"
      ]
     }
    ],
