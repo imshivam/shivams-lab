@@ -1,6 +1,7 @@
 # London Events Scout changelog
 
 ## 18 December 2026
+- 1.5: the close button sits in the corner of the picture, inside the content, instead of at the edge of the window. On a wide screen it had drifted far to the right.
 - 1.4: an open event now has a round close button that stays in the top right corner while you scroll, instead of "All events" at the top. Shivam had to scroll back up to leave a long event. On phones the picture now starts at the very top.
 - 1.3: every place name is a dotted link that opens the venue in Google Maps, so it's easy to pick out and check without changing the layout. Each venue was checked on the map.
 - 1.2: every event has one to three tags under its title: what it is, what kind, and why it's special. Titles alone didn't say what an event was about. The tags come from one fixed list.
