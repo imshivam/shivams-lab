@@ -1,6 +1,7 @@
 # London Events Scout changelog
 
 ## 18 December 2026
+- Evening update: added two finds, Peter Frankopan at the Barbican and Elderbrook at Rough Trade East. Elderbrook has already sold out, and it is a DJ set and signing, not a live show. Ink now has its start time, 6:45pm, and is selling fast.
 - 1.7: pictures have very slightly rounded corners (6px, 4px on the small ones), so they look a little softer. Pictures that run edge to edge on phones stay square.
 - 1.6: opening an event now has motion. The picture you tapped grows into the big one while the list fades away, and it goes back to its place when you close. Half a second to open, a little quicker to close. With Reduce Motion on, it is only a soft fade.
 - 1.5: the close button sits in the corner of the picture, inside the content, instead of at the edge of the window. On a wide screen it had drifted far to the right.

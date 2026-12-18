@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "events": [
+  {
+   "id": "peter-frankopan",
+   "found": "2026-12-18",
+   "title": "Peter Frankopan: A New History of Our Future",
+   "tags": [
+    "Talk",
+    "History",
+    "Politics"
+   ],
+   "url": "https://www.eventbrite.co.uk/e/a-new-history-of-our-future-with-peter-frankopan-tickets-2000575651628",
+   "lede": "The historian behind The Silk Roads on the seven forces shaping today's world, from the war in Ukraine to AI, with time for your questions.",
+   "start": "2027-01-18T19:00",
+   "end": "2027-01-18T20:30",
+   "when": "Mon 18 Jan, 7pm to 8:30pm, Barbican Hall. From £29.99 to £89.99.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale. No refunds."
+    ],
+    [
+     "Needs",
+     "nothing. Intelligence Squared members get 15% off."
+    ]
+   ],
+   "site": "Eventbrite",
+   "pos": "0% 50%",
+   "order": 1,
+   "place": "Barbican Hall",
+   "map": "Barbican Hall, Barbican Centre, London"
+  },
+  {
+   "id": "elderbrook",
+   "found": "2026-12-18",
+   "title": "Elderbrook DJ set and album signing",
+   "tags": [
+    "DJ set",
+    "Electronic",
+    "Album launch"
+   ],
+   "url": "https://dice.fm/event/vvpbbd-elderbrook-dj-set-signing-26th-jan-rough-trade-east-london-london-tickets",
+   "lede": "The voice of Cola playing a 300-capacity record shop for his new album, Heart on a Wire, then signing copies.",
+   "start": "2027-01-26T19:00",
+   "when": "Tue 26 Jan, doors 7pm, DJ set 8pm, signing 9pm, Rough Trade East, Brick Lane. £16.36 with the CD, or £32.27 with the LP.",
+   "status": "sold out",
+   "facts": [
+    [
+     "Tickets",
+     "sold out. You can join the waiting list on the DICE page."
+    ],
+    [
+     "Changed",
+     "first listed as a live show, but the booking page says it's a DJ set and signing."
+    ]
+   ],
+   "site": "DICE",
+   "pos": "50% 20%",
+   "order": 2,
+   "place": "Rough Trade East, Brick Lane",
+   "map": "Rough Trade East, London"
+  },
   {
    "id": "a-long-winter",
    "found": "2026-12-17",
@@ -558,13 +619,13 @@
    ],
    "url": "https://www.picturehouses.com/movie-details/000/HO00019075/ink-q-a-with-danny-boyle",
    "lede": "Danny Boyle's new film, with Jack O'Connell, Guy Pearce and Claire Foy, four days before it opens. Boyle in person.",
-   "start": "2027-01-04",
-   "when": "Mon 4 Jan, Picturehouse Central. I couldn't read the start time or price.",
+   "start": "2027-01-04T18:45",
+   "when": "Mon 4 Jan, 6:45pm, Picturehouse Central. I couldn't read the price.",
    "status": "on sale",
    "facts": [
     [
      "Tickets",
-     "on sale. Choose Picturehouse Central, because the other cinemas only get a live broadcast of the Q&A."
+     "selling fast, the cinema's page says. Choose Picturehouse Central, because the other cinemas only get a live broadcast of the Q&A."
     ]
    ],
    "site": "Picturehouse",
