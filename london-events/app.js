@@ -39,7 +39,7 @@
     l.forEach(e => by.set(day(e), [...(by.get(day(e)) || []), e]));
     return `<div class="days">${[...by].map(([d, es]) => `<section class="day"><h3><time datetime="${d}">${part(d, { day: 'numeric', month: 'long' })}<span>${part(d, { weekday: 'long' })}</span></time></h3><div>${es.map(row).join('')}</div></section>`).join('')}</div>`;
   };
-  const one = e => `<div class="one"><button class="back" type="button" autofocus>← All events</button>${pic(e)}<p class="credit">Picture: ${esc(e.site)}</p><h2 id="sheet-title">${esc(e.title)}</h2>${tags(e)}<div class="body"><p class="lede">${esc(e.lede)}</p><div>${facts(e)}${act(e)}</div></div></div>`;
+  const one = e => `<button class="close" type="button" aria-label="Close, back to all events" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="one">${pic(e)}<p class="credit">Picture: ${esc(e.site)}</p><h2 id="sheet-title">${esc(e.title)}</h2>${tags(e)}<div class="body"><p class="lede">${esc(e.lede)}</p><div>${facts(e)}${act(e)}</div></div></div>`;
 
   fetch('events.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(({ updated, events }) => {
     const by = (a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : 0;
@@ -61,7 +61,7 @@
     let opened = false;
     $main.addEventListener('click', ev => { if (ev.target.closest('.card h4 a')) opened = true; });
     const leave = () => { if (opened) { opened = false; history.back(); } else { history.replaceState(null, '', location.pathname); show(); } };
-    $sheet.addEventListener('click', ev => { if (ev.target.closest('.back')) leave(); });
+    $sheet.addEventListener('click', ev => { if (ev.target.closest('.close')) leave(); });
     $sheet.addEventListener('cancel', ev => { ev.preventDefault(); leave(); });
     addEventListener('hashchange', show);
     show();
