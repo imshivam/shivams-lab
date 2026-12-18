@@ -20,18 +20,29 @@
   /* ---------- settings: kept in the address, so a link brings back the exact look ---------- */
   const KEYS = ['a', 'b', 'energy', 'strength'];
   const KINDS = ['push', 'pull', 'swirl', 'own'];
-  const base = e => ({ a: e.a[1], b: e.b[1], energy: e.energy, strength: e.strength, kind: e.kind, sens: .5 });
+  const ROLLS = ['drift', 'stretch', 'rush', 'mix'];
+  const base = e => ({ a: e.a[1], b: e.b[1], energy: e.energy, strength: e.strength, kind: e.kind, sens: .5, roll: 'mix', pace: .5 });
   const own = Object.fromEntries(E.map(e => [e.id, base(e)]));   // every effect remembers its own sliders
-  const st = { fx: E[0], pal: P[0], dark: matchMedia('(prefers-color-scheme: dark)').matches, cursor: true };
+  const st = { fx: E[0], pal: P[0], dark: matchMedia('(prefers-color-scheme: dark)').matches, cursor: true, scroll: true };
+  // the address after the sliders: cursor style and sensitivity, then scroll style and sensitivity; 'off' stands alone.
+  // Links made before 1.1 have neither, links made before 1.2 have no scroll part: those get the usual mix
+  const ends = h => {
+    const r = h.slice(7), take = l => { const k = r.shift(); if (k === 'off') return { off: true }; const v = parseInt(r.shift(), 10); return l.includes(k) ? { k, v: v >= 0 && v <= 100 ? v : 50 } : null; };
+    return { cur: take(KINDS), scr: take(ROLLS) || { k: 'mix', v: 50 } };
+  };
   const read = () => {
     const h = location.hash.slice(1).split('.');
     const f = E.find(e => e.id === h[0]); if (!f) return;
     st.fx = f; st.pal = P.find(p => p.id === h[1]) || st.pal; st.dark = h[2] === 'dark';
     KEYS.forEach((k, i) => { const v = parseInt(h[3 + i], 10); if (v >= 0 && v <= 100) own[f.id][k] = v / 100; });
-    // last two parts: how the cursor behaves. Links made before 1.1 don't have them
-    if (h[7]) { st.cursor = h[7] !== 'off'; if (KINDS.includes(h[7])) own[f.id].kind = h[7]; const v = parseInt(h[8], 10); if (v >= 0 && v <= 100) own[f.id].sens = v / 100; }
+    const { cur, scr } = ends(h);
+    if (cur) { st.cursor = !cur.off; if (cur.k) { own[f.id].kind = cur.k; own[f.id].sens = cur.v / 100; } }
+    st.scroll = !scr.off; if (scr.k) { own[f.id].roll = scr.k; own[f.id].pace = scr.v / 100; }
   };
-  const link = () => [st.fx.id, st.pal.id, st.dark ? 'dark' : 'light', ...KEYS.map(k => Math.round(own[st.fx.id][k] * 100)), ...(st.cursor ? [own[st.fx.id].kind, Math.round(own[st.fx.id].sens * 100)] : ['off'])].join('.');
+  const link = () => {
+    const s = own[st.fx.id], n = x => Math.round(x * 100);
+    return [st.fx.id, st.pal.id, st.dark ? 'dark' : 'light', ...KEYS.map(k => n(s[k])), ...(st.cursor ? [s.kind, n(s.sens)] : ['off']), ...(st.scroll ? [s.roll, n(s.pace)] : ['off'])].join('.');
+  };
   const save = () => { history.replaceState(null, '', '#' + link()); drawSaved(); };
   read();
 
@@ -39,7 +50,7 @@
   const canvas = $('bg'), gl = canvas.getContext('webgl2', { antialias: false, alpha: false, powerPreference: 'low-power' });
   const note = t => { $('note').textContent = t; };
   let progs = {}, scale = 1, W = 0, H = 0, dpr = 1;
-  const NAMES = ['uRes', 'uDpr', 'uT', 'uS', 'uV', 'uP', 'uA', 'uB', 'uK', 'uDark', 'uFlat', 'uCalm', 'uKind', 'uSens', 'uRaw', 'uM', 'uW', 'uC', 'uTap'];
+  const NAMES = ['uRes', 'uDpr', 'uT', 'uS', 'uV', 'uP', 'uA', 'uB', 'uK', 'uDark', 'uFlat', 'uCalm', 'uKind', 'uSens', 'uRaw', 'uX', 'uY', 'uM', 'uW', 'uC', 'uTap'];
   const prog = e => {
     if (progs[e.id]) return progs[e.id];
     const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS) && !gl.isContextLost()) console.error(e.id, gl.getShaderInfoLog(s)); return s; };
@@ -67,6 +78,7 @@
     gl.uniform1f(u.uA, s.a); gl.uniform1f(u.uB, s.b); gl.uniform1f(u.uK, o.k);
     gl.uniform1f(u.uDark, st.dark ? 1 : 0); gl.uniform1f(u.uFlat, o.flat); gl.uniform1f(u.uCalm, e.calm);
     gl.uniform1f(u.uKind, KINDS.indexOf(s.kind)); gl.uniform1f(u.uSens, s.sens); gl.uniform1f(u.uRaw, e.raw);
+    gl.uniform1f(u.uX, o.x || 0); gl.uniform1f(u.uY, o.y || 0);
     gl.uniform2f(u.uM, o.mx, o.my); gl.uniform2f(u.uW, o.wx, o.wy);
     gl.uniform3fv(u.uC, colours()); gl.uniform3fv(u.uTap, o.taps);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
@@ -83,9 +95,9 @@
     size();
     const s = own[st.fx.id], U = unit(), n = now(), tp = new Float32Array(12).fill(9);
     taps.slice(-4).forEach((q, i) => tp.set([q.x / U, q.y / U, n - q.t], i * 3));
-    const live = s.energy * 2;
+    const g = st.scroll ? s.pace * 2 : 0, is = (...l) => l.includes(s.roll) ? g : 0;
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
-    paint(st.fx, { w: canvas.width, h: canvas.height, dpr, t: me.t, s: scrollY / H, v: me.v * live, on: st.cursor ? me.on : 0, mx: me.x / U, my: me.y / U,
+    paint(st.fx, { w: canvas.width, h: canvas.height, dpr, t: me.t, s: scrollY / H * is('drift', 'mix'), v: me.v * is('mix'), x: me.v * is('stretch') * 1.3, y: scrollY / H, on: st.cursor ? me.on : 0, mx: me.x / U, my: me.y / U,
       wx: me.vx / U, wy: me.vy / U, k: s.strength * 1.25, flat: 0, taps: st.cursor ? tp : NOTAPS, set: s });
   };
 
@@ -122,7 +134,8 @@
     me.vx += ((me.x - ox) / dt * .25 - me.vx) * f; me.vy += ((me.y - oy) / dt * .25 - me.vy) * f;
     me.on += (me.want - me.on) * (1 - Math.exp(-dt * (me.want ? 6 : 2)));
     me.wind *= Math.exp(-dt * 1.8);
-    me.t += dt * s.energy * 2 * (1 + Math.abs(me.v) * 1.6) + me.wind * dt;
+    const rush = !st.scroll ? 0 : s.roll === 'rush' ? 4.5 : s.roll === 'mix' ? 1.6 : 0;
+    me.t += dt * (s.energy * 2 + Math.abs(me.v) * rush * s.pace * 2) + me.wind * dt;
     // if the device can't keep up, draw fewer pixels rather than stutter
     if (raw > 40 && raw < 200) slow++; else slow = Math.max(0, slow - .5);
     if (slow > 30 && scale > .5) { scale *= .8; slow = 0; }
@@ -147,17 +160,19 @@
   $('tiles').innerHTML = E.map(e => `<button type="button" class="tile" data-id="${e.id}"><canvas width="${TW}" height="${TH}" aria-hidden="true"></canvas>${e.name}</button>`).join('');
   $('swatches').innerHTML = P.map(p => `<button type="button" class="sw" data-id="${p.id}" aria-label="${p.name}" title="${p.name}"><i style="background:conic-gradient(from 45deg,${p.c.map((c, i) => `${c} ${i * 25}% ${i * 25 + 25}%`).join(',')})"></i></button>`).join('');
   const hand = matchMedia('(hover: none)').matches ? 'finger' : 'cursor';
-  if (hand === 'finger') $('cursorlabel').textContent = 'Touch effect';
+  if (hand === 'finger') document.querySelector('[data-tab=cursor]').textContent = 'Touch';
+  $('cursorlabel').textContent = hand === 'finger' ? 'React to touch' : 'React to the cursor';
   const OWN = { silk: 'the colours get stronger around it', stage: 'the lights turn to face it', dots: 'the dots get bigger around it', waves: 'the lines rise up around it', contours: 'a hill grows under it', glass: 'a patch of colour follows it', pixels: 'the squares fill in around it', water: 'the colours get stronger around it', city: 'the lights get stronger around it' };
   const tip = (text, name) => `<button type="button" class="i" aria-label="About ${esc(name)}" data-tip="${esc(text)}"><span aria-hidden="true">i</span></button>`;
   const slide = (k, n, info) => { const v = Math.round(own[st.fx.id][k] * 100); return `<div class="slide"><span class="name"><label for="s-${k}">${n}</label>${tip(info, n)}</span><input id="s-${k}" type="range" min="0" max="100" value="${v}" data-k="${k}" style="--v:${v}%"><output for="s-${k}">${v}</output></div>`; };
 
   /* shortlist: kept in this browser */
   let saved = []; try { saved = JSON.parse(localStorage.getItem('playground-saved')) || []; } catch {}
+  saved = saved.map(h => h.split('.').length < (h.split('.')[7] === 'off' ? 9 : 10) ? h + '.mix.50' : h);   // saved before scroll settings existed
   const words = h => {   // a saved look in plain words
     const p = h.split('.'), f = E.find(e => e.id === p[0]), c = P.find(x => x.id === p[1]);
-    const kind = p[7] === 'own' ? f.own : p[7][0].toUpperCase() + p[7].slice(1);
-    return `${f.name}, ${c.name} colours, ${p[2]} page. ${f.a[0]} ${p[3]}, ${f.b[0]} ${p[4]}, Energy ${p[5]}, Opacity ${p[6]}. Cursor ${p[7] === 'off' ? 'off' : `${kind} ${p[8]}`}.`;
+    const { cur, scr } = ends(p), say = (x, l) => !x || x.off ? 'off' : `${l || x.k[0].toUpperCase() + x.k.slice(1)} ${x.v}`;
+    return `${f.name}, ${c.name} colours, ${p[2]} page. ${f.a[0]} ${p[3]}, ${f.b[0]} ${p[4]}, Energy ${p[5]}, Opacity ${p[6]}. Cursor ${say(cur, cur && cur.k === 'own' ? f.own : '')}. Scroll ${say(scr)}.`;
   };
   const drawSaved = () => {
     $('saved').hidden = !saved.length;
@@ -167,6 +182,7 @@
   const said = (b, t) => { const was = b.dataset.was ||= b.textContent; b.textContent = t; clearTimeout(b.t); b.t = setTimeout(() => { b.textContent = was; }, 1800); };
   const copy = async (b, t) => { try { await navigator.clipboard.writeText(t); said(b, 'Copied'); } catch { said(b, 'Couldn’t copy'); } };
 
+  const tab = t => ['look', 'cursor', 'scroll'].forEach(n => { $('pane-' + n).hidden = n !== t; document.querySelector(`[data-tab=${n}]`).setAttribute('aria-pressed', n === t); });
   const sync = () => {
     const s = own[st.fx.id];
     document.querySelectorAll('.tile').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === st.fx.id));
@@ -175,13 +191,18 @@
     $('mode').textContent = st.dark ? 'Light page' : 'Dark page';
     $('fxname').innerHTML = st.fx.name + tip(st.fx.info, st.fx.name);
     $('sliders').innerHTML = slide('a', st.fx.a[0], st.fx.a[2]) + slide('b', st.fx.b[0], st.fx.b[2])
-      + slide('energy', 'Energy', 'How lively it is: how fast it moves by itself, and how much it stirs when you scroll. At 0 it stands still.')
+      + slide('energy', 'Energy', `How fast it moves by itself. At 0 it stands still until you scroll or move your ${hand}.`)
       + slide('strength', 'Opacity', 'How visible the background is. At 0 you only see the plain page. It is always a little fainter behind small text, so the page stays readable.');
     $('cursor').setAttribute('aria-checked', st.cursor);
     $('cursorset').hidden = !st.cursor;
     $('senswrap').innerHTML = slide('sens', 'Sensitivity', `How strongly it answers your ${hand}, and how far around it the effect spreads. At 0 nothing happens.`);
     document.querySelectorAll('#kinds button').forEach(x => { x.setAttribute('aria-pressed', x.dataset.kind === s.kind); if (x.dataset.kind === 'own') x.textContent = st.fx.own; });
-    $('kindtip').innerHTML = tip(`Push moves the picture away from your ${hand}. Pull draws it in. Swirl twists it. ${st.fx.own} is special to ${st.fx.name}: ${OWN[st.fx.id]}.`, 'Style');
+    $('kindsay').textContent = { push: `Pushes the picture away from your ${hand}.`, pull: `Draws the picture in towards your ${hand}.`, swirl: `Twists the picture around your ${hand}.`, own: `Special to ${st.fx.name}: ${OWN[st.fx.id]}.` }[s.kind];
+    $('scroll').setAttribute('aria-checked', st.scroll);
+    $('scrollset').hidden = !st.scroll;
+    $('pacewrap').innerHTML = slide('pace', 'Sensitivity', 'How strongly the background answers when you scroll. At 0 scrolling does nothing.');
+    document.querySelectorAll('#rolls button').forEach(x => x.setAttribute('aria-pressed', x.dataset.roll === s.roll));
+    $('rollsay').textContent = { drift: 'Slides along as you scroll, slower than the page, so it feels further away. Designers call this parallax.', stretch: 'Pulls like elastic while you scroll, then springs back when you stop.', rush: 'Speeds up while you scroll, then settles when you stop.', mix: `Drift and a little Rush together, and ${st.fx.stir}.` }[s.roll];
     drawSaved();
   };
   const centre = behavior => {
@@ -197,6 +218,9 @@
   $('swatches').addEventListener('click', e => { const b = e.target.closest('.sw'); if (b) { st.pal = P.find(p => p.id === b.dataset.id); sync(); save(); thumbs(); } });
   $('more').addEventListener('input', e => { const i = e.target; if (!i.dataset.k) return; own[st.fx.id][i.dataset.k] = i.value / 100; i.style.setProperty('--v', i.value + '%'); i.nextElementSibling.value = i.value; });
   $('more').addEventListener('change', e => { if (e.target.dataset.k) save(); });
+  $('tabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) tab(b.dataset.tab); });
+  $('scroll').onclick = () => { st.scroll = !st.scroll; sync(); save(); };
+  $('rolls').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { own[st.fx.id].roll = b.dataset.roll; sync(); save(); } });
   $('cursor').onclick = () => { st.cursor = !st.cursor; sync(); save(); };
   $('kinds').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { own[st.fx.id].kind = b.dataset.kind; sync(); save(); } });
   $('save').onclick = () => { const h = link(); if (saved.includes(h)) return said($('save'), 'Already saved'); saved.push(h); keep(); said($('save'), 'Saved'); };

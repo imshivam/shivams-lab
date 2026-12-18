@@ -19,15 +19,31 @@
   <div class="tiles" id="tiles" role="group" aria-label="Effect"></div>
   <div class="more" id="more">
     <h2 id="fxname"></h2>
-    <div id="sliders"></div>
-    <div class="row"><span class="name" id="cursorlabel">Cursor effect</span><button type="button" class="switch" id="cursor" role="switch" aria-checked="true" aria-labelledby="cursorlabel"><i></i></button></div>
-    <div id="cursorset">
-      <div id="senswrap"></div>
-      <div class="kindrow"><div class="kinds" id="kinds" role="group" aria-label="Cursor style"><button type="button" data-kind="push">Push</button><button type="button" data-kind="pull">Pull</button><button type="button" data-kind="swirl">Swirl</button><button type="button" data-kind="own"></button></div><span id="kindtip"></span></div>
-    </div>
-    <div class="row">
-      <div class="swatches" id="swatches" role="group" aria-label="Colours"></div>
-      <button type="button" class="text" id="mode"></button>
+    <div class="kinds three" id="tabs" role="group" aria-label="Settings"><button type="button" data-tab="look" aria-pressed="true">Look</button><button type="button" data-tab="cursor" aria-pressed="false">Cursor</button><button type="button" data-tab="scroll" aria-pressed="false">Scroll</button></div>
+    <div id="panes">
+      <div id="pane-look">
+        <div id="sliders"></div>
+        <div class="row">
+          <div class="swatches" id="swatches" role="group" aria-label="Colours"></div>
+          <button type="button" class="text" id="mode"></button>
+        </div>
+      </div>
+      <div id="pane-cursor" hidden>
+        <div class="row"><span class="name" id="cursorlabel">React to it</span><button type="button" class="switch" id="cursor" role="switch" aria-checked="true" aria-labelledby="cursorlabel"><i></i></button></div>
+        <div id="cursorset">
+          <div id="senswrap"></div>
+          <div class="kinds" id="kinds" role="group" aria-label="Cursor style"><button type="button" data-kind="push">Push</button><button type="button" data-kind="pull">Pull</button><button type="button" data-kind="swirl">Swirl</button><button type="button" data-kind="own"></button></div>
+          <p class="say" id="kindsay"></p>
+        </div>
+      </div>
+      <div id="pane-scroll" hidden>
+        <div class="row"><span class="name" id="scrolllabel">React to scrolling</span><button type="button" class="switch" id="scroll" role="switch" aria-checked="true" aria-labelledby="scrolllabel"><i></i></button></div>
+        <div id="scrollset">
+          <div id="pacewrap"></div>
+          <div class="kinds" id="rolls" role="group" aria-label="Scroll style"><button type="button" data-roll="drift">Drift</button><button type="button" data-roll="stretch">Stretch</button><button type="button" data-roll="rush">Rush</button><button type="button" data-roll="mix">Mix</button></div>
+          <p class="say" id="rollsay"></p>
+        </div>
+      </div>
     </div>
     <div class="row acts">
       <button type="button" class="solid" id="surprise">Surprise me</button>

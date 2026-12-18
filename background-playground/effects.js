@@ -1,10 +1,10 @@
 // The nine backgrounds. Each is a small GLSL function: fx(p) returns a colour and how much of it covers the page.
 // p is the position on screen in soft units (about one unit per screen). Shared by all: the cursor or finger (uM, uP),
-// taps (uTap), scroll position (uS), scroll speed (uV), time (uT), and the effect's own two sliders (uA, uB).
+// taps (uTap), how far scrolling has slid the picture (uS), how hard scrolling stirs it (uV) or stretches it (uX), the real scroll position (uY), time (uT), and the effect's own two sliders (uA, uB).
 window.HEAD = `#version 300 es
 precision highp float;
 uniform vec2 uRes, uM, uW;
-uniform float uDpr, uT, uS, uV, uP, uA, uB, uK, uDark, uFlat, uCalm, uKind, uSens, uRaw;
+uniform float uDpr, uT, uS, uV, uP, uA, uB, uK, uDark, uFlat, uCalm, uKind, uSens, uRaw, uX, uY;
 uniform vec3 uC[5];
 uniform vec3 uTap[4];
 out vec4 o;
@@ -20,6 +20,8 @@ float near(vec2 p, float k){ vec2 d = p-uM; return uKind<2.5 ? 0. : exp(-dot(d,d
 float rings(vec2 p){ float s = 0.; for(int i=0;i<4;i++){ float a = uTap[i].z; if(a<4.){ float d = (length(p-uTap[i].xy)-a*.55)*9.; s += exp(-d*d)*exp(-a*1.5); } } return s; }
 vec2 push(vec2 p){ vec2 v = vec2(0);
   for(int i=0;i<4;i++){ float a = uTap[i].z; if(a<4.){ vec2 d = p-uTap[i].xy; float l = length(d)+1e-4, e = (l-a*.55)*9.; v += d/l*exp(-e*e)*exp(-a*1.5)*.16; } } return v; }
+// scrolling pulls the picture like elastic; it springs back when you stop
+vec2 pull(vec2 p){ vec2 m = SZ*.5; p.y = m.y+(p.y-m.y)/(1.+min(abs(uX),3.)*.55); p.y += clamp(uX,-3.,3.)*.07*cos((p.x-m.x)/SZ.x*3.14); return p; }
 // how far the cursor moves the picture at this spot
 vec2 bend(vec2 p){
   if(uKind>2.5) return vec2(0);
@@ -35,17 +37,17 @@ window.TAIL = `
 void main(){
   U = .9*sqrt(uRes.x*uRes.y)/uDpr; SZ = uRes/uDpr/U;
   vec2 f = vec2(gl_FragCoord.x, uRes.y-gl_FragCoord.y)/uDpr;
-  vec2 p = f/U; vec4 c = fx(uRaw>.5 ? p : p-bend(p));
+  vec2 p = f/U; vec4 c = fx(uRaw>.5 ? p : pull(p-bend(p)));
   float glow = uKind>2.5 && uRaw<-.5 ? min(near(p,7.),1.4) : 0.;
   // full strength behind the big title, calmer behind the reading part
-  float y = uS + f.y*uDpr/uRes.y, h = mix(mix(uCalm*mix(1.,.6,uDark),1.,1.-smoothstep(.32,.8,y)), 1., uFlat);
+  float y = uY + f.y*uDpr/uRes.y, h = mix(mix(uCalm*mix(1.,.6,uDark),1.,1.-smoothstep(.32,.8,y)), 1., uFlat);
   vec3 r = mix(uC[0], c.rgb, clamp(c.a*uK*(h+glow*.55),0.,1.));
   r += (hash(gl_FragCoord.xy+fract(uT))-.5)/170.;
   o = vec4(r,1);
 }`;
 
 window.EFFECTS = [
-{ id:'silk', name:'Silk', info:"Cloudy noise that is bent by more noise, over and over, until it folds like fabric. Designers call this a fluid gradient.",
+{ id:'silk', stir:'the folds sway sideways', name:'Silk', info:"Cloudy noise that is bent by more noise, over and over, until it folds like fabric. Designers call this a fluid gradient.",
   a:['Size',.55,"How big the shapes are. Low gives lots of small detail, high gives a few large sweeps."],
   b:['Folds',.45,"How much the colour creases over itself. Low is smooth and cloudy, high looks like crumpled cloth."],
   kind:'push', own:'Glow', raw:-1, energy:.5, strength:.6, calm:.6, res:.6, code:`
@@ -60,7 +62,7 @@ vec4 fx(vec2 p){
   c = mix(c, vec3(1), fold*fold*mix(.32,.12,uDark));
   return vec4(c, .3+.7*smoothstep(.3,.75,w.y*.6+n*.6));
 }`},
-{ id:'stage', name:'Stage lights', info:"Five soft beams from above, like the rig at a gig. Where beams cross, their colours mix.",
+{ id:'stage', stir:'the beams swing', name:'Stage lights', info:"Five soft beams from above, like the rig at a gig. Where beams cross, their colours mix.",
   a:['Beam width',.4,"How wide each beam spreads. Low is a tight spotlight, high is a soft wash."],
   b:['Haze',.5,"Smoke in the air. At 0 the beams are clean, higher up you see drifting mist inside them."],
   kind:'own', own:'Follow', raw:0, energy:.5, strength:.6, calm:.7, res:.6, code:`
@@ -80,7 +82,7 @@ vec4 fx(vec2 p){
   float r = rings(p); c += uC[2]*r; tot += r; keep *= 1.-min(r,.9);
   return vec4(c/tot, 1.-keep);
 }`},
-{ id:'dots', name:'Dots', info:"A halftone, the way newspapers and posters print pictures: dots of different sizes make light and dark.",
+{ id:'dots', stir:'bands of dots swell', name:'Dots', info:"A halftone, the way newspapers and posters print pictures: dots of different sizes make light and dark.",
   a:['Dot size',.35,"The size of each dot and the gap between them. Low looks fine, high looks like a big printed poster."],
   b:['Fullness',.5,"How much of the page the dots fill. Low leaves empty space, high covers nearly everything."],
   kind:'own', own:'Grow', raw:0, energy:.5, strength:.62, calm:.3, res:1.5, code:`
@@ -94,7 +96,7 @@ vec4 fx(vec2 p){
   float m = 1.-smoothstep(r-px,r+px,length(q-c));
   return vec4(pal(n*1.25-.15+near(s,14.)*.3), m*step(.02,v));
 }`},
-{ id:'waves', name:'Sound waves', info:"Stacked lines that rise like mountains of sound, the kind of drawing a sound recording makes.",
+{ id:'waves', stir:'the peaks get taller', name:'Sound waves', info:"Stacked lines that rise like mountains of sound, the kind of drawing a sound recording makes.",
   a:['Spacing',.35,"The gap between lines. Low packs in many, high leaves a few bold ones."],
   b:['Height',.5,"How tall the peaks get. At 0 the lines are almost flat."],
   kind:'own', own:'Rise', raw:0, energy:.5, strength:.65, calm:.5, res:1.5, code:`
@@ -125,7 +127,7 @@ vec4 fx(vec2 p){
   }
   return vec4(acc.rgb/max(acc.a,1e-4), acc.a);
 }`},
-{ id:'contours', name:'Contours', info:"The lines on a walking map. Each line joins points of the same height on an invisible, moving landscape.",
+{ id:'contours', stir:'the lines shift', name:'Contours', info:"The lines on a walking map. Each line joins points of the same height on an invisible, moving landscape.",
   a:['Lines',.4,"How many lines there are. More lines look like steeper hills."],
   b:['Size',.5,"How big the hills are. Low gives many small ones, high gives a few wide ones."],
   kind:'own', own:'Hill', raw:0, energy:.45, strength:.6, calm:.65, res:1.5, code:`
@@ -137,7 +139,7 @@ vec4 fx(vec2 p){
   float five = step(mod(floor(v+.5),5.),.5);
   return vec4(pal(h*1.3-.15), max(ln*mix(.6,1.,five), .16+.2*smoothstep(.3,.9,h)));
 }`},
-{ id:'glass', name:'Ribbed glass', info:"Blurred colours seen through fluted glass. Each rib acts as a small lens and shifts what's behind it.",
+{ id:'glass', stir:'the ribs wobble', name:'Ribbed glass', info:"Blurred colours seen through fluted glass. Each rib acts as a small lens and shifts what's behind it.",
   a:['Rib width',.4,"The width of each glass rib. Low is fine and pleated, high is wide and chunky."],
   b:['Bend',.5,"How strongly each rib bends what's behind it. Low is nearly flat glass, high breaks the colour into clear stripes."],
   kind:'push', own:'Follow', raw:0, energy:.5, strength:.6, calm:.65, res:1, code:`
@@ -165,7 +167,7 @@ vec4 fx(vec2 p){
   c.a = clamp(c.a*(1.-lo*.3*uB)+rings(p)*.4,0.,1.);
   return c;
 }`},
-{ id:'pixels', name:'Pixels', info:"Dithering, an old computer trick: a pattern of tiny squares makes a few colours look like many.",
+{ id:'pixels', stir:'more squares fill in', name:'Pixels', info:"Dithering, an old computer trick: a pattern of tiny squares makes a few colours look like many.",
   a:['Pixel size',.3,"The size of each square. Low looks like fine grain, high looks like an old video game."],
   b:['Fullness',.45,"How much of the page the squares fill. Low leaves empty space, high covers nearly everything."],
   kind:'own', own:'Grow', raw:1, energy:.5, strength:.6, calm:.28, res:1, code:`
@@ -173,14 +175,14 @@ float b2(vec2 a){ a = floor(a); return fract(a.x*.5+a.y*a.y*.75); }
 float bayer(vec2 a){ return b2(a*.25)*.0625+b2(a*.5)*.25+b2(a); }
 vec4 fx(vec2 p){
   float cell = floor(mix(2.,15.,uA)*uDpr+.5)/uDpr/U;
-  vec2 id = floor(p/cell), s = (id+.5)*cell, c = s+vec2(0,uS*.5);
+  vec2 id = floor(p/cell), s = (id+.5)*cell, c = pull(s)+vec2(0,uS*.5);
   vec2 q = c*1.7-push(s)*1.6-bend(s)*1.7;
   float n = fbm(q+vec2(uT*.14,-uT*.1)+fbm(q*1.3-uT*.08)*1.1);
   float v = smoothstep(.3,.85,n)*mix(.5,1.5,uB)+near(s,18.)*.55+rings(s)*.7+abs(uV)*.04;
   float l = floor(clamp(v,0.,1.)*4.+bayer(id))/4.;
   return vec4(pal((l-.25)*1.33), step(.2,l));
 }`},
-{ id:'water', name:'Water', info:"The bright net of light you see on the floor of a swimming pool. Its name is caustics.",
+{ id:'water', stir:'the ripples squash and stretch', name:'Water', info:"The bright net of light you see on the floor of a swimming pool. Its name is caustics.",
   a:['Size',.5,"How big the ripples are. Low is fine and busy, high is wide and calm."],
   b:['Sparkle',.5,"How bright and sharp the lines of light are. Low is soft, high glints."],
   kind:'push', own:'Glow', raw:-1, energy:.5, strength:.6, calm:.6, res:1, code:`
@@ -203,7 +205,7 @@ vec4 fx(vec2 p){
   vec3 c = mix(pal(n*1.3-.15), vec3(1), l*mix(.85,.6,uDark));
   return vec4(c, mix(.8, .38+l*.62, uDark));
 }`},
-{ id:'city', name:'City lights', info:"Out-of-focus street lights at night. Photographers call it bokeh. Nearer lights move more than far ones.",
+{ id:'city', stir:'the lights grow taller', name:'City lights', info:"Out-of-focus street lights at night. Photographers call it bokeh. Nearer lights move more than far ones.",
   a:['Size',.45,"How big the lights are. Higher feels closer and more out of focus."],
   b:['Amount',.5,"How many lights there are."],
   kind:'push', own:'Glow', raw:-1, energy:.5, strength:.62, calm:.6, res:.75, code:`

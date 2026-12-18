@@ -1,6 +1,10 @@
 # Background Playground changelog
 
 ## 18 December 2026
+- 1.2: scroll controls, matching the cursor ones: an on/off switch, Sensitivity, and four styles (Drift, Stretch, Rush, and Mix, which is how it behaved before). Shivam pointed out that scrolling had an effect but no controls.
+- The controls are now in three tabs, Look, Cursor and Scroll, so the panel stays short. A line under the style buttons says what the chosen style does.
+- Energy is now only how fast the background moves by itself. How much scrolling stirs it has its own slider.
+- Links and saved looks made before 1.2 still work.
 - 1.1: numbers on every slider, so a look can be described in words.
 - An info icon beside every control and effect explains what it does in plain words. Shivam hadn't worked with these before and wanted to learn while playing.
 - Cursor effect: an on/off switch, a Sensitivity slider and four styles (Push, Pull, Swirl, and one special to each effect).
