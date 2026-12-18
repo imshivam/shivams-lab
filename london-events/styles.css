@@ -26,6 +26,10 @@ h1{font-size:clamp(46px,9.6vw,168px);line-height:.94;letter-spacing:-.05em;margi
 .new{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,72px);padding-block:clamp(36px,4.4vw,72px);border-top:1px solid var(--rule)}
 .new h2{font-size:clamp(30px,3.1vw,54px);line-height:1.04;letter-spacing:-.035em}
 .new h2 a,.card a{text-decoration:none}
+.tags{margin-top:clamp(10px,1vw,14px);font-size:17px;line-height:1.4;color:var(--mute)}
+.tags span{white-space:nowrap}
+.card .tags{margin-top:6px;color:var(--ink)}
+.card .tags+p{margin-top:2px}
 .lede{margin-top:clamp(12px,1.1vw,18px);font-size:clamp(18px,1.35vw,23px);line-height:1.42;letter-spacing:-.01em}
 .facts{list-style:none;margin-top:clamp(20px,2vw,32px);color:var(--mute);display:grid;gap:10px;max-width:38em}
 .facts li:first-child,.facts b{color:var(--ink)}
@@ -51,7 +55,7 @@ h1{font-size:clamp(46px,9.6vw,168px);line-height:.94;letter-spacing:-.05em;margi
 .day>div{display:grid;gap:24px}
 .day .card a{display:grid;grid-template-columns:clamp(112px,15vw,210px) minmax(0,1fr);gap:clamp(16px,1.8vw,28px);align-items:center}
 .day .card h4{margin-top:0}
-.day .card p{margin-top:6px}
+.day .card .tags{margin-top:6px}
 
 .past{border-top:1px solid var(--rule)}
 .past{margin-top:clamp(64px,8vw,136px)}
@@ -81,6 +85,8 @@ html:has(dialog[open]){overflow:hidden}
  .day .card a{align-items:start}
  .day .card h4{font-size:19px;line-height:1.18}
  .day .card p{font-size:16px}
+ .day .card a{grid-template-columns:94px minmax(0,1fr);gap:14px}
+ .day .card .tags{font-size:15px;letter-spacing:-.01em}
  .new,.one .body{grid-template-columns:minmax(0,1fr)}
  .new{gap:22px;padding-block:32px 40px}
  .new .pic,.one .pic{margin-inline:calc(-1*max(5vw,20px))}

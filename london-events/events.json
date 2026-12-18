@@ -5,6 +5,11 @@
    "id": "a-long-winter",
    "found": "2026-12-17",
    "title": "A Long Winter + Q&A with Andrew Haigh",
+   "tags": [
+    "Film",
+    "Drama",
+    "Director in person"
+   ],
    "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=long-winter-q-and-a",
    "lede": "The director of All of Us Strangers in person, on the film's opening day.",
    "start": "2027-01-15T18:00",
@@ -27,6 +32,11 @@
    "id": "hot-chip",
    "found": "2026-12-17",
    "title": "Hot Chip album release show",
+   "tags": [
+    "Live music",
+    "Electronic",
+    "Album launch"
+   ],
    "url": "https://www.banquetrecords.com/hot-chip/circuit%2C-6%3A30pm-%2814%2B%29/HOTCHIP070127EXTRA",
    "lede": "The full band live, the night before the new album comes out.",
    "start": "2027-01-07T18:30",
@@ -49,6 +59,10 @@
    "id": "jean-carne",
    "found": "2026-12-17",
    "title": "Jean Carne with her full live band",
+   "tags": [
+    "Live music",
+    "Soul"
+   ],
    "url": "https://www.bluenotejazz.com/london/tm-event/jean-carne-2/",
    "lede": "The Philadelphia soul and rare groove singer in a small seated club.",
    "start": "2027-01-21T19:00",
@@ -72,6 +86,11 @@
    "id": "friendly-fires",
    "found": "2026-12-17",
    "title": "Friendly Fires album release show",
+   "tags": [
+    "Live music",
+    "Indie",
+    "Album launch"
+   ],
    "url": "https://www.banquetrecords.com/friendly-fires/circuit%2C-8%3A30pm-%2814%2B%29/FF140127",
    "lede": "Live, the night before their first album since 2019.",
    "start": "2027-01-14T20:30",
@@ -94,6 +113,10 @@
    "id": "robert-wun",
    "found": "2026-12-17",
    "title": "Robert Wun in conversation",
+   "tags": [
+    "Talk",
+    "Fashion"
+   ],
    "url": "https://www.barbican.org.uk/whats-on/2027/event/talking-fashion-robert-wun",
    "lede": "The London couturier who has dressed Beyoncé and Björk opens the Barbican's new fashion talks series.",
    "start": "2027-01-22T19:00",
@@ -112,6 +135,11 @@
    "id": "hang",
    "found": "2026-12-17",
    "title": "Hang, London premiere",
+   "tags": [
+    "Film",
+    "Horror",
+    "Premiere"
+   ],
    "url": "https://www.flavourmag.co.uk/hang-folk-horror-london-premiere-vue-west-end/",
    "lede": "A red carpet and cast Q&A in Leicester Square, open to the public. It's a small British folk horror from a first-time director, with no big names.",
    "start": "2027-01-19",
@@ -134,6 +162,11 @@
    "id": "richard-iii",
    "found": "2026-12-17",
    "title": "Richard III on 35mm, introduced by Ian McKellen",
+   "tags": [
+    "Film",
+    "Drama",
+    "Cast in person"
+   ],
    "url": "https://princecharlescinema.com/film/31617600/lost-reels-presents-richard-iii-1995-with-ian-mckellen-live/",
    "lede": "McKellen and director Richard Loncraine in person.",
    "start": "2027-01-27T20:45",
@@ -152,6 +185,11 @@
    "id": "bicep",
    "found": "2026-12-17",
    "title": "Bicep DJ set, added matinee",
+   "tags": [
+    "DJ set",
+    "Electronic",
+    "Album launch"
+   ],
    "url": "https://link.dice.fm/W74558d5a4ec",
    "lede": "In a 300-person record shop on album release day, with a signed copy included.",
    "start": "2027-01-29T17:00",
@@ -170,6 +208,11 @@
    "id": "maya",
    "found": "2026-12-08",
    "title": "Maya preview + Q&A with Bella Ramsey and Daisy Haggard",
+   "tags": [
+    "TV",
+    "Thriller",
+    "Cast in person"
+   ],
    "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=maya-episode-1-preview-qanda",
    "lede": "The first two episodes of Channel 4's new psychological thriller, then a Q&A with Daisy Haggard, Bella Ramsey, Tobias Menzies and Sarah Hammond.",
    "start": "2026-12-10T18:00",
@@ -182,6 +225,11 @@
    "id": "silent-friend",
    "found": "2026-12-08",
    "title": "Silent Friend preview + Q&A with Ildikó Enyedi",
+   "tags": [
+    "Film",
+    "Drama",
+    "Director in person"
+   ],
    "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=silent-friend-preview-qanda",
    "lede": "A UK preview starring Tony Leung and Léa Seydoux, then a Q&A with the director of On Body and Soul.",
    "start": "2027-01-05T17:40",
@@ -203,6 +251,11 @@
    "id": "fjord",
    "found": "2026-12-08",
    "title": "Fjord + Q&A with Sebastian Stan",
+   "tags": [
+    "Film",
+    "Drama",
+    "Cast in person"
+   ],
    "url": "https://ma.to/event/fjord-qa-screening-09-dec-2026",
    "lede": "Cristian Mungiu's Palme d'Or winner, with Sebastian Stan in person.",
    "start": "2026-12-09T19:00",
@@ -215,6 +268,10 @@
    "id": "hinton-harari",
    "found": "2026-12-09",
    "title": "Geoffrey Hinton and Yuval Noah Harari in conversation",
+   "tags": [
+    "Talk",
+    "AI"
+   ],
    "url": "https://www.eventbrite.co.uk/e/geoffrey-hinton-yuval-noah-harari-ai-and-humanitys-future-tickets-2004900633766",
    "lede": "The Nobel Prize-winning AI pioneer and the author of Sapiens on superintelligence and the future of humanity, hosted by Mishal Husain.",
    "start": "2027-02-17T19:00",
@@ -236,6 +293,10 @@
    "id": "sunshine-soul",
    "found": "2026-12-10",
    "title": "10 Years of Sunshine Soul with Chez Damier and Move D",
+   "tags": [
+    "Club night",
+    "House"
+   ],
    "url": "https://ra.co/events/2566749",
    "lede": "The final stop of their tenth-year tour. Deep and soulful house in the main room, broken beat upstairs.",
    "start": "2026-12-11T22:00",
@@ -249,6 +310,10 @@
    "id": "session-victim",
    "found": "2026-12-10",
    "title": "Session Victim, full live show",
+   "tags": [
+    "Live music",
+    "House"
+   ],
    "url": "https://www.ents24.com/london-events/the-jazz-cafe/session-victim-full-live-show/7520516",
    "lede": "House and disco with live instruments, not a DJ set.",
    "start": "2026-12-11T22:30",
@@ -262,6 +327,11 @@
    "id": "pickpocket",
    "found": "2026-12-10",
    "title": "The Only Living Pickpocket in New York + John Turturro",
+   "tags": [
+    "Film",
+    "Crime",
+    "Cast in person"
+   ],
    "url": "https://www.barbican.org.uk/whats-on/2026/event/the-only-living-pickpocket-in-new-york-screentalk",
    "lede": "Noah Segan's crime drama, then John Turturro on stage about the film and his career.",
    "start": "2026-12-13T19:00",
@@ -274,6 +344,11 @@
    "id": "the-general",
    "found": "2026-12-10",
    "title": "The General with a live score by Haiku Salut",
+   "tags": [
+    "Film",
+    "Comedy",
+    "Live score"
+   ],
    "url": "https://www.barbican.org.uk/whats-on/2027/event/silent-film-music-the-general-live-music",
    "lede": "Buster Keaton's 1926 film with a melodic electronic score played live.",
    "start": "2027-01-31T15:00",
@@ -291,6 +366,11 @@
    "id": "trees",
    "found": "2026-12-10",
    "title": "Trees, with Sam Green and the London Symphony Orchestra",
+   "tags": [
+    "Film",
+    "Documentary",
+    "Live score"
+   ],
    "url": "https://www.barbican.org.uk/whats-on/2026/event/caroline-shaw-trees-with-london-symphony-orchestra",
    "lede": "World premiere of a live documentary. Sam Green narrates on stage while the orchestra plays Caroline Shaw's new score.",
    "start": "2026-12-14T19:30",
@@ -303,6 +383,11 @@
    "id": "the-the",
    "found": "2026-12-10",
    "title": "THE THE concert film premiere + Q&A with Matt Johnson",
+   "tags": [
+    "Film",
+    "Music",
+    "Premiere"
+   ],
    "url": "https://whatson.bfi.org.uk/imax/Online/default.asp?BOparam::WScontent::loadArticle::permalink=the-the-ensouled-tour-bfi-imax-exclusive-premiere-qanda",
    "lede": "The Ensouled Tour, live at the Sydney Opera House, on the IMAX screen. Matt Johnson and band members in person.",
    "start": "2027-01-21T18:00",
@@ -324,6 +409,11 @@
    "id": "odyssey",
    "found": "2026-12-11",
    "title": "The Odyssey, introduced by Christopher Nolan and cast",
+   "tags": [
+    "Film",
+    "Adventure",
+    "Director in person"
+   ],
    "url": "https://whatson.bfi.org.uk/imax/Online/default.asp?BOparam::WScontent::loadArticle::permalink=odyssey-the-film-imax-70mm-2026",
    "lede": "On IMAX 70mm, with Christopher Nolan, Samantha Morton and John Leguizamo in person.",
    "start": "2026-12-13T16:30",
@@ -336,6 +426,10 @@
    "id": "brand-new-heavies",
    "found": "2026-12-12",
    "title": "New Year's Eve with The Brand New Heavies",
+   "tags": [
+    "Live music",
+    "Funk"
+   ],
    "url": "https://www.bluenotejazz.com/london/tm-event/brand-new-heavies/",
    "lede": "Acid jazz and funk at Blue Note London's first New Year's Eve. A small seated club, with a glass of bubbles included.",
    "start": "2026-12-31T20:00",
@@ -355,6 +449,10 @@
    "id": "morton-leguizamo",
    "found": "2026-12-12",
    "title": "Samantha Morton and John Leguizamo in conversation",
+   "tags": [
+    "Talk",
+    "Film"
+   ],
    "url": "https://whatson.bfi.org.uk/Online/article/odyssey-samantha-morton-john-leguizamo-conversation",
    "lede": "An hour on stage about their Golden Globe-nominated roles in The Odyssey.",
    "start": "2026-12-13",
@@ -367,6 +465,11 @@
    "id": "nolan",
    "found": "2026-12-12",
    "title": "Christopher Nolan in conversation + The Odyssey in 70mm",
+   "tags": [
+    "Talk",
+    "Film",
+    "70mm"
+   ],
    "url": "https://whatson.bfi.org.uk/Online/article/christopher-nolan-in-conversation-odyssey-70mm",
    "lede": "Nolan on The Odyssey with Richard Curtis, then the film in 70mm.",
    "start": "2026-12-16T18:00",
@@ -379,6 +482,11 @@
    "id": "werwulf",
    "found": "2026-12-13",
    "title": "Werwulf on 35mm + Q&A with Robert Eggers",
+   "tags": [
+    "Film",
+    "Horror",
+    "Director in person"
+   ],
    "url": "https://www.curzon.com/films/werwulf/HO00007538/",
    "lede": "His new medieval folk horror, with Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe. Eggers in person.",
    "start": "2027-01-06T18:00",
@@ -397,6 +505,11 @@
    "id": "ink",
    "found": "2026-12-13",
    "title": "Ink preview + Q&A with Danny Boyle",
+   "tags": [
+    "Film",
+    "Drama",
+    "Director in person"
+   ],
    "url": "https://www.picturehouses.com/movie-details/000/HO00019075/ink-q-a-with-danny-boyle",
    "lede": "Danny Boyle's new film, with Jack O'Connell, Guy Pearce and Claire Foy, four days before it opens. Boyle in person.",
    "start": "2027-01-04",
@@ -414,6 +527,10 @@
    "id": "malabou",
    "found": "2026-12-14",
    "title": "Catherine Malabou: Which Comes First, Yes or No?",
+   "tags": [
+    "Talk",
+    "Philosophy"
+   ],
    "url": "https://www.tickettailor.com/events/radicalphilosphyarchiveltd/2425562",
    "lede": "The French philosopher on whether thought starts with affirmation or refusal, through Bergson, Alain and Freud.",
    "start": "2027-01-21T18:00",
@@ -435,6 +552,11 @@
    "id": "meantime",
    "found": "2026-12-14",
    "title": "Meantime + Q&A with Mike Leigh and Marion Bailey",
+   "tags": [
+    "Film",
+    "Drama",
+    "Director in person"
+   ],
    "url": "https://www.thegardencinema.co.uk/film/meantime/",
    "lede": "Mike Leigh's 1983 film set in an East End council flat, with Tim Roth, Phil Daniels and Gary Oldman.",
    "start": "2027-01-28T20:00",
@@ -456,6 +578,11 @@
    "id": "love-queenie",
    "found": "2026-12-15",
    "title": "Love, Queenie: Mayukh Sen on Merle Oberon",
+   "tags": [
+    "Talk",
+    "Film",
+    "Book signing"
+   ],
    "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=love-queenie-introduction-to-merle-oberon",
    "lede": "An illustrated talk on Hollywood's first South Asian star by her biographer, then a discussion with filmmaker Michelle Williams Gamaker and a book signing.",
    "start": "2027-01-12T18:15",
@@ -477,6 +604,10 @@
    "id": "kureishi",
    "found": "2026-12-15",
    "title": "Hanif Kureishi in conversation",
+   "tags": [
+    "Talk",
+    "Books"
+   ],
    "url": "https://riversidestudios.co.uk/whats-on/u9p-riverside-studios-at-50-hanif-kureishi-in-conversation/",
    "lede": "An hour on his life and work for Riverside Studios' 50th birthday. He ran the bookshop there in the late 1970s.",
    "start": "2027-01-10T16:00",
@@ -494,6 +625,11 @@
    "id": "angela-allen",
    "found": "2026-12-15",
    "title": "Angela Allen: The Woman Who Saw Everything + Q&A",
+   "tags": [
+    "Film",
+    "Documentary",
+    "Preview"
+   ],
    "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=angela-allen-woman-who-saw-everything-preview-qanda",
    "lede": "A preview of the documentary, with Angela Allen in person. She was script supervisor on over 100 films, including The Third Man and The African Queen.",
    "start": "2027-01-14T18:15",
@@ -511,6 +647,11 @@
    "id": "m-butterfly",
    "found": "2026-12-15",
    "title": "M. Butterfly on 35mm, introduced by Jeremy Irons",
+   "tags": [
+    "Film",
+    "Drama",
+    "Cast in person"
+   ],
    "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=m-butterfly-intro",
    "lede": "David Cronenberg's 1993 film from a 35mm print, with an extended intro by its star.",
    "start": "2027-01-19T20:35",
@@ -536,6 +677,10 @@
    "id": "terence-tao",
    "found": "2026-12-15",
    "title": "Terence Tao: The Magic of Mathematics",
+   "tags": [
+    "Talk",
+    "Maths"
+   ],
    "url": "https://tickets.howtoacademy.com/terence-tao-tickets/london-royal-festival-hall-southbank-centre/2027-01-13-19-30",
    "lede": "The Fields Medallist on how mathematicians think, for a general audience, with Robin Ince.",
    "start": "2027-01-13T19:30",
@@ -557,6 +702,10 @@
    "id": "the-planets",
    "found": "2026-12-16",
    "title": "Symphonic Cinema: The Planets",
+   "tags": [
+    "Classical",
+    "Film"
+   ],
    "url": "https://www.lso.co.uk/whats-on/symphonic-cinema-31-jan-27-6pm/",
    "lede": "The London Symphony Orchestra plays Holst while Lucas van Woerkum shapes his film live to the music. Emma Thompson is on screen, not in the room.",
    "start": "2027-01-31T18:00",
@@ -574,6 +723,10 @@
    "id": "ts-eliot",
    "found": "2026-12-16",
    "title": "TS Eliot Prize shortlist readings",
+   "tags": [
+    "Reading",
+    "Poetry"
+   ],
    "url": "https://www.southbankcentre.co.uk/whats-on/ts-eliot-prize-shortlist-readings/",
    "lede": "The ten shortlisted poets, the night before the winner is announced. It happens once a year.",
    "start": "2027-01-17T19:00",
@@ -596,6 +749,10 @@
    "id": "kaytranada",
    "found": "2026-12-15",
    "title": "Kaytranada, late-night set at KOKO",
+   "tags": [
+    "Club night",
+    "Electronic"
+   ],
    "url": "https://www.koko.co.uk/events/kaytranada",
    "lede": "In a theatre for about 1,500 people, on the same day as his Drumsheds show.",
    "start": "2027-01-02T22:00",
@@ -618,6 +775,11 @@
    "id": "blackbyrds",
    "found": "2026-12-16",
    "title": "The Blackbyrds",
+   "tags": [
+    "Live music",
+    "Jazz",
+    "Funk"
+   ],
    "url": "https://www.bluenotejazz.com/london/tm-event/the-blackbyrds/",
    "lede": "The 70s jazz-funk band Donald Byrd founded, in a small seated club. Led by original drummer Keith Killgo with founding bassist Joe Hall.",
    "start": "2027-01-11T19:00",
@@ -636,6 +798,11 @@
    "id": "warp-providenza",
    "found": "2026-12-16",
    "title": "The Warp x Providenza Ensemble",
+   "tags": [
+    "Classical",
+    "Electronic",
+    "Premiere"
+   ],
    "url": "https://www.barbican.org.uk/whats-on/2027/event/unsound-presents-the-warp-x-providenza-ensemble",
    "lede": "Six artists, including Loraine James and Mabe Fratti, premiere their first pieces for a 30-piece string ensemble.",
    "start": "2027-01-24T19:30",
@@ -653,6 +820,11 @@
    "id": "history-of-concrete",
    "found": "2026-12-16",
    "title": "The History of Concrete, introduced by John Wilson",
+   "tags": [
+    "Film",
+    "Documentary",
+    "Director in person"
+   ],
    "url": "https://princecharlescinema.com/film/31617503/the-history-of-concrete/",
    "lede": "A preview of the first feature from the maker of How To with John Wilson, with an extended intro from him.",
    "start": "2027-01-06T21:00",
@@ -670,6 +842,11 @@
    "id": "ai-conscious",
    "found": "2026-12-16",
    "title": "Could AI be conscious?",
+   "tags": [
+    "Talk",
+    "AI",
+    "Philosophy"
+   ],
    "url": "https://www.lse.ac.uk/events/ai-conscious",
    "lede": "Philosophers and neuroscientists, including Jonathan Birch, on whether AI could have experiences and what we would owe it.",
    "start": "2027-01-11T18:30",
