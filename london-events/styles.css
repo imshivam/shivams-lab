@@ -20,7 +20,8 @@ header{padding-block:clamp(56px,11vw,176px) clamp(36px,6vw,96px)}
 h1{font-size:clamp(46px,9.6vw,168px);line-height:.94;letter-spacing:-.05em;margin-left:-.05em}
 #date{margin-top:clamp(16px,1.8vw,30px);font-size:clamp(20px,2vw,32px);line-height:1.25;letter-spacing:-.02em;color:var(--mute)}
 
-.pic{aspect-ratio:16/9;background:var(--fill);overflow:hidden}
+.pic{aspect-ratio:16/9;background:var(--fill);overflow:hidden;border-radius:6px}
+.day .pic{border-radius:4px}
 
 /* newest finds */
 .new{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,72px);padding-block:clamp(36px,4.4vw,72px);border-top:1px solid var(--rule)}
@@ -118,5 +119,6 @@ html:has(dialog[open]){overflow:hidden}
  .new{gap:22px;padding-block:32px 40px}
  .one{padding-top:0}
  .close{margin:0 calc(16px - max(5vw,20px)) -48px auto}
- .new .pic,.one .pic{margin-inline:calc(-1*max(5vw,20px))}
+ /* edge to edge, so there are no corners to round */
+ .new .pic,.one .pic{margin-inline:calc(-1*max(5vw,20px));border-radius:0}
 }
