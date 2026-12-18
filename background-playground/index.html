@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Background Playground</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="page">
+  <header class="wrap"><h1>London Events Scout</h1><p id="date">Thursday 17 December 2026</p></header>
+  <main id="main" class="wrap"></main>
+</div>
+
+<aside id="panel" aria-label="Background controls">
+  <div class="tiles" id="tiles" role="group" aria-label="Effect"></div>
+  <div class="more" id="more">
+    <div id="sliders"></div>
+    <div class="row">
+      <div class="swatches" id="swatches" role="group" aria-label="Colours"></div>
+      <button type="button" class="text" id="mode"></button>
+    </div>
+    <div class="row acts">
+      <button type="button" class="solid" id="surprise">Surprise me</button>
+      <button type="button" class="text" id="copy">Copy link</button>
+      <button type="button" class="text" id="reset">Reset</button>
+    </div>
+    <p id="note" role="status"></p>
+  </div>
+  <div class="bar">
+    <button type="button" class="text" id="adjust" aria-controls="more" aria-expanded="false">Adjust</button>
+    <button type="button" class="text" id="hide">Hide controls</button>
+  </div>
+</aside>
+<button type="button" id="show" hidden>Show controls</button>
+
+<script src="sample.js"></script>
+<script src="effects.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

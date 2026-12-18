@@ -22,6 +22,10 @@
     `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
 
   const ICONS = {
+    backgroundPlayground: (u) => `
+      <defs><linearGradient id="${u}bp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A45"/><stop offset=".5" stop-color="#FF9FC6"/><stop offset="1" stop-color="#6D5BFF"/></linearGradient></defs>
+      <rect width="100" height="100" fill="url(#${u}bp)"/>
+      <path d="M12 36c18-15 36 15 54 0 8-7 15-7 22-3M12 52c18-15 36 15 54 0 8-7 15-7 22-3M12 68c18-15 36 15 54 0 8-7 15-7 22-3" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/>`,
     londonEvents: (u) => `
       <rect width="100" height="100" fill="#141414"/>
       <path d="M18 32h64v12a6 6 0 0 0 0 12v12H18V56a6 6 0 0 0 0-12z" fill="#F6F6F3"/>

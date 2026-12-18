@@ -5,6 +5,32 @@ window.LAB_UPDATED = "2026-12-18";
 
 window.PROJECTS = [
   {
+    id: "background-playground",
+    tint: ["#FFD9C9", "#C9BEFF"],
+    tintDark: ["#33201C", "#1E1A38"],
+    name: "Background Playground",
+    kind: "web",
+    platform: "Web page, phone and Mac",
+    tagline: "Nine animated backgrounds to play with behind a real page.",
+    about:
+      "A place to try moving backgrounds before putting one on a website. Each effect runs behind a copy of the London Events Scout page, so it can be judged with real titles, pictures and small text on top. Everything reacts: scroll, move the cursor or a finger, tap, or press the left and right arrow keys.",
+    highlights: [
+      "Silk, stage lights, dots, sound waves, contours, ribbed glass, pixels, water and city lights",
+      "Four sliders, six colour sets, light or dark",
+      "Surprise me makes a new look at random",
+      "Copy link saves the exact look",
+    ],
+    made: "December 2026",
+    updated: "2026-12-18",
+    version: "1.0",
+    stack: "HTML, CSS, JavaScript, WebGL shaders",
+    where: "~/Documents/background-playground",
+    icon: "backgroundPlayground",
+    links: [
+      { label: "Open Playground", url: "https://imshivam.github.io/shivams-lab/background-playground/", primary: true },
+    ],
+  },
+  {
     id: "london-events",
     tint: ["#E9E9E6", "#BDBDB8"],
     tintDark: ["#262625", "#171716"],

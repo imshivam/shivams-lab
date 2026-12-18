@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.19",
+    date: "2026-12-18",
+    title: "Background Playground",
+    summary: "Nine animated backgrounds to try behind a real page.",
+    changes: [
+      "Added Background Playground 1.0.",
+    ],
+    why: "Shivam wants a playful moving background on London Events Scout, and wanted to play with the options before choosing one.",
+    shots: [],
+  },
+  {
     version: "2.18",
     date: "2026-12-18",
     title: "London Events Scout",
