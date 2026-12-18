@@ -18,15 +18,26 @@
 <aside id="panel" aria-label="Background controls">
   <div class="tiles" id="tiles" role="group" aria-label="Effect"></div>
   <div class="more" id="more">
+    <h2 id="fxname"></h2>
     <div id="sliders"></div>
+    <div class="row"><span class="name" id="cursorlabel">Cursor effect</span><button type="button" class="switch" id="cursor" role="switch" aria-checked="true" aria-labelledby="cursorlabel"><i></i></button></div>
+    <div id="cursorset">
+      <div id="senswrap"></div>
+      <div class="kindrow"><div class="kinds" id="kinds" role="group" aria-label="Cursor style"><button type="button" data-kind="push">Push</button><button type="button" data-kind="pull">Pull</button><button type="button" data-kind="swirl">Swirl</button><button type="button" data-kind="own"></button></div><span id="kindtip"></span></div>
+    </div>
     <div class="row">
       <div class="swatches" id="swatches" role="group" aria-label="Colours"></div>
       <button type="button" class="text" id="mode"></button>
     </div>
     <div class="row acts">
       <button type="button" class="solid" id="surprise">Surprise me</button>
+      <button type="button" class="text" id="save">Save</button>
       <button type="button" class="text" id="copy">Copy link</button>
       <button type="button" class="text" id="reset">Reset</button>
+    </div>
+    <div id="saved" hidden>
+      <div class="row"><span class="name">Saved</span><button type="button" class="text" id="copyall">Copy all</button></div>
+      <ol id="savedlist"></ol>
     </div>
     <p id="note" role="status"></p>
   </div>
@@ -35,6 +46,7 @@
     <button type="button" class="text" id="hide">Hide controls</button>
   </div>
 </aside>
+<div id="tip" role="tooltip" hidden></div>
 <button type="button" id="show" hidden>Show controls</button>
 
 <script src="sample.js"></script>

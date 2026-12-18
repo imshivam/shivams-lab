@@ -1,6 +1,11 @@
 # Background Playground changelog
 
 ## 18 December 2026
+- 1.1: numbers on every slider, so a look can be described in words.
+- An info icon beside every control and effect explains what it does in plain words. Shivam hadn't worked with these before and wanted to learn while playing.
+- Cursor effect: an on/off switch, a Sensitivity slider and four styles (Push, Pull, Swirl, and one special to each effect).
+- Save keeps a numbered shortlist in the browser, and Copy all copies it with names, numbers and links.
+- Strength is now called Opacity, because that's what it is.
 - 1.0: a separate site to try animated backgrounds before one goes on London Events Scout. Shivam wanted to play first and choose later.
 - Nine effects behind a copy of the events page: Silk, Stage lights, Dots, Sound waves, Contours, Ribbed glass, Pixels, Water and City lights.
 - All react to scrolling, the cursor or a finger, clicks and taps, and the left and right arrow keys.

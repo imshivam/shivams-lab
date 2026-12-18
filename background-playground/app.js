@@ -19,24 +19,27 @@
 
   /* ---------- settings: kept in the address, so a link brings back the exact look ---------- */
   const KEYS = ['a', 'b', 'energy', 'strength'];
-  const base = e => ({ a: e.a[1], b: e.b[1], energy: e.energy, strength: e.strength });
+  const KINDS = ['push', 'pull', 'swirl', 'own'];
+  const base = e => ({ a: e.a[1], b: e.b[1], energy: e.energy, strength: e.strength, kind: e.kind, sens: .5 });
   const own = Object.fromEntries(E.map(e => [e.id, base(e)]));   // every effect remembers its own sliders
-  const st = { fx: E[0], pal: P[0], dark: matchMedia('(prefers-color-scheme: dark)').matches };
+  const st = { fx: E[0], pal: P[0], dark: matchMedia('(prefers-color-scheme: dark)').matches, cursor: true };
   const read = () => {
     const h = location.hash.slice(1).split('.');
     const f = E.find(e => e.id === h[0]); if (!f) return;
     st.fx = f; st.pal = P.find(p => p.id === h[1]) || st.pal; st.dark = h[2] === 'dark';
     KEYS.forEach((k, i) => { const v = parseInt(h[3 + i], 10); if (v >= 0 && v <= 100) own[f.id][k] = v / 100; });
+    // last two parts: how the cursor behaves. Links made before 1.1 don't have them
+    if (h[7]) { st.cursor = h[7] !== 'off'; if (KINDS.includes(h[7])) own[f.id].kind = h[7]; const v = parseInt(h[8], 10); if (v >= 0 && v <= 100) own[f.id].sens = v / 100; }
   };
-  const link = () => [st.fx.id, st.pal.id, st.dark ? 'dark' : 'light', ...KEYS.map(k => Math.round(own[st.fx.id][k] * 100))].join('.');
-  const save = () => history.replaceState(null, '', '#' + link());
+  const link = () => [st.fx.id, st.pal.id, st.dark ? 'dark' : 'light', ...KEYS.map(k => Math.round(own[st.fx.id][k] * 100)), ...(st.cursor ? [own[st.fx.id].kind, Math.round(own[st.fx.id].sens * 100)] : ['off'])].join('.');
+  const save = () => { history.replaceState(null, '', '#' + link()); drawSaved(); };
   read();
 
   /* ---------- drawing ---------- */
   const canvas = $('bg'), gl = canvas.getContext('webgl2', { antialias: false, alpha: false, powerPreference: 'low-power' });
   const note = t => { $('note').textContent = t; };
   let progs = {}, scale = 1, W = 0, H = 0, dpr = 1;
-  const NAMES = ['uRes', 'uDpr', 'uT', 'uS', 'uV', 'uP', 'uA', 'uB', 'uK', 'uDark', 'uFlat', 'uCalm', 'uM', 'uW', 'uC', 'uTap'];
+  const NAMES = ['uRes', 'uDpr', 'uT', 'uS', 'uV', 'uP', 'uA', 'uB', 'uK', 'uDark', 'uFlat', 'uCalm', 'uKind', 'uSens', 'uRaw', 'uM', 'uW', 'uC', 'uTap'];
   const prog = e => {
     if (progs[e.id]) return progs[e.id];
     const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS) && !gl.isContextLost()) console.error(e.id, gl.getShaderInfoLog(s)); return s; };
@@ -63,6 +66,7 @@
     gl.uniform1f(u.uS, o.s); gl.uniform1f(u.uV, o.v); gl.uniform1f(u.uP, o.on);
     gl.uniform1f(u.uA, s.a); gl.uniform1f(u.uB, s.b); gl.uniform1f(u.uK, o.k);
     gl.uniform1f(u.uDark, st.dark ? 1 : 0); gl.uniform1f(u.uFlat, o.flat); gl.uniform1f(u.uCalm, e.calm);
+    gl.uniform1f(u.uKind, KINDS.indexOf(s.kind)); gl.uniform1f(u.uSens, s.sens); gl.uniform1f(u.uRaw, e.raw);
     gl.uniform2f(u.uM, o.mx, o.my); gl.uniform2f(u.uW, o.wx, o.wy);
     gl.uniform3fv(u.uC, colours()); gl.uniform3fv(u.uTap, o.taps);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
@@ -81,8 +85,8 @@
     taps.slice(-4).forEach((q, i) => tp.set([q.x / U, q.y / U, n - q.t], i * 3));
     const live = s.energy * 2;
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
-    paint(st.fx, { w: canvas.width, h: canvas.height, dpr, t: me.t, s: scrollY / H, v: me.v * live, on: me.on * Math.min(1, live), mx: me.x / U, my: me.y / U,
-      wx: (me.vx * live) / U, wy: (me.vy * live) / U, k: s.strength * 1.25, flat: 0, taps: live ? tp : NOTAPS, set: s });
+    paint(st.fx, { w: canvas.width, h: canvas.height, dpr, t: me.t, s: scrollY / H, v: me.v * live, on: st.cursor ? me.on : 0, mx: me.x / U, my: me.y / U,
+      wx: me.vx / U, wy: me.vy / U, k: s.strength * 1.25, flat: 0, taps: st.cursor ? tp : NOTAPS, set: s });
   };
 
   // small still picture of each effect for its button
@@ -94,7 +98,7 @@
     }
     gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
     const d = .52, U = .9 * Math.sqrt(TW * TH) / d;
-    paint(e, { w: TW, h: TH, dpr: d, t: 23, s: 0, v: 0, on: 1, mx: TW / d / U * .6, my: TH / d / U * .5, wx: 0, wy: 0, k: 1, flat: 1, taps: NOTAPS, set: { a: e.a[1] * .5, b: e.b[1] } });
+    paint(e, { w: TW, h: TH, dpr: d, t: 23, s: 0, v: 0, on: 1, mx: TW / d / U * .6, my: TH / d / U * .5, wx: 0, wy: 0, k: 1, flat: 1, taps: NOTAPS, set: { a: e.a[1] * .5, b: e.b[1], kind: e.kind, sens: .5 } });
     const px = new Uint8Array(TW * TH * 4); gl.readPixels(0, 0, TW, TH, gl.RGBA, gl.UNSIGNED_BYTE, px);
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
     const im = new ImageData(TW, TH);
@@ -142,13 +146,43 @@
   /* ---------- controls ---------- */
   $('tiles').innerHTML = E.map(e => `<button type="button" class="tile" data-id="${e.id}"><canvas width="${TW}" height="${TH}" aria-hidden="true"></canvas>${e.name}</button>`).join('');
   $('swatches').innerHTML = P.map(p => `<button type="button" class="sw" data-id="${p.id}" aria-label="${p.name}" title="${p.name}"><i style="background:conic-gradient(from 45deg,${p.c.map((c, i) => `${c} ${i * 25}% ${i * 25 + 25}%`).join(',')})"></i></button>`).join('');
+  const hand = matchMedia('(hover: none)').matches ? 'finger' : 'cursor';
+  if (hand === 'finger') $('cursorlabel').textContent = 'Touch effect';
+  const OWN = { silk: 'the colours get stronger around it', stage: 'the lights turn to face it', dots: 'the dots get bigger around it', waves: 'the lines rise up around it', contours: 'a hill grows under it', glass: 'a patch of colour follows it', pixels: 'the squares fill in around it', water: 'the colours get stronger around it', city: 'the lights get stronger around it' };
+  const tip = (text, name) => `<button type="button" class="i" aria-label="About ${esc(name)}" data-tip="${esc(text)}"><span aria-hidden="true">i</span></button>`;
+  const slide = (k, n, info) => { const v = Math.round(own[st.fx.id][k] * 100); return `<div class="slide"><span class="name"><label for="s-${k}">${n}</label>${tip(info, n)}</span><input id="s-${k}" type="range" min="0" max="100" value="${v}" data-k="${k}" style="--v:${v}%"><output for="s-${k}">${v}</output></div>`; };
+
+  /* shortlist: kept in this browser */
+  let saved = []; try { saved = JSON.parse(localStorage.getItem('playground-saved')) || []; } catch {}
+  const words = h => {   // a saved look in plain words
+    const p = h.split('.'), f = E.find(e => e.id === p[0]), c = P.find(x => x.id === p[1]);
+    const kind = p[7] === 'own' ? f.own : p[7][0].toUpperCase() + p[7].slice(1);
+    return `${f.name}, ${c.name} colours, ${p[2]} page. ${f.a[0]} ${p[3]}, ${f.b[0]} ${p[4]}, Energy ${p[5]}, Opacity ${p[6]}. Cursor ${p[7] === 'off' ? 'off' : `${kind} ${p[8]}`}.`;
+  };
+  const drawSaved = () => {
+    $('saved').hidden = !saved.length;
+    $('savedlist').innerHTML = saved.map((h, i) => `<li><button type="button" class="text go" data-i="${i}"${h === link() ? ' aria-current="true"' : ''}>${i + 1}. ${E.find(e => e.id === h.split('.')[0]).name}</button><button type="button" class="text x" data-x="${i}" aria-label="Remove ${i + 1}">×</button></li>`).join('');
+  };
+  const keep = () => { try { localStorage.setItem('playground-saved', JSON.stringify(saved)); } catch {} drawSaved(); };
+  const said = (b, t) => { const was = b.dataset.was ||= b.textContent; b.textContent = t; clearTimeout(b.t); b.t = setTimeout(() => { b.textContent = was; }, 1800); };
+  const copy = async (b, t) => { try { await navigator.clipboard.writeText(t); said(b, 'Copied'); } catch { said(b, 'Couldn’t copy'); } };
+
   const sync = () => {
     const s = own[st.fx.id];
     document.querySelectorAll('.tile').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === st.fx.id));
     document.querySelectorAll('.sw').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === st.pal.id));
     root.classList.toggle('dark', st.dark);
     $('mode').textContent = st.dark ? 'Light page' : 'Dark page';
-    $('sliders').innerHTML = [['a', st.fx.a[0]], ['b', st.fx.b[0]], ['energy', 'Energy'], ['strength', 'Strength']].map(([k, n]) => `<label class="slide">${n}<input type="range" min="0" max="100" value="${Math.round(s[k] * 100)}" data-k="${k}" style="--v:${s[k] * 100}%"></label>`).join('');
+    $('fxname').innerHTML = st.fx.name + tip(st.fx.info, st.fx.name);
+    $('sliders').innerHTML = slide('a', st.fx.a[0], st.fx.a[2]) + slide('b', st.fx.b[0], st.fx.b[2])
+      + slide('energy', 'Energy', 'How lively it is: how fast it moves by itself, and how much it stirs when you scroll. At 0 it stands still.')
+      + slide('strength', 'Opacity', 'How visible the background is. At 0 you only see the plain page. It is always a little fainter behind small text, so the page stays readable.');
+    $('cursor').setAttribute('aria-checked', st.cursor);
+    $('cursorset').hidden = !st.cursor;
+    $('senswrap').innerHTML = slide('sens', 'Sensitivity', `How strongly it answers your ${hand}, and how far around it the effect spreads. At 0 nothing happens.`);
+    document.querySelectorAll('#kinds button').forEach(x => { x.setAttribute('aria-pressed', x.dataset.kind === s.kind); if (x.dataset.kind === 'own') x.textContent = st.fx.own; });
+    $('kindtip').innerHTML = tip(`Push moves the picture away from your ${hand}. Pull draws it in. Swirl twists it. ${st.fx.own} is special to ${st.fx.name}: ${OWN[st.fx.id]}.`, 'Style');
+    drawSaved();
   };
   const centre = behavior => {
     const t = $('tiles'), b = t.querySelector(`[data-id=${st.fx.id}]`);
@@ -161,25 +195,47 @@
   };
   $('tiles').addEventListener('click', e => { const b = e.target.closest('.tile'); if (b) pick(b.dataset.id); });
   $('swatches').addEventListener('click', e => { const b = e.target.closest('.sw'); if (b) { st.pal = P.find(p => p.id === b.dataset.id); sync(); save(); thumbs(); } });
-  $('sliders').addEventListener('input', e => { const i = e.target; own[st.fx.id][i.dataset.k] = i.value / 100; i.style.setProperty('--v', i.value + '%'); });
-  $('sliders').addEventListener('change', save);
+  $('more').addEventListener('input', e => { const i = e.target; if (!i.dataset.k) return; own[st.fx.id][i.dataset.k] = i.value / 100; i.style.setProperty('--v', i.value + '%'); i.nextElementSibling.value = i.value; });
+  $('more').addEventListener('change', e => { if (e.target.dataset.k) save(); });
+  $('cursor').onclick = () => { st.cursor = !st.cursor; sync(); save(); };
+  $('kinds').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { own[st.fx.id].kind = b.dataset.kind; sync(); save(); } });
+  $('save').onclick = () => { const h = link(); if (saved.includes(h)) return said($('save'), 'Already saved'); saved.push(h); keep(); said($('save'), 'Saved'); };
+  $('savedlist').addEventListener('click', e => {
+    const g = e.target.closest('[data-i]'), x = e.target.closest('[data-x]');
+    if (x) { saved.splice(+x.dataset.x, 1); keep(); }
+    if (g) { location.hash = saved[+g.dataset.i]; }
+  });
+  $('copyall').onclick = () => copy($('copyall'), saved.map((h, i) => `${i + 1}. ${words(h)}\n${location.href.split('#')[0]}#${h}`).join('\n\n'));
   $('mode').onclick = () => { st.dark = !st.dark; sync(); save(); thumbs(); };
   $('surprise').onclick = () => {
     const any = (l, not) => { const r = l.filter(x => x !== not); return r[Math.floor(Math.random() * r.length)]; };
     const f = any(E, st.fx); st.pal = any(P, st.pal);
-    own[f.id] = { a: Math.random(), b: Math.random(), energy: .3 + Math.random() * .5, strength: .45 + Math.random() * .25 };
+    own[f.id] = { ...own[f.id], a: Math.random(), b: Math.random(), energy: .3 + Math.random() * .5, strength: .45 + Math.random() * .25 };
     pick(f.id); thumbs();
   };
   $('reset').onclick = () => { own[st.fx.id] = base(st.fx); sync(); save(); };
-  $('copy').onclick = async () => {
-    save(); const b = $('copy');
-    try { await navigator.clipboard.writeText(location.href); b.textContent = 'Copied'; } catch { b.textContent = 'Copy it from the address bar'; }
-    setTimeout(() => { b.textContent = 'Copy link'; }, 1800);
+  $('copy').onclick = () => { save(); copy($('copy'), location.href); };
+
+  /* info icons: hover, keyboard focus or tap */
+  const T = $('tip'); let tipFor = null;
+  const hideTip = () => { T.hidden = true; if (tipFor) tipFor.removeAttribute('aria-describedby'); tipFor = null; };
+  const showTip = b => {
+    tipFor = b; T.textContent = b.dataset.tip; T.hidden = false; b.setAttribute('aria-describedby', 'tip');
+    const r = b.getBoundingClientRect(), p = $('panel').getBoundingClientRect(), w = T.offsetWidth, h = T.offsetHeight;
+    const side = p.left - w - 12 >= 8;
+    T.style.left = (side ? p.left - w - 12 : clamp(r.left + r.width / 2 - w / 2, 12, innerWidth - w - 12)) + 'px';
+    T.style.top = (side ? clamp(r.top + r.height / 2 - h / 2, 12, innerHeight - h - 12) : r.top - h - 6 > 8 ? r.top - h - 6 : r.bottom + 6) + 'px';
   };
+  const info = e => e.target.closest && e.target.closest('.i');
+  addEventListener('pointerover', e => { if (e.pointerType !== 'mouse') return; const b = info(e); if (b) showTip(b); else if (tipFor) hideTip(); });
+  addEventListener('focusin', e => { const b = info(e); if (b && b.matches(':focus-visible')) showTip(b); else if (!b) hideTip(); });
+  addEventListener('click', e => { const b = info(e); if (b) { if (tipFor !== b || T.hidden) showTip(b); else if (e.pointerType && e.pointerType !== 'mouse') hideTip(); } else hideTip(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') hideTip(); });
+  $('panel').addEventListener('scroll', hideTip, { passive: true });
   $('adjust').onclick = () => { const o = $('panel').classList.toggle('open'); $('adjust').textContent = o ? 'Done' : 'Adjust'; $('adjust').setAttribute('aria-expanded', o); };
   $('hide').onclick = () => { $('panel').hidden = true; $('show').hidden = false; $('show').focus({ preventScroll: true }); };
   $('show').onclick = () => { $('panel').hidden = false; $('show').hidden = true; $('hide').focus({ preventScroll: true }); };
-  addEventListener('hashchange', () => { read(); sync(); if (gl) { draw(); thumbs(); } });
+  addEventListener('hashchange', () => { read(); sync(); centre('smooth'); if (gl) { draw(); thumbs(); } });
   sync(); centre('auto');
 
   if (!gl) { note('This browser can’t draw the animated backgrounds. Try a recent Safari or Chrome.'); $('panel').classList.add('open'); return; }
