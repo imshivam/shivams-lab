@@ -48,7 +48,7 @@ window.PROJECTS = [
     ],
     made: "December 2026",
     updated: "2026-12-18",
-    version: "1.4",
+    version: "1.5",
     stack: "HTML, CSS, JavaScript, Python",
     where: "~/Documents/london-events",
     icon: "londonEvents",
