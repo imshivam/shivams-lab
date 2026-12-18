@@ -2,6 +2,12 @@
 
 Newest first.
 
+## 18 December 2026 · Music Posts board
+
+- 20 real examples of people sharing music personally, in four groups: written from feeling, the song becomes a picture, said out loud, where it all lives.
+- The board's heading now fits any project; it used to ask about cards.
+- Why: Shivam is planning weekly music posts and reacting to real ones is easier than imagining them.
+
 ## 0.1 · 31 October 2026 · First kit and the Card Game board
 
 - `ref.py` collects real references:
