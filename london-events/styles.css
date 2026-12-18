@@ -85,6 +85,25 @@ dialog::backdrop{background:var(--bg)}
 .credit{margin-top:8px;font-size:14px;color:var(--mute)}
 html:has(dialog[open]){overflow:hidden}
 
+/* opening and closing an event */
+:root{--glide:cubic-bezier(.32,.72,0,1)}
+.close{view-transition-name:event-close}
+::view-transition{background:var(--bg);pointer-events:none}
+::view-transition-group(event-pic){animation-duration:.5s;animation-timing-function:var(--glide)}
+::view-transition-old(event-pic),::view-transition-new(event-pic){animation-duration:.25s}
+/* one screen of text clears before the next appears, so they never sit on top of each other */
+::view-transition-old(root){animation:clear .13s ease-out both}
+::view-transition-new(root){animation:fade .34s ease-out .12s both}
+::view-transition-old(event-close){animation:clear .13s ease-out both}
+::view-transition-new(event-close){animation:fade .25s ease-out .25s both}
+[data-motion=open] .one>:not(.pic,.close){animation:settle .5s var(--glide) .1s both}
+[data-motion=close]::view-transition-group(event-pic){animation-duration:.4s}
+[data-motion=close]::view-transition-new(root){animation-duration:.28s;animation-delay:.11s}
+@keyframes fade{from{opacity:0}}
+@keyframes clear{to{opacity:0}}
+@keyframes settle{from{transform:translateY(12px)}}
+@media(prefers-reduced-motion:reduce){[data-motion=open] .one>:not(.pic,.close){animation:none}}
+
 @media(max-width:820px){
  .day{grid-template-columns:minmax(0,1fr);gap:0;padding-block:0 28px}
  .day h3{top:0;z-index:2;display:block;padding-block:18px 14px;background:var(--bg);font-size:24px}

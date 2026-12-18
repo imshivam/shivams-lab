@@ -55,15 +55,45 @@
 
     const show = () => {
       const e = events.find(x => x.id === location.hash.slice(1));
-      if (e) { $sheet.innerHTML = one(e); if (!$sheet.open) $sheet.showModal(); $sheet.scrollTop = 0; document.title = e.title; }
+      if (e) { $sheet.innerHTML = one(e); $sheet.dataset.id = e.id; if (!$sheet.open) $sheet.showModal(); $sheet.scrollTop = 0; document.title = e.title; }
       else { if ($sheet.open) $sheet.close(); document.title = 'London Events Scout'; }
     };
+
+    // opening and closing: the picture travels between its place in the list and the event, the rest fades
+    const $html = document.documentElement, calm = matchMedia('(prefers-reduced-motion: reduce)');
+    let swiped = false, run = null;
+    const seen = el => { if (!el) return false; const r = el.getBoundingClientRect(); return r.width > 0 && r.bottom > 0 && r.top < innerHeight; };
+    const inList = id => { const a = [...$main.querySelectorAll('.card h4 a')].find(a => a.hash === '#' + id); return a && a.closest('.card').querySelector('.pic'); };
+    const move = () => {
+      const id = location.hash.slice(1), opening = events.some(x => x.id === id), skip = swiped;
+      swiped = false;
+      if (skip || opening === $sheet.open || !document.startViewTransition) return show();
+      const from = inList(opening ? id : $sheet.dataset.id), inEvent = $sheet.querySelector('.pic');
+      const travels = !calm.matches && seen(from) && (opening || seen(inEvent));
+      const name = (el, on) => { if (el) el.style.viewTransitionName = on && travels ? 'event-pic' : ''; };
+      $main.querySelectorAll('.pic[style]').forEach(el => name(el, false));
+      name(opening ? from : inEvent, true);
+      $html.dataset.motion = opening ? 'open' : 'close';
+      const t = run = document.startViewTransition(async () => {
+        name(opening ? from : inEvent, false);
+        show();
+        const to = opening ? $sheet.querySelector('.pic') : from;
+        name(to, true);
+        // wait for the picture so it never travels as an empty box, but not for long
+        if (travels) await Promise.race([to.firstElementChild.decode().catch(() => {}), new Promise(r => setTimeout(r, 200))]);
+      });
+      t.ready.catch(() => {});
+      t.finished.catch(() => {}).then(() => { if (run !== t) return; name(from, false); name($sheet.querySelector('.pic'), false); delete $html.dataset.motion; });
+    };
+
     let opened = false;
     $main.addEventListener('click', ev => { if (ev.target.closest('.card h4 a')) opened = true; });
-    const leave = () => { if (opened) { opened = false; history.back(); } else { history.replaceState(null, '', location.pathname); show(); } };
+    const leave = () => { if (opened) { opened = false; history.back(); } else { history.replaceState(null, '', location.pathname); move(); } };
     $sheet.addEventListener('click', ev => { if (ev.target.closest('.close')) leave(); });
     $sheet.addEventListener('cancel', ev => { ev.preventDefault(); leave(); });
-    addEventListener('hashchange', show);
+    // a swipe back already has its own animation, so don't add a second one
+    addEventListener('popstate', ev => { swiped = !!ev.hasUAVisualTransition; });
+    addEventListener('hashchange', move);
     show();
   }).catch(() => { $main.innerHTML = '<p class="lede">The events couldn’t be loaded. Refresh the page to try again.</p>'; });
 })();
