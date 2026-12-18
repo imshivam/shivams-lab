@@ -26,7 +26,9 @@
     ]
    ],
    "site": "BFI",
-   "order": 1
+   "order": 1,
+   "place": "BFI Southbank",
+   "map": "BFI Southbank, Belvedere Road, London"
   },
   {
    "id": "hot-chip",
@@ -49,11 +51,13 @@
     ],
     [
      "Also",
-     "they play Rough Trade East on Brick Lane on Fri 8 Jan, from £17.54. That one has sold out, with a [waiting list on DICE](https://link.dice.fm/v1d843ca73f8)."
+     "they play [Rough Trade East](https://www.google.com/maps/search/?api=1&query=Rough%20Trade%20East%2C%20London) on Brick Lane on Fri 8 Jan, from £17.54. That one has sold out, with a [waiting list on DICE](https://link.dice.fm/v1d843ca73f8)."
     ]
    ],
    "site": "DICE",
-   "order": 2
+   "order": 2,
+   "place": "Circuit, Kingston",
+   "map": "Circuit, Kingston upon Thames"
   },
   {
    "id": "jean-carne",
@@ -80,7 +84,9 @@
     ]
    ],
    "site": "Blue Note London",
-   "order": 3
+   "order": 3,
+   "place": "Blue Note London",
+   "map": "Blue Note London, Covent Garden"
   },
   {
    "id": "friendly-fires",
@@ -103,11 +109,13 @@
     ],
     [
      "Also",
-     "they play Rough Trade East on Wed 13 Jan, from £24.40. That has sold out too, with a [waiting list on DICE](https://link.dice.fm/O06045653e19)."
+     "they play [Rough Trade East](https://www.google.com/maps/search/?api=1&query=Rough%20Trade%20East%2C%20London) on Wed 13 Jan, from £24.40. That has sold out too, with a [waiting list on DICE](https://link.dice.fm/O06045653e19)."
     ]
    ],
    "site": "DICE",
-   "order": 4
+   "order": 4,
+   "place": "Circuit, Kingston",
+   "map": "Circuit, Kingston upon Thames"
   },
   {
    "id": "robert-wun",
@@ -129,7 +137,9 @@
     ]
    ],
    "site": "Barbican",
-   "order": 5
+   "order": 5,
+   "place": "Barbican",
+   "map": "Barbican Centre, Silk Street, London"
   },
   {
    "id": "hang",
@@ -156,7 +166,9 @@
     ]
    ],
    "site": "Flavour",
-   "order": 6
+   "order": 6,
+   "place": "Vue West End",
+   "map": "Vue West End, Leicester Square, London"
   },
   {
    "id": "richard-iii",
@@ -179,7 +191,9 @@
     ]
    ],
    "site": "TMDB",
-   "order": 7
+   "order": 7,
+   "place": "Prince Charles Cinema",
+   "map": "Prince Charles Cinema, Leicester Place, London"
   },
   {
    "id": "bicep",
@@ -202,7 +216,9 @@
     ]
    ],
    "site": "DICE",
-   "order": 8
+   "order": 8,
+   "place": "Rough Trade East, Brick Lane",
+   "map": "Rough Trade East, London"
   },
   {
    "id": "maya",
@@ -219,7 +235,9 @@
    "when": "Thu 10 Dec, 6pm, BFI Southbank. £17.",
    "status": "on sale",
    "facts": [],
-   "site": "BFI"
+   "site": "BFI",
+   "place": "BFI Southbank",
+   "map": "BFI Southbank, Belvedere Road, London"
   },
   {
    "id": "silent-friend",
@@ -245,7 +263,9 @@
      "first listed as 6:10pm, but the BFI page now says 5:40pm."
     ]
    ],
-   "site": "BFI"
+   "site": "BFI",
+   "place": "BFI Southbank",
+   "map": "BFI Southbank, Belvedere Road, London"
   },
   {
    "id": "fjord",
@@ -262,7 +282,9 @@
    "when": "Wed 9 Dec, 7pm, Picturehouse Central.",
    "status": "on sale",
    "facts": [],
-   "site": "ma.to"
+   "site": "ma.to",
+   "place": "Picturehouse Central",
+   "map": "Picturehouse Central, London"
   },
   {
    "id": "hinton-harari",
@@ -287,7 +309,9 @@
      "on sale."
     ]
    ],
-   "site": "Eventbrite"
+   "site": "Eventbrite",
+   "place": "Barbican Hall",
+   "map": "Barbican Hall, Barbican Centre, London"
   },
   {
    "id": "sunshine-soul",
@@ -304,7 +328,9 @@
    "when": "Fri 11 Dec, 10pm to 6am, Colour Factory, Hackney Wick. £15 to £25.",
    "status": "on sale",
    "facts": [],
-   "site": "Resident Advisor"
+   "site": "Resident Advisor",
+   "place": "Colour Factory, Hackney Wick",
+   "map": "Colour Factory, Hackney Wick, London"
   },
   {
    "id": "session-victim",
@@ -321,7 +347,9 @@
    "when": "Fri 11 Dec, 10:30pm to 3am, The Jazz Cafe, Camden. £27.50.",
    "status": "on sale",
    "facts": [],
-   "site": "Ents24"
+   "site": "Ents24",
+   "place": "The Jazz Cafe, Camden",
+   "map": "The Jazz Cafe, Camden, London"
   },
   {
    "id": "pickpocket",
@@ -338,7 +366,9 @@
    "when": "Sun 13 Dec, 7pm, Barbican Cinema 1. £17.",
    "status": "on sale",
    "facts": [],
-   "site": "Barbican"
+   "site": "Barbican",
+   "place": "Barbican Cinema 1",
+   "map": "Barbican Centre, Silk Street, London"
   },
   {
    "id": "the-general",
@@ -360,7 +390,9 @@
      "on sale, but I couldn't see how many are left."
     ]
    ],
-   "site": "Barbican"
+   "site": "Barbican",
+   "place": "Barbican Cinema 1",
+   "map": "Barbican Centre, Silk Street, London"
   },
   {
    "id": "trees",
@@ -377,7 +409,9 @@
    "when": "Mon 14 Dec, 7:30pm, Barbican Hall. From £29.",
    "status": "on sale",
    "facts": [],
-   "site": "Barbican"
+   "site": "Barbican",
+   "place": "Barbican Hall",
+   "map": "Barbican Hall, Barbican Centre, London"
   },
   {
    "id": "the-the",
@@ -403,7 +437,9 @@
      "same evening as the Catherine Malabou lecture and Jean Carne at Blue Note."
     ]
    ],
-   "site": "BFI"
+   "site": "BFI",
+   "place": "BFI IMAX, Waterloo",
+   "map": "BFI IMAX, Waterloo, London"
   },
   {
    "id": "odyssey",
@@ -420,7 +456,9 @@
    "when": "Sun 13 Dec, 4:30pm, BFI IMAX, Waterloo.",
    "status": "on sale",
    "facts": [],
-   "site": "BFI"
+   "site": "BFI",
+   "place": "BFI IMAX, Waterloo",
+   "map": "BFI IMAX, Waterloo, London"
   },
   {
    "id": "brand-new-heavies",
@@ -443,7 +481,9 @@
     ]
    ],
    "site": "Blue Note London",
-   "pos": "50% 20%"
+   "pos": "50% 20%",
+   "place": "Blue Note London, Covent Garden",
+   "map": "Blue Note London, Covent Garden"
   },
   {
    "id": "morton-leguizamo",
@@ -459,7 +499,9 @@
    "when": "Sun 13 Dec, BFI Southbank. £17.",
    "status": "on sale",
    "facts": [],
-   "site": "BFI"
+   "site": "BFI",
+   "place": "BFI Southbank",
+   "map": "BFI Southbank, Belvedere Road, London"
   },
   {
    "id": "nolan",
@@ -476,7 +518,9 @@
    "when": "Wed 16 Dec, 6pm, BFI Southbank. £40.",
    "status": "sold out",
    "facts": [],
-   "site": "BFI"
+   "site": "BFI",
+   "place": "BFI Southbank",
+   "map": "BFI Southbank, Belvedere Road, London"
   },
   {
    "id": "werwulf",
@@ -499,7 +543,9 @@
     ]
    ],
    "site": "Curzon",
-   "pos": "50% 25%"
+   "pos": "50% 25%",
+   "place": "Curzon Soho",
+   "map": "Curzon Soho, Shaftesbury Avenue, London"
   },
   {
    "id": "ink",
@@ -521,7 +567,9 @@
      "on sale. Choose Picturehouse Central, because the other cinemas only get a live broadcast of the Q&A."
     ]
    ],
-   "site": "Picturehouse"
+   "site": "Picturehouse",
+   "place": "Picturehouse Central",
+   "map": "Picturehouse Central, London"
   },
   {
    "id": "malabou",
@@ -546,7 +594,9 @@
      "same evening as THE THE at BFI IMAX and Jean Carne at Blue Note."
     ]
    ],
-   "site": "Ticket Tailor"
+   "site": "Ticket Tailor",
+   "place": "Central Saint Martins, King's Cross",
+   "map": "Central Saint Martins, Granary Square, London"
   },
   {
    "id": "meantime",
@@ -572,7 +622,9 @@
      "[Garden Cinema membership](https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_2911879.TcsWebTab_2911880), £25 a year. Then log in and press \"Join the waiting list\" on the film page."
     ]
    ],
-   "site": "TMDB"
+   "site": "TMDB",
+   "place": "The Garden Cinema, Covent Garden",
+   "map": "The Garden Cinema, Parker Street, London"
   },
   {
    "id": "love-queenie",
@@ -598,7 +650,9 @@
      "a joint ticket with The Trouble with Merle at 8:40pm is £17. Book that one in person or on 020 7928 3232."
     ]
    ],
-   "site": "BFI"
+   "site": "BFI",
+   "place": "BFI Southbank",
+   "map": "BFI Southbank, Belvedere Road, London"
   },
   {
    "id": "kureishi",
@@ -619,7 +673,9 @@
      "the booking page is live, but I couldn't see how many are left."
     ]
    ],
-   "site": "Riverside Studios"
+   "site": "Riverside Studios",
+   "place": "Riverside Studios, Hammersmith",
+   "map": "Riverside Studios, Hammersmith, London"
   },
   {
    "id": "angela-allen",
@@ -641,7 +697,9 @@
      "on sale."
     ]
    ],
-   "site": "BFI"
+   "site": "BFI",
+   "place": "BFI Southbank",
+   "map": "BFI Southbank, Belvedere Road, London"
   },
   {
    "id": "m-butterfly",
@@ -671,7 +729,9 @@
      "same evening as the Hang premiere."
     ]
    ],
-   "site": "BFI"
+   "site": "BFI",
+   "place": "BFI Southbank",
+   "map": "BFI Southbank, Belvedere Road, London"
   },
   {
    "id": "terence-tao",
@@ -696,7 +756,9 @@
      "on sale. His other three London dates are waiting list only."
     ]
    ],
-   "site": "How To Academy"
+   "site": "How To Academy",
+   "place": "Royal Festival Hall",
+   "map": "Royal Festival Hall, London"
   },
   {
    "id": "the-planets",
@@ -717,7 +779,9 @@
      "on sale. The 6pm show is marked \"Limited Tickets\"."
     ]
    ],
-   "site": "LSO"
+   "site": "LSO",
+   "place": "Barbican Hall",
+   "map": "Barbican Hall, Barbican Centre, London"
   },
   {
    "id": "ts-eliot",
@@ -743,7 +807,9 @@
     ]
    ],
    "site": "Southbank Centre",
-   "pos": "50% 25%"
+   "pos": "50% 25%",
+   "place": "Royal Festival Hall",
+   "map": "Royal Festival Hall, London"
   },
   {
    "id": "kaytranada",
@@ -769,7 +835,9 @@
      "photo ID, 19 and over. Resale only through See Tickets, RA or DICE."
     ]
    ],
-   "site": "Resident Advisor"
+   "site": "Resident Advisor",
+   "place": "KOKO, Camden",
+   "map": "KOKO, Camden High Street, London"
   },
   {
    "id": "blackbyrds",
@@ -792,7 +860,9 @@
      "on sale for all six shows. Seats are first come, first served, so arrive when doors open."
     ]
    ],
-   "site": "Blue Note London"
+   "site": "Blue Note London",
+   "place": "Blue Note London",
+   "map": "Blue Note London, Covent Garden"
   },
   {
    "id": "warp-providenza",
@@ -814,7 +884,9 @@
      "on sale, but I couldn't see how many are left."
     ]
    ],
-   "site": "Barbican"
+   "site": "Barbican",
+   "place": "Barbican Hall",
+   "map": "Barbican Hall, Barbican Centre, London"
   },
   {
    "id": "history-of-concrete",
@@ -836,7 +908,9 @@
      "sold out since the scout found it, and so is the 6pm Q&A screening. Ordinary screenings start on Fri 8 Jan."
     ]
    ],
-   "site": "BFI Sight and Sound"
+   "site": "BFI Sight and Sound",
+   "place": "Prince Charles Cinema",
+   "map": "Prince Charles Cinema, Leicester Place, London"
   },
   {
    "id": "ai-conscious",
@@ -862,7 +936,9 @@
      "LSE usually runs a returns queue at the door. Arrive 30 minutes early. It's also streamed online."
     ]
    ],
-   "site": "LSE"
+   "site": "LSE",
+   "place": "LSE",
+   "map": "London School of Economics, Houghton Street, London"
   }
  ]
 }

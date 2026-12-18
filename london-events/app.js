@@ -6,6 +6,9 @@
   const rich = s => esc(s).replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
   const out = 'target="_blank" rel="noopener"';
 
+  // the place name inside a line of text, as a link to Google Maps
+  const where = (s, e) => e.place ? esc(s).replace(esc(e.place), m => `<a class="place" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(e.map)}" title="Open in Google Maps" ${out}>${m}</a>`) : esc(s);
+
   // "now" in London, in the same form as the dates in events.json
   const now = new Date().toLocaleString('sv-SE', { timeZone: 'Europe/London' }).replace(' ', 'T');
   const over = e => {
@@ -15,7 +18,7 @@
   const longDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(',', '');
 
   const pic = (e, lazy) => `<div class="pic"><img src="img/${esc(e.id)}.webp" alt="" ${lazy ? 'loading="lazy"' : ''} decoding="async"${e.pos ? ` style="object-position:${esc(e.pos)}"` : ''}></div>`;
-  const facts = e => `<ul class="facts"><li>${rich(e.when)}</li>${e.facts.map(([k, v]) => `<li><b>${esc(k)}:</b> ${rich(v)}</li>`).join('')}</ul>`;
+  const facts = e => `<ul class="facts"><li>${where(e.when, e)}</li>${e.facts.map(([k, v]) => `<li><b>${esc(k)}:</b> ${rich(v)}</li>`).join('')}</ul>`;
   const label = { 'on sale': 'Book tickets', 'sold out': 'See waiting list', 'check': 'Check tickets' };
   const act = e => over(e) ? '' : `<div class="act"><a class="btn${e.status === 'on sale' ? '' : ' quiet'}" href="${safe(e.url)}" ${out}>${e.status === 'sold out' && !e.facts.some(f => /waiting list/i.test(f[1])) ? 'Open event page' : label[e.status] || 'Open event page'}</a></div>`;
 
@@ -25,7 +28,7 @@
     const w = e.when.split('. ')[0].replace(/\.$/, '');
     return e.status === 'sold out' ? `${w}. Sold out.` : w;
   };
-  const card = e => `<article class="card${e.status === 'sold out' ? ' gone' : ''}"><a href="#${esc(e.id)}">${pic(e, true)}<div><h4>${esc(e.title)}</h4>${tags(e)}<p>${esc(short(e))}</p></div></a></article>`;
+  const card = e => `<article class="card${e.status === 'sold out' ? ' gone' : ''}">${pic(e, true)}<div><h4><a href="#${esc(e.id)}">${esc(e.title)}</a></h4>${tags(e)}<p>${where(short(e), e)}</p></div></article>`;
   const grid = l => `<div class="grid">${l.map(card).join('')}</div>`;
   // earlier finds, one block per day; a run that has already started sits under today
   const day = e => e.start.slice(0, 10) < now.slice(0, 10) ? now.slice(0, 10) : e.start.slice(0, 10);
@@ -56,7 +59,7 @@
       else { if ($sheet.open) $sheet.close(); document.title = 'London Events Scout'; }
     };
     let opened = false;
-    $main.addEventListener('click', ev => { if (ev.target.closest('.card a')) opened = true; });
+    $main.addEventListener('click', ev => { if (ev.target.closest('.card h4 a')) opened = true; });
     const leave = () => { if (opened) { opened = false; history.back(); } else { history.replaceState(null, '', location.pathname); show(); } };
     $sheet.addEventListener('click', ev => { if (ev.target.closest('.back')) leave(); });
     $sheet.addEventListener('cancel', ev => { ev.preventDefault(); leave(); });
