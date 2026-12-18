@@ -24,8 +24,17 @@
     const w = e.when.split('. ')[0].replace(/\.$/, '');
     return e.status === 'sold out' ? `${w}. Sold out.` : w;
   };
-  const card = e => `<article class="card${e.status === 'sold out' ? ' gone' : ''}"><a href="#${esc(e.id)}">${pic(e, true)}<h3>${esc(e.title)}</h3><p>${esc(short(e))}</p></a></article>`;
+  const card = e => `<article class="card${e.status === 'sold out' ? ' gone' : ''}"><a href="#${esc(e.id)}">${pic(e, true)}<div><h4>${esc(e.title)}</h4><p>${esc(short(e))}</p></div></a></article>`;
   const grid = l => `<div class="grid">${l.map(card).join('')}</div>`;
+  // earlier finds, one block per day; a run that has already started sits under today
+  const day = e => e.start.slice(0, 10) < now.slice(0, 10) ? now.slice(0, 10) : e.start.slice(0, 10);
+  const part = (d, o) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { ...o, timeZone: 'UTC' });
+  const row = e => card({ ...e, when: e.when.replace(/^\w{3} \d+ \w{3}, /, '') });
+  const days = l => {
+    const by = new Map();
+    l.forEach(e => by.set(day(e), [...(by.get(day(e)) || []), e]));
+    return `<div class="days">${[...by].map(([d, es]) => `<section class="day"><h3><time datetime="${d}">${part(d, { day: 'numeric', month: 'long' })}<span>${part(d, { weekday: 'long' })}</span></time></h3><div>${es.map(row).join('')}</div></section>`).join('')}</div>`;
+  };
   const one = e => `<div class="one"><button class="back" type="button" autofocus>← All events</button>${pic(e)}<p class="credit">Picture: ${esc(e.site)}</p><h2 id="sheet-title">${esc(e.title)}</h2><div class="body"><p class="lede">${esc(e.lede)}</p><div>${facts(e)}${act(e)}</div></div></div>`;
 
   fetch('events.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(({ updated, events }) => {
@@ -36,7 +45,7 @@
     document.getElementById('date').textContent = longDate(updated);
 
     let h = newest.map(big).join('');
-    if (rest.length) h += `<h2 class="sec">Found earlier, still to come</h2>` + grid(rest);
+    if (rest.length) h += `<h2 class="sec">Found earlier, still to come</h2>` + days(rest);
     if (past.length) h += `<details class="past"><summary>Already happened (${past.length})</summary>${grid(past)}</details>`;
     $main.innerHTML = h || '<p class="lede">Nothing to show yet.</p>';
 
