@@ -1,0 +1,8 @@
+# London Events Scout changelog
+
+## 18 December 2026
+- First version. Shows all 38 events the daily scout found from 8 to 17 December, each with a real picture.
+- The newest finds come first, large, in the scout's own order and words. Earlier finds still to come follow by date. Past events are kept, folded away at the bottom.
+- Corrected what the booking pages showed on 18 December: Friendly Fires, the Bicep matinee and The History of Concrete have sold out; Silent Friend starts at 5:40pm and M. Butterfly at 8:35pm.
+- Pictures come from each event's own page, except Richard III and Meantime (film stills from TMDB, because the cinemas only had small posters), The History of Concrete (Sight and Sound), and Hot Chip and Friendly Fires (their DICE pages).
+- Public, at https://imshivam.github.io/shivams-lab/london-events/. Nothing personal is on the page.

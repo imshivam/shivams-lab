@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.18",
+    date: "2026-12-18",
+    title: "London Events Scout",
+    summary: "A page of special London events, with a real picture for each.",
+    changes: [
+      "Added London Events Scout 1.0, with the 38 events found from 8 to 17 December.",
+    ],
+    why: "Shivam wanted the events his daily scout finds on a proper page, with pictures, instead of only in a chat.",
+    shots: [],
+  },
+  {
     version: "2.17",
     date: "2026-12-13",
     title: "Box office and a trip plan",

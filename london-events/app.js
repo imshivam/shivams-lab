@@ -1,0 +1,56 @@
+(() => {
+  const $main = document.getElementById('main'), $sheet = document.getElementById('sheet');
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const safe = u => /^https:\/\//.test(u) ? esc(u) : '#';
+  // facts may hold links written as [words](https://address)
+  const rich = s => esc(s).replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+  const out = 'target="_blank" rel="noopener"';
+
+  // "now" in London, in the same form as the dates in events.json
+  const now = new Date().toLocaleString('sv-SE', { timeZone: 'Europe/London' }).replace(' ', 'T');
+  const over = e => {
+    const end = e.end || e.start;
+    return end.length > 10 ? (e.end ? end <= now : end.slice(0, 10) < now.slice(0, 10)) : end < now.slice(0, 10);
+  };
+  const longDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(',', '');
+
+  const pic = (e, lazy) => `<div class="pic"><img src="img/${esc(e.id)}.webp" alt="" ${lazy ? 'loading="lazy"' : ''} decoding="async"${e.pos ? ` style="object-position:${esc(e.pos)}"` : ''}></div>`;
+  const facts = e => `<ul class="facts"><li>${rich(e.when)}</li>${e.facts.map(([k, v]) => `<li><b>${esc(k)}:</b> ${rich(v)}</li>`).join('')}</ul>`;
+  const label = { 'on sale': 'Book tickets', 'sold out': 'See waiting list', 'check': 'Check tickets' };
+  const act = e => over(e) ? '' : `<div class="act"><a class="btn${e.status === 'on sale' ? '' : ' quiet'}" href="${safe(e.url)}" ${out}>${e.status === 'sold out' && !e.facts.some(f => /waiting list/i.test(f[1])) ? 'Open event page' : label[e.status] || 'Open event page'}</a></div>`;
+
+  const big = (e, i) => `<article class="new${e.status === 'sold out' ? ' gone' : ''}" id="e-${esc(e.id)}">${pic(e, i > 1)}<div><h2><a href="${safe(e.url)}" ${out}>${esc(e.title)}</a></h2><p class="lede">${esc(e.lede)}</p>${facts(e)}${act(e)}</div></article>`;
+  const short = e => {
+    const w = e.when.split('. ')[0].replace(/\.$/, '');
+    return e.status === 'sold out' ? `${w}. Sold out.` : w;
+  };
+  const card = e => `<article class="card${e.status === 'sold out' ? ' gone' : ''}"><a href="#${esc(e.id)}">${pic(e, true)}<h3>${esc(e.title)}</h3><p>${esc(short(e))}</p></a></article>`;
+  const grid = l => `<div class="grid">${l.map(card).join('')}</div>`;
+  const one = e => `<div class="one"><button class="back" type="button" autofocus>← All events</button>${pic(e)}<p class="credit">Picture: ${esc(e.site)}</p><h2 id="sheet-title">${esc(e.title)}</h2><div class="body"><p class="lede">${esc(e.lede)}</p><div>${facts(e)}${act(e)}</div></div></div>`;
+
+  fetch('events.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw r.status; return r.json(); }).then(({ updated, events }) => {
+    const by = (a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : 0;
+    const live = events.filter(e => !over(e)), past = events.filter(over).sort((a, b) => by(b, a));
+    const newest = live.filter(e => e.found === updated).sort((a, b) => (a.order || 99) - (b.order || 99));
+    const rest = live.filter(e => e.found !== updated).sort(by);
+    document.getElementById('date').textContent = longDate(updated);
+
+    let h = newest.map(big).join('');
+    if (rest.length) h += `<h2 class="sec">Found earlier, still to come</h2>` + grid(rest);
+    if (past.length) h += `<details class="past"><summary>Already happened (${past.length})</summary>${grid(past)}</details>`;
+    $main.innerHTML = h || '<p class="lede">Nothing to show yet.</p>';
+
+    const show = () => {
+      const e = events.find(x => x.id === location.hash.slice(1));
+      if (e) { $sheet.innerHTML = one(e); if (!$sheet.open) $sheet.showModal(); $sheet.scrollTop = 0; document.title = e.title; }
+      else { if ($sheet.open) $sheet.close(); document.title = 'London Events Scout'; }
+    };
+    let opened = false;
+    $main.addEventListener('click', ev => { if (ev.target.closest('.card a')) opened = true; });
+    const leave = () => { if (opened) { opened = false; history.back(); } else { history.replaceState(null, '', location.pathname); show(); } };
+    $sheet.addEventListener('click', ev => { if (ev.target.closest('.back')) leave(); });
+    $sheet.addEventListener('cancel', ev => { ev.preventDefault(); leave(); });
+    addEventListener('hashchange', show);
+    show();
+  }).catch(() => { $main.innerHTML = '<p class="lede">The events couldn’t be loaded. Refresh the page to try again.</p>'; });
+})();

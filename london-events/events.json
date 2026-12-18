@@ -1,0 +1,691 @@
+{
+ "updated": "2026-12-17",
+ "events": [
+  {
+   "id": "a-long-winter",
+   "found": "2026-12-17",
+   "title": "A Long Winter + Q&A with Andrew Haigh",
+   "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=long-winter-q-and-a",
+   "lede": "The director of All of Us Strangers in person, on the film's opening day.",
+   "start": "2027-01-15T18:00",
+   "when": "Fri 15 Jan, 6pm, BFI Southbank.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale. Check this one first, because the BFI's 10 Jan Q&A with George MacKay and Callum Turner sold out to Members."
+    ],
+    [
+     "Needs",
+     "nothing. [BFI Membership](https://www.bfi.org.uk/become-a-bfi-member) is £44 a year by Direct Debit and only helps with future sales."
+    ]
+   ],
+   "site": "BFI",
+   "order": 1
+  },
+  {
+   "id": "hot-chip",
+   "found": "2026-12-17",
+   "title": "Hot Chip album release show",
+   "url": "https://www.banquetrecords.com/hot-chip/circuit%2C-6%3A30pm-%2814%2B%29/HOTCHIP070127EXTRA",
+   "lede": "The full band live, the night before the new album comes out.",
+   "start": "2027-01-07T18:30",
+   "when": "Thu 7 Jan, doors 6:30pm, Circuit, Kingston. £14, or £18 with the CD.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "this added early show is on sale. The 8:30pm show is out of stock."
+    ],
+    [
+     "Also",
+     "they play Rough Trade East on Brick Lane on Fri 8 Jan, from £17.54. That one has sold out, with a [waiting list on DICE](https://link.dice.fm/v1d843ca73f8)."
+    ]
+   ],
+   "site": "DICE",
+   "order": 2
+  },
+  {
+   "id": "jean-carne",
+   "found": "2026-12-17",
+   "title": "Jean Carne with her full live band",
+   "url": "https://www.bluenotejazz.com/london/tm-event/jean-carne-2/",
+   "lede": "The Philadelphia soul and rare groove singer in a small seated club.",
+   "start": "2027-01-21T19:00",
+   "end": "2027-01-23T23:30",
+   "when": "Thu 21 to Sat 23 Jan, 7pm and 9:30pm, Blue Note London. Prices are on Ticketmaster, which I didn't check.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "the 7pm shows on Friday and Saturday are sold out. The other four were available on 17 December."
+    ],
+    [
+     "Clash",
+     "Thu 21 Jan is also THE THE at BFI IMAX and the Catherine Malabou lecture."
+    ]
+   ],
+   "site": "Blue Note London",
+   "order": 3
+  },
+  {
+   "id": "friendly-fires",
+   "found": "2026-12-17",
+   "title": "Friendly Fires album release show",
+   "url": "https://www.banquetrecords.com/friendly-fires/circuit%2C-8%3A30pm-%2814%2B%29/FF140127",
+   "lede": "Live, the night before their first album since 2019.",
+   "start": "2027-01-14T20:30",
+   "when": "Thu 14 Jan, doors 8:30pm, Circuit, Kingston. £15, or £19 with the CD.",
+   "status": "sold out",
+   "facts": [
+    [
+     "Tickets",
+     "sold out since the scout found it."
+    ],
+    [
+     "Also",
+     "they play Rough Trade East on Wed 13 Jan, from £24.40. That has sold out too, with a [waiting list on DICE](https://link.dice.fm/O06045653e19)."
+    ]
+   ],
+   "site": "DICE",
+   "order": 4
+  },
+  {
+   "id": "robert-wun",
+   "found": "2026-12-17",
+   "title": "Robert Wun in conversation",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/talking-fashion-robert-wun",
+   "lede": "The London couturier who has dressed Beyoncé and Björk opens the Barbican's new fashion talks series.",
+   "start": "2027-01-22T19:00",
+   "when": "Fri 22 Jan, 7pm, Barbican. £11.50.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale, but I couldn't see how many are left."
+    ]
+   ],
+   "site": "Barbican",
+   "order": 5
+  },
+  {
+   "id": "hang",
+   "found": "2026-12-17",
+   "title": "Hang, London premiere",
+   "url": "https://www.flavourmag.co.uk/hang-folk-horror-london-premiere-vue-west-end/",
+   "lede": "A red carpet and cast Q&A in Leicester Square, open to the public. It's a small British folk horror from a first-time director, with no big names.",
+   "start": "2027-01-19",
+   "when": "Tue 19 Jan, Vue West End.",
+   "status": "check",
+   "facts": [
+    [
+     "Tickets",
+     "the link goes to an article that has the ticket link. The ticket page blocked me, so I couldn't confirm the time, price or availability."
+    ],
+    [
+     "Clash",
+     "same evening as M. Butterfly with Jeremy Irons."
+    ]
+   ],
+   "site": "Flavour",
+   "order": 6
+  },
+  {
+   "id": "richard-iii",
+   "found": "2026-12-17",
+   "title": "Richard III on 35mm, introduced by Ian McKellen",
+   "url": "https://princecharlescinema.com/film/31617600/lost-reels-presents-richard-iii-1995-with-ian-mckellen-live/",
+   "lede": "McKellen and director Richard Loncraine in person.",
+   "start": "2027-01-27T20:45",
+   "when": "Wed 27 Jan, 8:45pm, Prince Charles Cinema. £22.50.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale. The 5:30pm screening with the full Q&A is sold out."
+    ]
+   ],
+   "site": "TMDB",
+   "order": 7
+  },
+  {
+   "id": "bicep",
+   "found": "2026-12-17",
+   "title": "Bicep DJ set, added matinee",
+   "url": "https://link.dice.fm/W74558d5a4ec",
+   "lede": "In a 300-person record shop on album release day, with a signed copy included.",
+   "start": "2027-01-29T17:00",
+   "when": "Fri 29 Jan, 5pm, Rough Trade East, Brick Lane. From £16.36.",
+   "status": "sold out",
+   "facts": [
+    [
+     "Tickets",
+     "sold out since the scout found it. DICE has a waiting list."
+    ]
+   ],
+   "site": "DICE",
+   "order": 8
+  },
+  {
+   "id": "maya",
+   "found": "2026-12-08",
+   "title": "Maya preview + Q&A with Bella Ramsey and Daisy Haggard",
+   "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=maya-episode-1-preview-qanda",
+   "lede": "The first two episodes of Channel 4's new psychological thriller, then a Q&A with Daisy Haggard, Bella Ramsey, Tobias Menzies and Sarah Hammond.",
+   "start": "2026-12-10T18:00",
+   "when": "Thu 10 Dec, 6pm, BFI Southbank. £17.",
+   "status": "on sale",
+   "facts": [],
+   "site": "BFI"
+  },
+  {
+   "id": "silent-friend",
+   "found": "2026-12-08",
+   "title": "Silent Friend preview + Q&A with Ildikó Enyedi",
+   "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=silent-friend-preview-qanda",
+   "lede": "A UK preview starring Tony Leung and Léa Seydoux, then a Q&A with the director of On Body and Soul.",
+   "start": "2027-01-05T17:40",
+   "when": "Tue 5 Jan, 5:40pm, BFI Southbank.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale. The Garden Cinema's separate Enyedi Q&A is already sold out, so expect demand."
+    ],
+    [
+     "Changed",
+     "first listed as 6:10pm, but the BFI page now says 5:40pm."
+    ]
+   ],
+   "site": "BFI"
+  },
+  {
+   "id": "fjord",
+   "found": "2026-12-08",
+   "title": "Fjord + Q&A with Sebastian Stan",
+   "url": "https://ma.to/event/fjord-qa-screening-09-dec-2026",
+   "lede": "Cristian Mungiu's Palme d'Or winner, with Sebastian Stan in person.",
+   "start": "2026-12-09T19:00",
+   "when": "Wed 9 Dec, 7pm, Picturehouse Central.",
+   "status": "on sale",
+   "facts": [],
+   "site": "ma.to"
+  },
+  {
+   "id": "hinton-harari",
+   "found": "2026-12-09",
+   "title": "Geoffrey Hinton and Yuval Noah Harari in conversation",
+   "url": "https://www.eventbrite.co.uk/e/geoffrey-hinton-yuval-noah-harari-ai-and-humanitys-future-tickets-2004900633766",
+   "lede": "The Nobel Prize-winning AI pioneer and the author of Sapiens on superintelligence and the future of humanity, hosted by Mishal Husain.",
+   "start": "2027-02-17T19:00",
+   "when": "Wed 17 Feb, 7pm to 8:30pm, Barbican Hall.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Price",
+     "shown at checkout. Every ticket includes a discounted hardback of Hinton's Smarter Than Us. No refunds."
+    ],
+    [
+     "Tickets",
+     "on sale."
+    ]
+   ],
+   "site": "Eventbrite"
+  },
+  {
+   "id": "sunshine-soul",
+   "found": "2026-12-10",
+   "title": "10 Years of Sunshine Soul with Chez Damier and Move D",
+   "url": "https://ra.co/events/2566749",
+   "lede": "The final stop of their tenth-year tour. Deep and soulful house in the main room, broken beat upstairs.",
+   "start": "2026-12-11T22:00",
+   "end": "2026-12-12T06:00",
+   "when": "Fri 11 Dec, 10pm to 6am, Colour Factory, Hackney Wick. £15 to £25.",
+   "status": "on sale",
+   "facts": [],
+   "site": "Resident Advisor"
+  },
+  {
+   "id": "session-victim",
+   "found": "2026-12-10",
+   "title": "Session Victim, full live show",
+   "url": "https://www.ents24.com/london-events/the-jazz-cafe/session-victim-full-live-show/7520516",
+   "lede": "House and disco with live instruments, not a DJ set.",
+   "start": "2026-12-11T22:30",
+   "end": "2026-12-12T03:00",
+   "when": "Fri 11 Dec, 10:30pm to 3am, The Jazz Cafe, Camden. £27.50.",
+   "status": "on sale",
+   "facts": [],
+   "site": "Ents24"
+  },
+  {
+   "id": "pickpocket",
+   "found": "2026-12-10",
+   "title": "The Only Living Pickpocket in New York + John Turturro",
+   "url": "https://www.barbican.org.uk/whats-on/2026/event/the-only-living-pickpocket-in-new-york-screentalk",
+   "lede": "Noah Segan's crime drama, then John Turturro on stage about the film and his career.",
+   "start": "2026-12-13T19:00",
+   "when": "Sun 13 Dec, 7pm, Barbican Cinema 1. £17.",
+   "status": "on sale",
+   "facts": [],
+   "site": "Barbican"
+  },
+  {
+   "id": "the-general",
+   "found": "2026-12-10",
+   "title": "The General with a live score by Haiku Salut",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/silent-film-music-the-general-live-music",
+   "lede": "Buster Keaton's 1926 film with a melodic electronic score played live.",
+   "start": "2027-01-31T15:00",
+   "when": "Sun 31 Jan, 3pm, Barbican Cinema 1. £17.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale, but I couldn't see how many are left."
+    ]
+   ],
+   "site": "Barbican"
+  },
+  {
+   "id": "trees",
+   "found": "2026-12-10",
+   "title": "Trees, with Sam Green and the London Symphony Orchestra",
+   "url": "https://www.barbican.org.uk/whats-on/2026/event/caroline-shaw-trees-with-london-symphony-orchestra",
+   "lede": "World premiere of a live documentary. Sam Green narrates on stage while the orchestra plays Caroline Shaw's new score.",
+   "start": "2026-12-14T19:30",
+   "when": "Mon 14 Dec, 7:30pm, Barbican Hall. From £29.",
+   "status": "on sale",
+   "facts": [],
+   "site": "Barbican"
+  },
+  {
+   "id": "the-the",
+   "found": "2026-12-10",
+   "title": "THE THE concert film premiere + Q&A with Matt Johnson",
+   "url": "https://whatson.bfi.org.uk/imax/Online/default.asp?BOparam::WScontent::loadArticle::permalink=the-the-ensouled-tour-bfi-imax-exclusive-premiere-qanda",
+   "lede": "The Ensouled Tour, live at the Sydney Opera House, on the IMAX screen. Matt Johnson and band members in person.",
+   "start": "2027-01-21T18:00",
+   "when": "Thu 21 Jan, 6pm, BFI IMAX, Waterloo.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale."
+    ],
+    [
+     "Clash",
+     "same evening as the Catherine Malabou lecture and Jean Carne at Blue Note."
+    ]
+   ],
+   "site": "BFI"
+  },
+  {
+   "id": "odyssey",
+   "found": "2026-12-11",
+   "title": "The Odyssey, introduced by Christopher Nolan and cast",
+   "url": "https://whatson.bfi.org.uk/imax/Online/default.asp?BOparam::WScontent::loadArticle::permalink=odyssey-the-film-imax-70mm-2026",
+   "lede": "On IMAX 70mm, with Christopher Nolan, Samantha Morton and John Leguizamo in person.",
+   "start": "2026-12-13T16:30",
+   "when": "Sun 13 Dec, 4:30pm, BFI IMAX, Waterloo.",
+   "status": "on sale",
+   "facts": [],
+   "site": "BFI"
+  },
+  {
+   "id": "brand-new-heavies",
+   "found": "2026-12-12",
+   "title": "New Year's Eve with The Brand New Heavies",
+   "url": "https://www.bluenotejazz.com/london/tm-event/brand-new-heavies/",
+   "lede": "Acid jazz and funk at Blue Note London's first New Year's Eve. A small seated club, with a glass of bubbles included.",
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T02:00",
+   "when": "Thu 31 Dec, 8pm, or the late show at 11pm that plays into 2027, Blue Note London, Covent Garden. Prices are on Ticketmaster, which I couldn't read.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale, but I couldn't see how many are left. Seats are first come, first served."
+    ]
+   ],
+   "site": "Blue Note London",
+   "pos": "50% 20%"
+  },
+  {
+   "id": "morton-leguizamo",
+   "found": "2026-12-12",
+   "title": "Samantha Morton and John Leguizamo in conversation",
+   "url": "https://whatson.bfi.org.uk/Online/article/odyssey-samantha-morton-john-leguizamo-conversation",
+   "lede": "An hour on stage about their Golden Globe-nominated roles in The Odyssey.",
+   "start": "2026-12-13",
+   "when": "Sun 13 Dec, BFI Southbank. £17.",
+   "status": "on sale",
+   "facts": [],
+   "site": "BFI"
+  },
+  {
+   "id": "nolan",
+   "found": "2026-12-12",
+   "title": "Christopher Nolan in conversation + The Odyssey in 70mm",
+   "url": "https://whatson.bfi.org.uk/Online/article/christopher-nolan-in-conversation-odyssey-70mm",
+   "lede": "Nolan on The Odyssey with Richard Curtis, then the film in 70mm.",
+   "start": "2026-12-16T18:00",
+   "when": "Wed 16 Dec, 6pm, BFI Southbank. £40.",
+   "status": "sold out",
+   "facts": [],
+   "site": "BFI"
+  },
+  {
+   "id": "werwulf",
+   "found": "2026-12-13",
+   "title": "Werwulf on 35mm + Q&A with Robert Eggers",
+   "url": "https://www.curzon.com/films/werwulf/HO00007538/",
+   "lede": "His new medieval folk horror, with Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe. Eggers in person.",
+   "start": "2027-01-06T18:00",
+   "when": "Wed 6 Jan, 6pm, Curzon Soho.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "booking is open, but I couldn't see the price or how many are left. Use \"Book now\" under \"35mm screenings | Robert Eggers Q&A\"."
+    ]
+   ],
+   "site": "Curzon",
+   "pos": "50% 25%"
+  },
+  {
+   "id": "ink",
+   "found": "2026-12-13",
+   "title": "Ink preview + Q&A with Danny Boyle",
+   "url": "https://www.picturehouses.com/movie-details/000/HO00019075/ink-q-a-with-danny-boyle",
+   "lede": "Danny Boyle's new film, with Jack O'Connell, Guy Pearce and Claire Foy, four days before it opens. Boyle in person.",
+   "start": "2027-01-04",
+   "when": "Mon 4 Jan, Picturehouse Central. I couldn't read the start time or price.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale. Choose Picturehouse Central, because the other cinemas only get a live broadcast of the Q&A."
+    ]
+   ],
+   "site": "Picturehouse"
+  },
+  {
+   "id": "malabou",
+   "found": "2026-12-14",
+   "title": "Catherine Malabou: Which Comes First, Yes or No?",
+   "url": "https://www.tickettailor.com/events/radicalphilosphyarchiveltd/2425562",
+   "lede": "The French philosopher on whether thought starts with affirmation or refusal, through Bergson, Alain and Freud.",
+   "start": "2027-01-21T18:00",
+   "when": "Thu 21 Jan, 6pm to 7:30pm, Central Saint Martins, King's Cross.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "the \"Select tickets\" button is live, but I couldn't see a price. These lectures are usually free with registration."
+    ],
+    [
+     "Clash",
+     "same evening as THE THE at BFI IMAX and Jean Carne at Blue Note."
+    ]
+   ],
+   "site": "Ticket Tailor"
+  },
+  {
+   "id": "meantime",
+   "found": "2026-12-14",
+   "title": "Meantime + Q&A with Mike Leigh and Marion Bailey",
+   "url": "https://www.thegardencinema.co.uk/film/meantime/",
+   "lede": "Mike Leigh's 1983 film set in an East End council flat, with Tim Roth, Phil Daniels and Gary Oldman.",
+   "start": "2027-01-28T20:00",
+   "when": "Thu 28 Jan, 8pm, The Garden Cinema, Covent Garden.",
+   "status": "sold out",
+   "facts": [
+    [
+     "Tickets",
+     "sold out. The only way in is the members-only waiting list: everyone on it is emailed at once and it's first come, first served."
+    ],
+    [
+     "Needs",
+     "[Garden Cinema membership](https://bookings.thegardencinema.co.uk/TheGardenCinema.dll/TSelectItems.waSelectItemsPrompt.TcsWebMenuItem_2911879.TcsWebTab_2911880), £25 a year. Then log in and press \"Join the waiting list\" on the film page."
+    ]
+   ],
+   "site": "TMDB"
+  },
+  {
+   "id": "love-queenie",
+   "found": "2026-12-15",
+   "title": "Love, Queenie: Mayukh Sen on Merle Oberon",
+   "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=love-queenie-introduction-to-merle-oberon",
+   "lede": "An illustrated talk on Hollywood's first South Asian star by her biographer, then a discussion with filmmaker Michelle Williams Gamaker and a book signing.",
+   "start": "2027-01-12T18:15",
+   "when": "Tue 12 Jan, 6:15pm, BFI Southbank. £6.50.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale."
+    ],
+    [
+     "Also",
+     "a joint ticket with The Trouble with Merle at 8:40pm is £17. Book that one in person or on 020 7928 3232."
+    ]
+   ],
+   "site": "BFI"
+  },
+  {
+   "id": "kureishi",
+   "found": "2026-12-15",
+   "title": "Hanif Kureishi in conversation",
+   "url": "https://riversidestudios.co.uk/whats-on/u9p-riverside-studios-at-50-hanif-kureishi-in-conversation/",
+   "lede": "An hour on his life and work for Riverside Studios' 50th birthday. He ran the bookshop there in the late 1970s.",
+   "start": "2027-01-10T16:00",
+   "when": "Sun 10 Jan, 4pm, Riverside Studios, Hammersmith. £25, according to a listings site.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "the booking page is live, but I couldn't see how many are left."
+    ]
+   ],
+   "site": "Riverside Studios"
+  },
+  {
+   "id": "angela-allen",
+   "found": "2026-12-15",
+   "title": "Angela Allen: The Woman Who Saw Everything + Q&A",
+   "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=angela-allen-woman-who-saw-everything-preview-qanda",
+   "lede": "A preview of the documentary, with Angela Allen in person. She was script supervisor on over 100 films, including The Third Man and The African Queen.",
+   "start": "2027-01-14T18:15",
+   "when": "Thu 14 Jan, 6:15pm, BFI Southbank.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale."
+    ]
+   ],
+   "site": "BFI"
+  },
+  {
+   "id": "m-butterfly",
+   "found": "2026-12-15",
+   "title": "M. Butterfly on 35mm, introduced by Jeremy Irons",
+   "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=m-butterfly-intro",
+   "lede": "David Cronenberg's 1993 film from a 35mm print, with an extended intro by its star.",
+   "start": "2027-01-19T20:35",
+   "when": "Tue 19 Jan, 8:35pm, BFI Southbank.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale."
+    ],
+    [
+     "Changed",
+     "first listed as 8:45pm, but the BFI page now says 8:35pm."
+    ],
+    [
+     "Clash",
+     "same evening as the Hang premiere."
+    ]
+   ],
+   "site": "BFI"
+  },
+  {
+   "id": "terence-tao",
+   "found": "2026-12-15",
+   "title": "Terence Tao: The Magic of Mathematics",
+   "url": "https://tickets.howtoacademy.com/terence-tao-tickets/london-royal-festival-hall-southbank-centre/2027-01-13-19-30",
+   "lede": "The Fields Medallist on how mathematicians think, for a general audience, with Robin Ince.",
+   "start": "2027-01-13T19:30",
+   "when": "Wed 13 Jan, 7:30pm, Royal Festival Hall. £38.95 to £82.55.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Price",
+     "the top three bands include his book, Six Maths Essentials."
+    ],
+    [
+     "Tickets",
+     "on sale. His other three London dates are waiting list only."
+    ]
+   ],
+   "site": "How To Academy"
+  },
+  {
+   "id": "the-planets",
+   "found": "2026-12-16",
+   "title": "Symphonic Cinema: The Planets",
+   "url": "https://www.lso.co.uk/whats-on/symphonic-cinema-31-jan-27-6pm/",
+   "lede": "The London Symphony Orchestra plays Holst while Lucas van Woerkum shapes his film live to the music. Emma Thompson is on screen, not in the room.",
+   "start": "2027-01-31T18:00",
+   "when": "Sun 31 Jan, 6pm and 7:45pm, Barbican Hall. £15 to £36, plus a £4 fee.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale. The 6pm show is marked \"Limited Tickets\"."
+    ]
+   ],
+   "site": "LSO"
+  },
+  {
+   "id": "ts-eliot",
+   "found": "2026-12-16",
+   "title": "TS Eliot Prize shortlist readings",
+   "url": "https://www.southbankcentre.co.uk/whats-on/ts-eliot-prize-shortlist-readings/",
+   "lede": "The ten shortlisted poets, the night before the winner is announced. It happens once a year.",
+   "start": "2027-01-17T19:00",
+   "when": "Sun 17 Jan, 7pm, Royal Festival Hall. From £17.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Who's reading",
+     "Jorie Graham, Andrew Motion, Kim Moore, Holly Pester, Keith Jarrett, Imani Mason Jordan, Sylvia Legris, Shara McCallum, Jana Prikryl and Billy Ramsell, hosted by Ian McMillan."
+    ],
+    [
+     "Tickets",
+     "on sale, but I couldn't see how many are left."
+    ]
+   ],
+   "site": "Southbank Centre",
+   "pos": "50% 25%"
+  },
+  {
+   "id": "kaytranada",
+   "found": "2026-12-15",
+   "title": "Kaytranada, late-night set at KOKO",
+   "url": "https://www.koko.co.uk/events/kaytranada",
+   "lede": "In a theatre for about 1,500 people, on the same day as his Drumsheds show.",
+   "start": "2027-01-02T22:00",
+   "end": "2027-01-03T05:00",
+   "when": "Sat 2 Jan, 10pm to 5am, KOKO, Camden. From £38.49.",
+   "status": "sold out",
+   "facts": [
+    [
+     "Tickets",
+     "sold out. KOKO's page has a waiting list."
+    ],
+    [
+     "Needs",
+     "photo ID, 19 and over. Resale only through See Tickets, RA or DICE."
+    ]
+   ],
+   "site": "Resident Advisor"
+  },
+  {
+   "id": "blackbyrds",
+   "found": "2026-12-16",
+   "title": "The Blackbyrds",
+   "url": "https://www.bluenotejazz.com/london/tm-event/the-blackbyrds/",
+   "lede": "The 70s jazz-funk band Donald Byrd founded, in a small seated club. Led by original drummer Keith Killgo with founding bassist Joe Hall.",
+   "start": "2027-01-11T19:00",
+   "end": "2027-01-13T23:30",
+   "when": "Mon 11 to Wed 13 Jan, 7pm and 9:30pm, Blue Note London. Prices are on Ticketmaster, which I couldn't read.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale for all six shows. Seats are first come, first served, so arrive when doors open."
+    ]
+   ],
+   "site": "Blue Note London"
+  },
+  {
+   "id": "warp-providenza",
+   "found": "2026-12-16",
+   "title": "The Warp x Providenza Ensemble",
+   "url": "https://www.barbican.org.uk/whats-on/2027/event/unsound-presents-the-warp-x-providenza-ensemble",
+   "lede": "Six artists, including Loraine James and Mabe Fratti, premiere their first pieces for a 30-piece string ensemble.",
+   "start": "2027-01-24T19:30",
+   "when": "Sun 24 Jan, 7:30pm, Barbican Hall. From £29.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale, but I couldn't see how many are left."
+    ]
+   ],
+   "site": "Barbican"
+  },
+  {
+   "id": "history-of-concrete",
+   "found": "2026-12-16",
+   "title": "The History of Concrete, introduced by John Wilson",
+   "url": "https://princecharlescinema.com/film/31617503/the-history-of-concrete/",
+   "lede": "A preview of the first feature from the maker of How To with John Wilson, with an extended intro from him.",
+   "start": "2027-01-06T21:00",
+   "when": "Wed 6 Jan, 9pm, Prince Charles Cinema.",
+   "status": "sold out",
+   "facts": [
+    [
+     "Tickets",
+     "sold out since the scout found it, and so is the 6pm Q&A screening. Ordinary screenings start on Fri 8 Jan."
+    ]
+   ],
+   "site": "BFI Sight and Sound"
+  },
+  {
+   "id": "ai-conscious",
+   "found": "2026-12-16",
+   "title": "Could AI be conscious?",
+   "url": "https://www.lse.ac.uk/events/ai-conscious",
+   "lede": "Philosophers and neuroscientists, including Jonathan Birch, on whether AI could have experiences and what we would owe it.",
+   "start": "2027-01-11T18:30",
+   "when": "Mon 11 Jan, 6:30pm to 8pm, LSE. Free, ticket required.",
+   "status": "check",
+   "facts": [
+    [
+     "Tickets",
+     "I couldn't see a booking button or a release date. Open the page and check."
+    ],
+    [
+     "If it fills up",
+     "LSE usually runs a returns queue at the door. Arrive 30 minutes early. It's also streamed online."
+    ]
+   ],
+   "site": "LSE"
+  }
+ ]
+}

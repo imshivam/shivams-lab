@@ -1,9 +1,35 @@
 // Everything in the Lab. To add a project, copy one entry, change it, and keep the list newest first.
 // kind: "app" | "web" | "artifact". icon: a key in ICONS (icons.js). shot: optional image in assets/shots.
 
-window.LAB_UPDATED = "2026-12-13";
+window.LAB_UPDATED = "2026-12-18";
 
 window.PROJECTS = [
+  {
+    id: "london-events",
+    tint: ["#E9E9E6", "#BDBDB8"],
+    tintDark: ["#262625", "#171716"],
+    name: "London Events Scout",
+    kind: "web",
+    platform: "Web page, phone and Mac",
+    tagline: "Special London events worth booking early, with a real picture for each.",
+    about:
+      "The events a daily scout finds in London: director Q&As, small album shows, talks and one-off nights. The newest finds come first, large, with what makes each one special, the price, how tickets stand and a link to book. Earlier finds that are still to come follow in date order, and past ones are folded away at the bottom.",
+    highlights: [
+      "Newest finds first",
+      "A real picture for every event",
+      "Sold-out events are marked, with waiting lists where there are some",
+      "Past events move out of the way by themselves",
+    ],
+    made: "December 2026",
+    updated: "2026-12-18",
+    version: "1.0",
+    stack: "HTML, CSS, JavaScript, Python",
+    where: "~/Documents/london-events",
+    icon: "londonEvents",
+    links: [
+      { label: "Open Page", url: "https://imshivam.github.io/shivams-lab/london-events/", primary: true },
+    ],
+  },
   {
     id: "box-office",
     tint: ["#FFE7B8", "#F0A23C"],

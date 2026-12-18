@@ -22,6 +22,11 @@
     `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
 
   const ICONS = {
+    londonEvents: (u) => `
+      <rect width="100" height="100" fill="#141414"/>
+      <path d="M18 32h64v12a6 6 0 0 0 0 12v12H18V56a6 6 0 0 0 0-12z" fill="#F6F6F3"/>
+      <path d="M62 37v26" stroke="#141414" stroke-width="3" stroke-dasharray="4 4"/>
+      <path d="M40 40l2.9 6.2 6.8.8-5 4.6 1.3 6.7-6-3.3-6 3.3 1.3-6.7-5-4.6 6.8-.8z" fill="#141414"/>`,
     fredAgainIndia: (u) => `
       <rect width="100" height="100" fill="#0B0A08"/>
       <rect x="9" y="9" width="82" height="82" rx="6" fill="none" stroke="#F2558A" stroke-width="3"/>
