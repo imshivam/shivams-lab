@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:48+00:00",
+ "updated": "2026-12-18T11:29+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-25",
@@ -16,12 +16,11 @@
    "trailer": "https://www.youtube.com/watch?v=irVNGjRFZGk",
    "rating": "12A",
    "runtime": "2h 45m",
-   "blurb": "Avengers, Fantastic Four and more must save the multiverse from the evil Doctor Doom",
+   "blurb": "Avengers, Fantastic Four, X-Men and more must save the multiverse from the evil Doctor Doom",
    "shows": [
     {
      "venue": "Acton Odeon",
      "times": [
-      "2026-12-17T17:10",
       "2026-12-20T09:30",
       "2026-12-21T21:40",
       "2026-12-22T21:00",
@@ -31,7 +30,6 @@
     {
      "venue": "Ealing Picturehouse",
      "times": [
-      "2026-12-17T15:45",
       "2026-12-20T10:00",
       "2026-12-22T16:30"
      ]
@@ -40,12 +38,6 @@
      "venue": "Aldgate Curzon",
      "times": [
       "2026-12-19T10:00"
-     ]
-    },
-    {
-     "venue": "Baker Street Everyman",
-     "times": [
-      "2026-12-17T17:30"
      ]
     },
     {
@@ -66,8 +58,6 @@
     {
      "venue": "Bluewater Showcase",
      "times": [
-      "2026-12-17T08:50",
-      "2026-12-17T12:10",
       "2026-12-19T12:05",
       "2026-12-22T16:20",
       "2026-12-23T20:00"
@@ -76,7 +66,6 @@
     {
      "venue": "Borough Everyman",
      "times": [
-      "2026-12-17T16:45",
       "2026-12-20T12:00"
      ]
     },
@@ -90,14 +79,12 @@
     {
      "venue": "Bromley Vue",
      "times": [
-      "2026-12-17T08:55",
       "2026-12-22T22:10"
      ]
     },
     {
      "venue": "Camden Curzon",
      "times": [
-      "2026-12-17T16:40",
       "2026-12-22T20:30"
      ]
     },
@@ -122,14 +109,12 @@
     {
      "venue": "Clapham Picturehouse",
      "times": [
-      "2026-12-17T17:00",
       "2026-12-20T11:50"
      ]
     },
     {
      "venue": "Crouch End Picturehouse",
      "times": [
-      "2026-12-17T19:00",
       "2026-12-18T10:45",
       "2026-12-22T16:05"
      ]
@@ -137,7 +122,7 @@
     {
      "venue": "Croydon Valley Park Leisure Vue",
      "times": [
-      "2026-12-17T15:50"
+      "2026-12-23T21:20"
      ]
     },
     {
@@ -166,7 +151,6 @@
     {
      "venue": "Edmonton Lee Valley Odeon",
      "times": [
-      "2026-12-17T17:15",
       "2026-12-20T07:50",
       "2026-12-20T11:30",
       "2026-12-21T21:40",
@@ -183,7 +167,6 @@
     {
      "venue": "Eltham Vue",
      "times": [
-      "2026-12-17T13:40",
       "2026-12-22T16:55",
       "2026-12-23T16:40"
      ]
@@ -199,7 +182,6 @@
     {
      "venue": "Epsom Odeon",
      "times": [
-      "2026-12-17T17:10",
       "2026-12-20T09:30",
       "2026-12-21T21:40",
       "2026-12-22T21:00",
@@ -216,15 +198,15 @@
     {
      "venue": "Esher Everyman",
      "times": [
-      "2026-12-17T16:15",
       "2026-12-20T10:30"
      ]
     },
     {
      "venue": "Feltham Cineworld",
      "times": [
-      "2026-12-16T21:30",
       "2026-12-17T20:30",
+      "2026-12-17T21:00",
+      "2026-12-17T21:30",
       "2026-12-18T13:50",
       "2026-12-20T13:50",
       "2026-12-20T18:30",
@@ -234,9 +216,14 @@
     {
      "venue": "Finchley North Vue",
      "times": [
-      "2026-12-17T11:45",
-      "2026-12-17T15:05",
       "2026-12-22T21:40"
+     ]
+    },
+    {
+     "venue": "Finchley Road O2 Vue",
+     "times": [
+      "2026-12-19T13:15",
+      "2026-12-22T16:45"
      ]
     },
     {
@@ -264,7 +251,8 @@
     {
      "venue": "Fulham Broadway Vue",
      "times": [
-      "2026-12-17T12:15"
+      "2026-12-19T09:15",
+      "2026-12-22T16:55"
      ]
     },
     {
@@ -277,7 +265,6 @@
     {
      "venue": "Greenwich Odeon",
      "times": [
-      "2026-12-17T17:15",
       "2026-12-20T11:20",
       "2026-12-23T18:30",
       "2026-12-27T19:30"
@@ -286,8 +273,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-17T18:00",
-      "2026-12-17T19:00",
       "2026-12-18T15:30",
       "2026-12-19T12:20",
       "2026-12-19T16:00",
@@ -302,7 +287,6 @@
     {
      "venue": "Greenwich O2 Cineworld",
      "times": [
-      "2026-12-17T14:50",
       "2026-12-18T15:30",
       "2026-12-20T15:30",
       "2026-12-24T13:50"
@@ -315,6 +299,14 @@
      ]
     },
     {
+     "venue": "Hammersmith Riverside",
+     "times": [
+      "2026-12-22T20:25",
+      "2026-12-29T20:25",
+      "2026-12-30T17:20"
+     ]
+    },
+    {
      "venue": "Hampstead Everyman",
      "times": [
       "2026-12-20T09:45"
@@ -323,14 +315,12 @@
     {
      "venue": "Harrow Vue",
      "times": [
-      "2026-12-17T12:20",
       "2026-12-19T15:25"
      ]
     },
     {
      "venue": "Hatfield Odeon",
      "times": [
-      "2026-12-17T17:10",
       "2026-12-20T09:30",
       "2026-12-21T20:00",
       "2026-12-23T19:00"
@@ -347,7 +337,6 @@
     {
      "venue": "Holloway Odeon",
      "times": [
-      "2026-12-17T15:40",
       "2026-12-17T23:10",
       "2026-12-20T09:30",
       "2026-12-22T21:00",
@@ -397,10 +386,6 @@
     {
      "venue": "Kingston Odeon",
      "times": [
-      "2026-12-16T22:45",
-      "2026-12-17T10:00",
-      "2026-12-17T13:45",
-      "2026-12-17T17:30",
       "2026-12-17T19:15",
       "2026-12-18T10:00",
       "2026-12-20T09:30",
@@ -413,7 +398,6 @@
     {
      "venue": "Leicester Square Cineworld",
      "times": [
-      "2026-12-17T12:40",
       "2026-12-18T13:00",
       "2026-12-20T13:00",
       "2026-12-22T17:00",
@@ -431,13 +415,13 @@
     {
      "venue": "Leicester Square Vue",
      "times": [
-      "2026-12-17T07:30"
+      "2026-12-20T09:40",
+      "2026-12-24T18:15"
      ]
     },
     {
      "venue": "Maida Vale Everyman",
      "times": [
-      "2026-12-17T09:30",
       "2026-12-20T09:30",
       "2026-12-22T12:00"
      ]
@@ -457,7 +441,6 @@
     {
      "venue": "Piccadilly Circus Vue",
      "times": [
-      "2026-12-17T13:00",
       "2026-12-22T16:45"
      ]
     },
@@ -486,7 +469,6 @@
     {
      "venue": "Shaftesbury Avenue Picturehouse",
      "times": [
-      "2026-12-17T14:45",
       "2026-12-20T10:00"
      ]
     },
@@ -510,7 +492,8 @@
     {
      "venue": "Staines Vue",
      "times": [
-      "2026-12-17T15:10"
+      "2026-12-22T17:00",
+      "2026-12-24T16:35"
      ]
     },
     {
@@ -522,14 +505,12 @@
     {
      "venue": "Stratford Westfield Vue",
      "times": [
-      "2026-12-17T12:55",
       "2026-12-22T16:20"
      ]
     },
     {
      "venue": "Streatham Odeon",
      "times": [
-      "2026-12-17T17:10",
       "2026-12-20T09:30",
       "2026-12-21T21:00",
       "2026-12-23T17:15",
@@ -539,7 +520,6 @@
     {
      "venue": "Swiss Cottage Odeon",
      "times": [
-      "2026-12-17T10:50",
       "2026-12-20T09:50",
       "2026-12-21T21:00"
      ]
@@ -554,7 +534,6 @@
     {
      "venue": "Thurrock Vue",
      "times": [
-      "2026-12-17T18:45",
       "2026-12-19T15:20",
       "2026-12-22T18:10",
       "2026-12-23T20:35"
@@ -563,7 +542,6 @@
     {
      "venue": "Tottenham Court Rd Odeon",
      "times": [
-      "2026-12-17T10:00",
       "2026-12-21T14:20",
       "2026-12-22T21:40"
      ]
@@ -571,7 +549,6 @@
     {
      "venue": "Uxbridge Odeon",
      "times": [
-      "2026-12-17T17:10",
       "2026-12-20T09:30",
       "2026-12-22T20:40",
       "2026-12-23T18:00"
@@ -581,12 +558,6 @@
      "venue": "Walthamstow Forest Cinema",
      "times": [
       "2026-12-23T10:40"
-     ]
-    },
-    {
-     "venue": "Walton On Thames Everyman",
-     "times": [
-      "2026-12-17T17:40"
      ]
     },
     {
@@ -621,20 +592,22 @@
     {
      "venue": "West India Quay Cineworld",
      "times": [
-      "2026-12-18T14:40"
+      "2026-12-18T14:40",
+      "2026-12-24T19:00"
      ]
     },
     {
      "venue": "White City Electric",
      "times": [
+      "2026-12-29T13:30",
       "2026-12-29T14:00"
      ]
     },
     {
      "venue": "Whitechapel Genesis",
      "times": [
-      "2026-12-17T17:05",
-      "2026-12-22T14:25"
+      "2026-12-22T14:25",
+      "2026-12-22T14:35"
      ]
     },
     {
@@ -646,7 +619,6 @@
     {
      "venue": "Wimbledon Odeon",
      "times": [
-      "2026-12-17T17:10",
       "2026-12-20T09:30",
       "2026-12-22T20:40"
      ]
@@ -654,8 +626,6 @@
     {
      "venue": "Wood Green Cineworld",
      "times": [
-      "2026-12-17T18:00",
-      "2026-12-17T19:10",
       "2026-12-18T15:40",
       "2026-12-20T14:30",
       "2026-12-24T19:20"
@@ -664,7 +634,9 @@
     {
      "venue": "Wood Green Vue",
      "times": [
-      "2026-12-17T18:40"
+      "2026-12-22T16:50",
+      "2026-12-23T14:55",
+      "2026-12-24T15:30"
      ]
     }
    ],
@@ -782,6 +754,12 @@
      ]
     },
     {
+     "venue": "Croydon Valley Park Leisure Vue",
+     "times": [
+      "2026-12-22T17:25"
+     ]
+    },
+    {
      "venue": "Crystal Palace Everyman",
      "times": [
       "2026-12-22T21:30"
@@ -857,6 +835,12 @@
      ]
     },
     {
+     "venue": "Finchley Road O2 Vue",
+     "times": [
+      "2026-12-21T21:00"
+     ]
+    },
+    {
      "venue": "Finsbury Everyman",
      "times": [
       "2026-12-22T15:00",
@@ -911,6 +895,13 @@
       "2026-12-22T12:00",
       "2026-12-22T14:45",
       "2026-12-24T13:15"
+     ]
+    },
+    {
+     "venue": "Hammersmith Riverside",
+     "times": [
+      "2026-12-23T20:20",
+      "2026-12-30T20:20"
      ]
     },
     {
@@ -996,6 +987,13 @@
      ]
     },
     {
+     "venue": "Leicester Square Vue",
+     "times": [
+      "2026-12-19T16:15",
+      "2026-12-22T16:25"
+     ]
+    },
+    {
      "venue": "Maida Vale Everyman",
      "times": [
       "2026-12-23T12:00",
@@ -1074,6 +1072,12 @@
      "venue": "South Woodford Odeon",
      "times": [
       "2026-12-20T20:15"
+     ]
+    },
+    {
+     "venue": "Staines Vue",
+     "times": [
+      "2026-12-23T12:55"
      ]
     },
     {
@@ -1168,6 +1172,13 @@
      ]
     },
     {
+     "venue": "West India Quay Cineworld",
+     "times": [
+      "2026-12-20T12:10",
+      "2026-12-21T16:40"
+     ]
+    },
+    {
      "venue": "White City Electric",
      "times": [
       "2026-12-22T14:00"
@@ -1238,7 +1249,6 @@
     {
      "venue": "Eltham Vue",
      "times": [
-      "2026-12-17T12:25",
       "2026-12-21T11:20"
      ]
     },
@@ -1258,6 +1268,12 @@
      "venue": "Kensal Rise Lexi",
      "times": [
       "2026-12-23T12:40"
+     ]
+    },
+    {
+     "venue": "Staines Vue",
+     "times": [
+      "2026-12-19T08:50"
      ]
     },
     {
@@ -1304,33 +1320,15 @@
    "blurb": "Prequel set 24 years before the events of The Hunger Games",
    "shows": [
     {
-     "venue": "Aldgate Curzon",
+     "venue": "Borehamwood Reel",
      "times": [
-      "2026-12-17T16:40"
-     ]
-    },
-    {
-     "venue": "Clapham Picturehouse",
-     "times": [
-      "2026-12-17T11:00"
+      "2026-11-24T16:40"
      ]
     },
     {
      "venue": "Finsbury Picturehouse",
      "times": [
       "2026-12-21T12:45"
-     ]
-    },
-    {
-     "venue": "Greenwich Picturehouse",
-     "times": [
-      "2026-12-17T11:45"
-     ]
-    },
-    {
-     "venue": "Ruislip Cineworld",
-     "times": [
-      "2026-12-17T16:20"
      ]
     },
     {
@@ -1341,7 +1339,7 @@
     }
    ],
    "title": "The Hunger Games: Sunrise on the Reaping",
-   "image": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
    "tmdb": 1300968,
    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
    "released": "2026-11-18",
@@ -1374,21 +1372,9 @@
    "blurb": "Comedy. FBI hostage negotiator Olivia joins the Focker family. Stars Ben Stiller, Robert De Niro and Ariana Grande",
    "shows": [
     {
-     "venue": "Crystal Palace Everyman",
-     "times": [
-      "2026-12-17T09:30"
-     ]
-    },
-    {
      "venue": "Epsom Picturehouse",
      "times": [
       "2026-12-19T20:30"
-     ]
-    },
-    {
-     "venue": "Gerrards Cross Everyman",
-     "times": [
-      "2026-12-17T14:30"
      ]
     },
     {
@@ -1400,7 +1386,6 @@
     {
      "venue": "Leicester Square Odeon",
      "times": [
-      "2026-12-17T14:45",
       "2026-12-22T15:30"
      ]
     },
@@ -1417,9 +1402,9 @@
      ]
     },
     {
-     "venue": "Stratford International Everyman",
+     "venue": "Staines Vue",
      "times": [
-      "2026-12-17T09:15"
+      "2026-12-20T08:10"
      ]
     },
     {
@@ -1432,12 +1417,6 @@
      "venue": "Tottenham Court Rd Odeon",
      "times": [
       "2026-12-20T12:50"
-     ]
-    },
-    {
-     "venue": "Watford Vue",
-     "times": [
-      "2026-12-17T16:35"
      ]
     }
    ],
@@ -1512,9 +1491,21 @@
      ]
     },
     {
+     "venue": "Finchley Road O2 Vue",
+     "times": [
+      "2026-12-24T17:45"
+     ]
+    },
+    {
      "venue": "Finsbury Picturehouse",
      "times": [
       "2026-12-23T12:30"
+     ]
+    },
+    {
+     "venue": "Fulham Broadway Vue",
+     "times": [
+      "2026-12-24T15:00"
      ]
     },
     {
@@ -1598,7 +1589,9 @@
      "venue": "Stratford Westfield Vue",
      "times": [
       "2026-12-24T16:10",
-      "2026-12-25T16:20"
+      "2026-12-25T14:00",
+      "2026-12-25T16:20",
+      "2026-12-25T16:50"
      ]
     },
     {
@@ -1689,18 +1682,6 @@
    "blurb": "Brad Pitt returns as Cliff Booth. Written by Quentin Tarantino. Directed by David Fincher",
    "shows": [
     {
-     "venue": "Barnet Everyman",
-     "times": [
-      "2026-12-17T10:30"
-     ]
-    },
-    {
-     "venue": "Hackney Picturehouse",
-     "times": [
-      "2026-12-17T14:45"
-     ]
-    },
-    {
      "venue": "Kingston Curzon",
      "times": [
       "2026-12-17T21:10"
@@ -1721,6 +1702,11 @@
    "genre": "Thriller",
    "ratings": [
     {
+     "source": "IMDb",
+     "kind": "",
+     "value": "7.7 / 10"
+    },
+    {
      "source": "Rotten Tomatoes",
      "kind": "Critics",
      "value": "77%"
@@ -1728,7 +1714,7 @@
     {
      "source": "Metacritic",
      "kind": "Critics",
-     "value": "69 / 100"
+     "value": "68 / 100"
     }
    ]
   },
@@ -1811,7 +1797,7 @@
    "title": "Werwulf",
    "image": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
    "tmdb": 1421903,
-   "overview": "A harrowing tale of devotion, damnation and the devil within.",
+   "overview": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
    "released": "2026-12-24",
    "genre": "Horror"
   },
@@ -1839,7 +1825,8 @@
     {
      "venue": "Bluewater Showcase",
      "times": [
-      "2026-12-20T15:20"
+      "2026-12-20T15:20",
+      "2026-12-20T16:35"
      ]
     },
     {
@@ -1896,48 +1883,22 @@
    "tmdb": 1567605,
    "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
    "released": "2026-11-11",
-   "genre": "Fantasy"
-  },
-  {
-   "id": "behemoth",
-   "page": "https://www.yourlocalcinema.com/behemoth.html",
-   "poster": "https://www.yourlocalcinema.com/behemoth.jpg",
-   "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
-   "rating": "15",
-   "runtime": "2h 7m",
-   "blurb": "Musical drama starring Pedro Pascal as a renowned cellist",
-   "shows": [
-    {
-     "venue": "Barbican Centre Barbican",
-     "times": [
-      "2026-12-18T20:45"
-     ]
-    },
-    {
-     "venue": "Kilburn Kiln Cinema NW6",
-     "times": [
-      "2026-12-19T13:00",
-      "2026-12-22T20:30"
-     ]
-    },
-    {
-     "venue": "Muswell Hill Everyman",
-     "times": [
-      "2026-12-17T10:00"
-     ]
-    }
-   ],
-   "title": "Behemoth!",
-   "image": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-   "tmdb": 1452168,
-   "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-   "released": "2026-12-02",
-   "genre": "Music",
+   "genre": "Fantasy",
    "ratings": [
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "7.2 / 10"
+    },
     {
      "source": "Rotten Tomatoes",
      "kind": "Critics",
-     "value": "79%"
+     "value": "55%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "46 / 100"
     }
    ]
   },
@@ -2024,7 +1985,6 @@
     {
      "venue": "Islington Screen On The Green Everyman",
      "times": [
-      "2026-12-17T10:45",
       "2027-01-05T10:00"
      ]
     },
@@ -2039,12 +1999,6 @@
      "venue": "Victoria Curzon",
      "times": [
       "2026-12-19T12:45"
-     ]
-    },
-    {
-     "venue": "Wimbledon Curzon",
-     "times": [
-      "2026-12-17T14:20"
      ]
     }
    ],
@@ -2082,12 +2036,6 @@
    "blurb": "Drama. Five childhood friends face adult struggles",
    "shows": [
     {
-     "venue": "Acton Act One",
-     "times": [
-      "2026-12-17T17:30"
-     ]
-    },
-    {
      "venue": "Barbican Centre Barbican",
      "times": [
       "2026-12-19T17:30"
@@ -2110,12 +2058,6 @@
      "venue": "Hoxton Curzon",
      "times": [
       "2026-12-21T15:00"
-     ]
-    },
-    {
-     "venue": "Kensal Rise Lexi",
-     "times": [
-      "2026-12-17T18:10"
      ]
     },
     {
@@ -2145,7 +2087,6 @@
     {
      "venue": "Waterloo BFI Southbank",
      "times": [
-      "2026-12-17T17:55",
       "2026-12-30T12:45",
       "2027-01-05T17:50"
      ]
@@ -2176,6 +2117,65 @@
    ]
   },
   {
+   "id": "ink",
+   "page": "https://www.yourlocalcinema.com/ink.html",
+   "poster": "https://www.yourlocalcinema.com/ink.jpg",
+   "trailer": "https://www.youtube.com/watch?v=IdIaiqvtUCw",
+   "rating": "15",
+   "runtime": "2h",
+   "blurb": "Danny Boyle's latest drama about rise of media tycoon Rupert Murdoch's 'The Sun' newspaper",
+   "shows": [
+    {
+     "venue": "Bexleyheath Cineworld",
+     "times": [
+      "2027-01-11T17:10"
+     ]
+    },
+    {
+     "venue": "Greenwich O2 Cineworld",
+     "times": [
+      "2027-01-11T14:40"
+     ]
+    },
+    {
+     "venue": "Kensal Rise Lexi",
+     "times": [
+      "2027-01-13T18:00"
+     ]
+    },
+    {
+     "venue": "Leicester Square Cineworld",
+     "times": [
+      "2027-01-11T14:20"
+     ]
+    },
+    {
+     "venue": "Wood Green Cineworld",
+     "times": [
+      "2027-01-11T14:20"
+     ]
+    }
+   ],
+   "title": "INK",
+   "image": "https://image.tmdb.org/t/p/w1280/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+   "tmdb": 1532610,
+   "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+   "released": "2026-12-10",
+   "genre": "History",
+   "ratings": [
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "6.8 / 10"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "79 / 100"
+    }
+   ]
+  },
+  {
    "id": "angrybirds",
    "page": "https://www.yourlocalcinema.com/angrybirds.html",
    "poster": "https://www.yourlocalcinema.com/angrybirds.jpg",
@@ -2199,6 +2199,12 @@
      ]
     },
     {
+     "venue": "Croydon Valley Park Leisure Vue",
+     "times": [
+      "2026-12-24T11:50"
+     ]
+    },
+    {
      "venue": "Edmonton Lee Valley Odeon",
      "times": [
       "2026-12-27T11:40"
@@ -2213,6 +2219,18 @@
     },
     {
      "venue": "Finchley North Vue",
+     "times": [
+      "2026-12-23T11:50"
+     ]
+    },
+    {
+     "venue": "Finchley Road O2 Vue",
+     "times": [
+      "2026-12-23T11:55"
+     ]
+    },
+    {
+     "venue": "Fulham Broadway Vue",
      "times": [
       "2026-12-23T11:50"
      ]
@@ -2249,6 +2267,12 @@
      "venue": "Islington Vue",
      "times": [
       "2026-12-23T13:45"
+     ]
+    },
+    {
+     "venue": "Leicester Square Vue",
+     "times": [
+      "2026-12-23T11:50"
      ]
     },
     {
@@ -2296,6 +2320,12 @@
       "2026-12-27T11:40",
       "2026-12-29T11:40"
      ]
+    },
+    {
+     "venue": "Watford Vue",
+     "times": [
+      "2026-12-23T09:30"
+     ]
     }
    ],
    "title": "The Angry Birds Movie 3",
@@ -2321,9 +2351,27 @@
      ]
     },
     {
+     "venue": "Croydon Valley Park Leisure Vue",
+     "times": [
+      "2026-12-20T08:00"
+     ]
+    },
+    {
      "venue": "Epsom Picturehouse",
      "times": [
       "2026-12-18T10:30"
+     ]
+    },
+    {
+     "venue": "Finchley Road O2 Vue",
+     "times": [
+      "2026-12-20T08:00"
+     ]
+    },
+    {
+     "venue": "Fulham Broadway Vue",
+     "times": [
+      "2026-12-20T10:05"
      ]
     },
     {
@@ -2359,6 +2407,7 @@
     {
      "venue": "Shepherds Bush Westfield Vue",
      "times": [
+      "2026-12-20T08:15",
       "2026-12-20T10:55"
      ]
     },
@@ -2372,6 +2421,12 @@
      "venue": "Stratford Westfield Vue",
      "times": [
       "2026-12-20T15:00"
+     ]
+    },
+    {
+     "venue": "Victoria Curzon",
+     "times": [
+      "2026-12-22T14:45"
      ]
     },
     {
@@ -2404,6 +2459,25 @@
      "value": "47 / 100"
     }
    ]
+  },
+  {
+   "id": "muppetchristmascarol",
+   "page": "https://www.yourlocalcinema.com/muppetchristmascarol.html",
+   "poster": "https://www.yourlocalcinema.com/muppetchristmascarol.jpg",
+   "trailer": "https://www.youtube.com/watch?v=o8IsDFln6gs",
+   "rating": "U",
+   "runtime": "1h 25m",
+   "blurb": "Starring Michael Caine as miser Ebenezer Scrooge who is visited by the Ghosts of Christmas Past, Present, and Yet to Come",
+   "shows": [
+    {
+     "venue": "Shaftesbury Avenue Picturehouse",
+     "times": [
+      "2026-12-23T12:10"
+     ]
+    }
+   ],
+   "title": "The Muppet Christmas Carol",
+   "image": "https://i.ytimg.com/vi/o8IsDFln6gs/maxresdefault.jpg"
   },
   {
    "id": "itsawonderfullife",
@@ -2472,46 +2546,6 @@
    ]
   },
   {
-   "id": "primetime",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/primetime.jpg",
-   "trailer": "https://www.youtube.com/watch?v=5fHXyqQOKL8",
-   "rating": "18",
-   "runtime": "1h 49m",
-   "blurb": "Thriller. Robert Pattinson stars as a journalist on reality TV series 'To Catch a Predator'",
-   "shows": [
-    {
-     "venue": "Haymarket Odeon",
-     "times": [
-      "2026-12-17T14:30"
-     ]
-    }
-   ],
-   "title": "Primetime",
-   "image": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
-   "tmdb": 1375441,
-   "overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice.",
-   "released": "2026-09-23",
-   "genre": "Thriller",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "kind": "",
-     "value": "7.0 / 10"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "87%"
-    },
-    {
-     "source": "Metacritic",
-     "kind": "Critics",
-     "value": "68 / 100"
-    }
-   ]
-  },
-  {
    "id": "wildhorsenine",
    "page": "https://www.yourlocalcinema.com/more.html",
    "poster": "https://www.yourlocalcinema.com/wildhorsenine.jpg",
@@ -2538,6 +2572,77 @@
      "source": "Rotten Tomatoes",
      "kind": "Critics",
      "value": "93%"
+    }
+   ]
+  },
+  {
+   "id": "behemoth",
+   "page": "https://www.yourlocalcinema.com/more.html",
+   "poster": "https://www.yourlocalcinema.com/behemoth.jpg",
+   "trailer": "https://www.youtube.com/watch?v=I6tMFYT9s7E",
+   "rating": "15",
+   "runtime": "2h 7m",
+   "blurb": "Musical drama starring Pedro Pascal as a renowned cellist",
+   "shows": [
+    {
+     "venue": "Barbican Centre Barbican",
+     "times": [
+      "2026-12-18T20:45"
+     ]
+    }
+   ],
+   "title": "Behemoth!",
+   "image": "https://image.tmdb.org/t/p/w1280/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+   "tmdb": 1452168,
+   "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+   "released": "2026-12-02",
+   "genre": "Music",
+   "ratings": [
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "79%"
+    }
+   ]
+  },
+  {
+   "id": "elsinore",
+   "page": "https://www.yourlocalcinema.com/more.html",
+   "poster": "https://www.yourlocalcinema.com/elsinore.jpg",
+   "trailer": "https://www.youtube.com/watch?v=x6UeJYaKoLQ",
+   "rating": "15",
+   "runtime": "1h 51m",
+   "blurb": "A powerful and inspiring story of actor Ian Charleson preparing to give the performance of his life in Hamlet",
+   "shows": [
+    {
+     "venue": "Waterloo BFI Southbank",
+     "times": [
+      "2027-01-30T18:20",
+      "2027-01-31T15:00"
+     ]
+    }
+   ],
+   "title": "Elsinore",
+   "image": "https://image.tmdb.org/t/p/w1280/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
+   "tmdb": 1599230,
+   "overview": "The true story of a gifted actor who faces his own mortality with courage, wit and grace, turning his greatest personal challenge into a source of strength and inspiration for those around him.",
+   "released": "2026-11-20",
+   "genre": "Drama",
+   "ratings": [
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "7.8 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "85%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "74 / 100"
     }
    ]
   }
