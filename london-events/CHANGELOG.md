@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 19 December 2026
+- Evening update: added two finds, Gabriels at Blue Note London and Jordan Rakei's acoustic set at Rough Trade East. Jordan Rakei has already sold out, matinee included. Gabriels now play without singer Jacob Lusk, who has left the group, so the page says so. Ink with Danny Boyle has sold out.
+
 ## 18 December 2026
 - Evening update: added two finds, Peter Frankopan at the Barbican and Elderbrook at Rough Trade East. Elderbrook has already sold out, and it is a DJ set and signing, not a live show. Ink now has its start time, 6:45pm, and is selling fast.
 - 1.7: pictures have very slightly rounded corners (6px, 4px on the small ones), so they look a little softer. Pictures that run edge to edge on phones stay square.

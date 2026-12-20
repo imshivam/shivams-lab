@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "events": [
+  {
+   "id": "gabriels",
+   "found": "2026-12-19",
+   "title": "Gabriels",
+   "tags": [
+    "Live music",
+    "Soul"
+   ],
+   "url": "https://www.bluenotejazz.com/london/tm-event/gabriels/",
+   "lede": "The soul group in a small seated jazz club, with their first new music since 2023 just out.",
+   "start": "2027-02-23T19:00",
+   "end": "2027-02-26T23:30",
+   "when": "Tue 23 to Fri 26 Feb, 7pm and 9:30pm, Blue Note London. Prices are on Ticketmaster, which I didn't check.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "Friday has the most choice, with both shows on sale. Both Tuesday shows and the 9:30pm on Wednesday are down to final tickets. Wednesday's 7pm and both Thursday shows are sold out. Seats are first come, first served, and doors for the 7pm show open at 5pm."
+    ],
+    [
+     "Changed",
+     "first listed with singer Jacob Lusk, but he [has left the group](https://www.clashmusic.com/news/gabriels-announce-new-ep-but-without-jacob-lusk/). It's now Ari Balouzian and Ryan Hope, with guest singers on the new EP. The venue doesn't say who sings at these shows."
+    ],
+    [
+     "Limit",
+     "8 tickets per person and per household."
+    ]
+   ],
+   "site": "Blue Note London",
+   "order": 1,
+   "place": "Blue Note London",
+   "map": "Blue Note London, Covent Garden"
+  },
+  {
+   "id": "jordan-rakei",
+   "found": "2026-12-19",
+   "title": "Jordan Rakei acoustic set",
+   "tags": [
+    "Live music",
+    "Soul",
+    "Album launch"
+   ],
+   "url": "https://dice.fm/event/kxp6oo-jordan-rakei-acoustic-performance-23rd-jan-rough-trade-east-london-london-tickets",
+   "lede": "Songs from his new album, A Safe Place To Be Wild, in a 300-capacity record shop, three months before he plays Alexandra Palace.",
+   "start": "2027-01-23T19:00",
+   "when": "Sat 23 Jan, doors 7pm, on stage 8pm, Rough Trade East, Brick Lane. From £23.23.",
+   "status": "sold out",
+   "facts": [
+    [
+     "Tickets",
+     "sold out. You can join the waiting list on the DICE page."
+    ],
+    [
+     "Also",
+     "a matinee was added the same day, doors 4pm, on stage 5pm. That has sold out too, with its own [waiting list on DICE](https://dice.fm/event/bvlyex-jordan-rakei-acoustic-performance-matinee-23rd-jan-rough-trade-east-london-london-tickets)."
+    ]
+   ],
+   "site": "DICE",
+   "order": 2,
+   "place": "Rough Trade East, Brick Lane",
+   "map": "Rough Trade East, London"
+  },
   {
    "id": "peter-frankopan",
    "found": "2026-12-18",
@@ -621,11 +683,11 @@
    "lede": "Danny Boyle's new film, with Jack O'Connell, Guy Pearce and Claire Foy, four days before it opens. Boyle in person.",
    "start": "2027-01-04T18:45",
    "when": "Mon 4 Jan, 6:45pm, Picturehouse Central. I couldn't read the price.",
-   "status": "on sale",
+   "status": "sold out",
    "facts": [
     [
      "Tickets",
-     "selling fast, the cinema's page says. Choose Picturehouse Central, because the other cinemas only get a live broadcast of the Q&A."
+     "sold out at Picturehouse Central since the scout found it. Other cinemas only get a live broadcast of the Q&A."
     ]
    ],
    "site": "Picturehouse",
