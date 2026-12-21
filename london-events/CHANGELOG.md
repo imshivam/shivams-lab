@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 20 December 2026
+- Evening update: added two finds, Metropolis at 100 with a live orchestra at Cadogan Hall, and Instant Classics live with Mary Beard and Charlotte Higgins at Union Chapel. Both on sale. Re-checked the on-sale events in the next three weeks; none have sold out or moved.
+
 ## 19 December 2026
 - Evening update: added two finds, Gabriels at Blue Note London and Jordan Rakei's acoustic set at Rough Trade East. Jordan Rakei has already sold out, matinee included. Gabriels now play without singer Jacob Lusk, who has left the group, so the page says so. Ink with Danny Boyle has sold out.
 

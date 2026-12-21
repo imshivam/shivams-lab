@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "events": [
+  {
+   "id": "metropolis",
+   "found": "2026-12-20",
+   "title": "Metropolis at 100, with live orchestra",
+   "tags": [
+    "Film",
+    "Sci-fi",
+    "Live score"
+   ],
+   "url": "https://cadoganhall.com/whats-on/fritz-langs-metropolis-at-100-with-covent-garden-sinfonia/",
+   "lede": "Fritz Lang's Metropolis turns 100, shown with Gottfried Huppertz's original 1927 score played live from a new centenary edition.",
+   "start": "2027-01-26T19:00",
+   "when": "Tue 26 Jan, 7pm, Cadogan Hall. About 2 hours 50 minutes with an interval.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Who's playing",
+     "Covent Garden Sinfonia, conducted by Ben Palmer, who prepared the new edition of the score with silent-film expert Hans Brandner."
+    ],
+    [
+     "Price",
+     "£19.50, £29.50, £39.50 or £49.50. That includes a £4.50 fee per booking, not per ticket."
+    ],
+    [
+     "Tickets",
+     "On general sale. The page doesn't show how many are left."
+    ],
+    [
+     "Membership",
+     "Not needed. Cadogan Hall ENCORE members get 10% off."
+    ]
+   ],
+   "site": "Cadogan Hall",
+   "order": 1,
+   "place": "Cadogan Hall",
+   "map": "Cadogan Hall, Sloane Terrace, London"
+  },
+  {
+   "id": "instant-classics",
+   "found": "2026-12-20",
+   "title": "Instant Classics live with Mary Beard and Charlotte Higgins",
+   "tags": [
+    "Talk",
+    "History"
+   ],
+   "url": "https://www.eventbrite.co.uk/e/instant-classics-live-with-mary-beard-and-charlotte-higgins-tickets-2003452357934",
+   "lede": "Mary Beard and Charlotte Higgins record their classics podcast on stage: Greek myths, Rome and power, and why translating the Odyssey still starts rows.",
+   "start": "2027-02-23T19:00",
+   "end": "2027-02-23T20:30",
+   "when": "Tue 23 Feb, 7pm to 8:30pm, Union Chapel. From £31.59.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Who's on stage",
+     "Mary Beard (SPQR) and Charlotte Higgins (the Guardian's chief culture writer). A special guest is still to be announced."
+    ],
+    [
+     "Price",
+     "From £31.59. No refunds."
+    ],
+    [
+     "Tickets",
+     "On general sale. Presented by Intelligence Squared."
+    ],
+    [
+     "Ticket limit",
+     "Not stated."
+    ]
+   ],
+   "site": "Eventbrite",
+   "order": 2,
+   "place": "Union Chapel",
+   "map": "Union Chapel, Compton Terrace, Islington, London"
+  },
   {
    "id": "gabriels",
    "found": "2026-12-19",
