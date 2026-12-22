@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 21 December 2026
+- Evening update: added two finds, Gilles Peterson all day long at Palais in Peckham, and Emily Wilson on the Odyssey at Friends House. Both on sale, with only the last tickets left for Gilles Peterson. One of the six Blackbyrds shows, Wed 13 Jan at 7pm, has sold out. Werwulf couldn't be re-checked because Curzon's page wouldn't open.
+
 ## 20 December 2026
 - Evening update: added two finds, Metropolis at 100 with a live orchestra at Cadogan Hall, and Instant Classics live with Mary Beard and Charlotte Higgins at Union Chapel. Both on sale. Re-checked the on-sale events in the next three weeks; none have sold out or moved.
 

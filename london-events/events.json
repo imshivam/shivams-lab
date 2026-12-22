@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "events": [
+  {
+   "id": "gilles-peterson",
+   "found": "2026-12-21",
+   "title": "Gilles Peterson all day long",
+   "tags": [
+    "DJ set",
+    "Jazz",
+    "House"
+   ],
+   "url": "https://dice.fm/event/2olypo-palais-gilles-peterson-all-day-long-31st-jan-palais-london-tickets",
+   "lede": "Gilles Peterson plays for six hours to close Palais's first anniversary weekend, moving between jazz, garage, broken beat and house in a 500-capacity basement.",
+   "start": "2027-01-31T17:00",
+   "end": "2027-01-31T23:00",
+   "when": "Sun 31 Jan, 5pm to 11pm, Palais, Peckham. £22.01.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale, but DICE said on 21 December that only the last ones are left."
+    ],
+    [
+     "Needs",
+     "physical photo ID, 21 and over. No phones or cameras: your phone camera gets a sticker at the door."
+    ]
+   ],
+   "site": "DICE",
+   "order": 1,
+   "place": "Palais, Peckham",
+   "map": "Palais, 1a Rye Lane, Peckham, London"
+  },
+  {
+   "id": "emily-wilson",
+   "found": "2026-12-21",
+   "title": "Emily Wilson on the Odyssey, LRB Winter Lecture",
+   "tags": [
+    "Talk",
+    "Books",
+    "History"
+   ],
+   "url": "https://www.tickettailor.com/events/londonreviewofbooks/2502415",
+   "lede": "The translator of the Odyssey and the Iliad on empathy and connection in Homer, between people, animals and landscapes, and what links us to the ancient world.",
+   "start": "2027-03-11T19:00",
+   "end": "2027-03-11T20:30",
+   "when": "Thu 11 Mar, 7pm to 8:30pm, The Light Auditorium, Friends House, Euston. £16.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale. The page doesn't show how many are left."
+    ],
+    [
+     "Also",
+     "it's the last of three London Review of Books lectures. [Jonathan Rée on the invention of Marxism](https://www.tickettailor.com/events/londonreviewofbooks/2502346) is on Thu 11 Feb at the Royal Institution, and Sheila Fitzpatrick gives the second. A ticket for all three is £41.25, sold on the Jonathan Rée page."
+    ]
+   ],
+   "site": "London Review of Books",
+   "order": 2,
+   "place": "The Light Auditorium, Friends House, Euston",
+   "map": "Friends House, 173 Euston Road, London"
+  },
   {
    "id": "metropolis",
    "found": "2026-12-20",
@@ -1054,7 +1114,7 @@
    "facts": [
     [
      "Tickets",
-     "on sale for all six shows. Seats are first come, first served, so arrive when doors open."
+     "on sale for five of the six shows. Wed 13 Jan at 7pm has sold out. Seats are first come, first served, so arrive when doors open."
     ]
    ],
    "site": "Blue Note London",
