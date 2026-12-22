@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 22 December 2026
+- Evening update: added two finds, Artificial with Andrew Garfield at Picturehouse Central (members' booking only for now) and All of a Sudden with Virginie Efira at BFI Southbank (on sale). Werwulf is almost gone, with 2 of 249 seats left. The LSE talk on AI consciousness now has a sign-up button. The other on-sale events in the next three weeks haven't changed.
+
 ## 21 December 2026
 - Evening update: added two finds, Gilles Peterson all day long at Palais in Peckham, and Emily Wilson on the Odyssey at Friends House. Both on sale, with only the last tickets left for Gilles Peterson. One of the six Blackbyrds shows, Wed 13 Jan at 7pm, has sold out. Werwulf couldn't be re-checked because Curzon's page wouldn't open.
 

@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "events": [
+  {
+   "id": "artificial-garfield",
+   "found": "2026-12-22",
+   "title": "Artificial + Q&A with Andrew Garfield",
+   "tags": [
+    "Film",
+    "AI",
+    "Cast in person"
+   ],
+   "url": "https://www.picturehouses.com/movie-details/000/HO00019130/artificial-q-a-with-andrew-garfield/0000000016",
+   "lede": "Luca Guadagnino's film about OpenAI and the race to build AI, with Andrew Garfield staying for a Q&A afterwards.",
+   "start": "2027-01-13T17:45",
+   "when": "Wed 13 Jan, 5:45pm, Picturehouse Central. The cinema lists it at 170 minutes. I couldn't see the price.",
+   "status": "check",
+   "facts": [
+    [
+     "Tickets",
+     "only Picturehouse members can book for now. The page gives no date for general sale, so it may go before then."
+    ],
+    [
+     "Membership",
+     "the [West End membership](https://www.picturehouses.com/membership) is the only one that covers Picturehouse Central: £15.99 a month or £159.90 a year."
+    ]
+   ],
+   "site": "Picturehouse",
+   "order": 1,
+   "place": "Picturehouse Central",
+   "map": "Picturehouse Central, London"
+  },
+  {
+   "id": "all-of-a-sudden",
+   "found": "2026-12-22",
+   "title": "All of a Sudden preview, with Virginie Efira",
+   "tags": [
+    "Film",
+    "Drama",
+    "Cast in person"
+   ],
+   "url": "https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=all-of-a-sudden-preview-intro",
+   "lede": "The new film from Ryusuke Hamaguchi, who made Drive My Car. Its star Virginie Efira, who shared Best Actress at Cannes for it, talks about working with him first.",
+   "start": "2027-01-12T18:30",
+   "when": "Tue 12 Jan, 6:30pm, BFI Southbank. £17, or £14.50 for BFI members.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on general sale since 4pm on 22 December. The page doesn't show how many are left."
+    ],
+    [
+     "Good to know",
+     "the talk is before the film, not a Q&A after it. The film runs 3 hours 16 minutes, with English subtitles."
+    ]
+   ],
+   "site": "BFI",
+   "order": 2,
+   "place": "BFI Southbank",
+   "map": "BFI Southbank, Belvedere Road, London"
+  },
   {
    "id": "gilles-peterson",
    "found": "2026-12-21",
@@ -796,7 +854,7 @@
    "facts": [
     [
      "Tickets",
-     "booking is open, but I couldn't see the price or how many are left. Use \"Book now\" under \"35mm screenings | Robert Eggers Q&A\"."
+     "almost gone. On 22 December the seat map showed only 2 of 249 seats left, one of them a wheelchair space. Use \"Book now\" under \"35mm screenings | Robert Eggers Q&A\"."
     ]
    ],
    "site": "Curzon",
@@ -1186,7 +1244,7 @@
    "facts": [
     [
      "Tickets",
-     "I couldn't see a booking button or a release date. Open the page and check."
+     "the page now has an \"Attend in-person\" button for signing up, but I couldn't see whether any tickets are left."
     ],
     [
      "If it fills up",
