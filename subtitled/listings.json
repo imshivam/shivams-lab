@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:16+00:00",
+ "updated": "2026-12-22T12:50+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-25",
@@ -49,7 +49,9 @@
      "venue": "Bluewater Showcase",
      "times": [
       "2026-12-22T16:20",
-      "2026-12-23T20:00"
+      "2026-12-23T20:00",
+      "2026-12-26T12:10",
+      "2026-12-30T18:00"
      ]
     },
     {
@@ -89,9 +91,14 @@
      ]
     },
     {
+     "venue": "Crystal Palace Everyman",
+     "times": [
+      "2026-12-29T20:45"
+     ]
+    },
+    {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2026-12-21T16:20",
       "2026-12-22T13:20",
       "2026-12-26T19:30",
       "2026-12-28T15:50",
@@ -117,7 +124,8 @@
     {
      "venue": "Enfield Cineworld",
      "times": [
-      "2026-12-24T18:30"
+      "2026-12-24T18:30",
+      "2026-12-28T16:20"
      ]
     },
     {
@@ -132,7 +140,8 @@
     {
      "venue": "Epsom Picturehouse",
      "times": [
-      "2026-12-22T10:20"
+      "2026-12-22T10:20",
+      "2026-12-27T10:20"
      ]
     },
     {
@@ -162,7 +171,6 @@
     {
      "venue": "Finsbury Picturehouse",
      "times": [
-      "2026-12-21T15:45",
       "2026-12-22T12:20",
       "2026-12-22T15:45",
       "2026-12-23T12:15",
@@ -192,7 +200,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-21T12:15",
       "2026-12-22T12:15",
       "2026-12-23T13:30",
       "2026-12-24T16:00"
@@ -201,13 +208,17 @@
     {
      "venue": "Greenwich O2 Cineworld",
      "times": [
-      "2026-12-24T13:50"
+      "2026-12-24T13:50",
+      "2026-12-27T15:20",
+      "2026-12-28T11:30",
+      "2026-12-31T15:20"
      ]
     },
     {
      "venue": "Hackney Picturehouse",
      "times": [
-      "2026-12-24T14:00"
+      "2026-12-24T14:00",
+      "2026-12-30T13:45"
      ]
     },
     {
@@ -236,6 +247,12 @@
      "times": [
       "2026-12-22T21:00",
       "2026-12-24T10:20"
+     ]
+    },
+    {
+     "venue": "Ilford Cineworld",
+     "times": [
+      "2026-12-26T18:40"
      ]
     },
     {
@@ -276,13 +293,15 @@
       "2026-12-22T17:00",
       "2026-12-23T09:00",
       "2026-12-23T11:00",
-      "2026-12-24T13:00"
+      "2026-12-24T13:00",
+      "2026-12-28T19:00"
      ]
     },
     {
      "venue": "Leicester Square Odeon",
      "times": [
-      "2026-12-21T18:15"
+      "2026-12-21T18:15",
+      "2026-12-28T20:20"
      ]
     },
     {
@@ -319,6 +338,21 @@
      "venue": "Richmond Odeon",
      "times": [
       "2026-12-22T18:00"
+     ]
+    },
+    {
+     "venue": "Ruislip Cineworld",
+     "times": [
+      "2026-12-27T16:20",
+      "2026-12-31T16:20"
+     ]
+    },
+    {
+     "venue": "Shaftesbury Avenue Picturehouse",
+     "times": [
+      "2026-12-27T14:30",
+      "2026-12-30T12:00",
+      "2027-01-02T12:45"
      ]
     },
     {
@@ -384,7 +418,6 @@
     {
      "venue": "Tottenham Court Rd Odeon",
      "times": [
-      "2026-12-21T14:20",
       "2026-12-22T21:40"
      ]
     },
@@ -396,9 +429,17 @@
      ]
     },
     {
+     "venue": "Victoria Curzon",
+     "times": [
+      "2026-12-30T20:30"
+     ]
+    },
+    {
      "venue": "Walthamstow Forest Cinema",
      "times": [
-      "2026-12-23T10:40"
+      "2026-12-23T10:40",
+      "2027-01-05T14:15",
+      "2027-01-06T18:00"
      ]
     },
     {
@@ -408,15 +449,11 @@
      ]
     },
     {
-     "venue": "Wembley Cineworld",
-     "times": [
-      "2026-12-21T16:40"
-     ]
-    },
-    {
      "venue": "West India Quay Cineworld",
      "times": [
-      "2026-12-24T19:00"
+      "2026-12-24T19:00",
+      "2026-12-27T12:40",
+      "2026-12-28T19:40"
      ]
     },
     {
@@ -456,7 +493,7 @@
    "image": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
    "tmdb": 1003596,
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "released": "2026-12-15",
+   "released": "2026-12-16",
    "genre": "Science Fiction",
    "ratings": [
     {
@@ -483,20 +520,16 @@
     {
      "venue": "Acton Act One",
      "times": [
-      "2026-12-23T17:10"
-     ]
-    },
-    {
-     "venue": "Acton Odeon",
-     "times": [
-      "2026-12-20T20:50"
+      "2026-12-23T17:10",
+      "2026-12-28T17:00"
      ]
     },
     {
      "venue": "Ealing Picturehouse",
      "times": [
       "2026-12-22T12:30",
-      "2026-12-23T16:00"
+      "2026-12-23T16:00",
+      "2026-12-26T11:15"
      ]
     },
     {
@@ -510,7 +543,8 @@
     {
      "venue": "Barnet Everyman",
      "times": [
-      "2026-12-21T09:15"
+      "2026-12-22T09:00",
+      "2026-12-23T09:45"
      ]
     },
     {
@@ -522,14 +556,15 @@
     {
      "venue": "Bexleyheath Cineworld",
      "times": [
-      "2026-12-21T16:40",
       "2026-12-28T16:40"
      ]
     },
     {
      "venue": "Bluewater Showcase",
      "times": [
-      "2026-12-21T19:40"
+      "2026-12-21T19:40",
+      "2026-12-27T17:00",
+      "2026-12-28T20:10"
      ]
     },
     {
@@ -593,12 +628,6 @@
      ]
     },
     {
-     "venue": "Edmonton Lee Valley Odeon",
-     "times": [
-      "2026-12-20T20:40"
-     ]
-    },
-    {
      "venue": "Egham Everyman",
      "times": [
       "2026-12-22T17:30"
@@ -613,7 +642,14 @@
     {
      "venue": "Enfield Cineworld",
      "times": [
-      "2026-12-21T14:10"
+      "2026-12-27T13:20",
+      "2026-12-31T13:20"
+     ]
+    },
+    {
+     "venue": "Epsom Picturehouse",
+     "times": [
+      "2027-01-01T12:40"
      ]
     },
     {
@@ -644,7 +680,6 @@
     {
      "venue": "Finsbury Picturehouse",
      "times": [
-      "2026-12-21T15:30",
       "2026-12-22T15:30",
       "2026-12-23T15:30",
       "2026-12-24T13:00",
@@ -666,16 +701,16 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-21T16:00",
       "2026-12-22T15:40",
       "2026-12-23T17:45",
-      "2026-12-24T10:40"
+      "2026-12-24T10:40",
+      "2026-12-26T12:15"
      ]
     },
     {
-     "venue": "Greenwich O2 Cineworld",
+     "venue": "Hackney Castle",
      "times": [
-      "2026-12-21T14:10"
+      "2026-12-27T13:45"
      ]
     },
     {
@@ -683,7 +718,9 @@
      "times": [
       "2026-12-22T12:00",
       "2026-12-22T14:45",
-      "2026-12-24T13:15"
+      "2026-12-24T13:15",
+      "2026-12-29T14:00",
+      "2027-01-07T16:50"
      ]
     },
     {
@@ -706,27 +743,15 @@
      ]
     },
     {
-     "venue": "Hatfield Odeon",
-     "times": [
-      "2026-12-20T20:20"
-     ]
-    },
-    {
      "venue": "Haymarket Odeon",
      "times": [
       "2026-12-22T17:15"
      ]
     },
     {
-     "venue": "Holloway Odeon",
+     "venue": "Ilford Cineworld",
      "times": [
-      "2026-12-21T11:50"
-     ]
-    },
-    {
-     "venue": "Hounslow Cineworld",
-     "times": [
-      "2026-12-21T13:00"
+      "2026-12-26T16:10"
      ]
     },
     {
@@ -750,7 +775,6 @@
     {
      "venue": "King's Cross Everyman",
      "times": [
-      "2026-12-21T10:00",
       "2026-12-21T21:15"
      ]
     },
@@ -761,15 +785,16 @@
      ]
     },
     {
-     "venue": "Kingston Odeon",
+     "venue": "Leicester Square Cineworld",
      "times": [
-      "2026-12-20T20:15"
+      "2026-12-31T16:50"
      ]
     },
     {
-     "venue": "Leicester Square Cineworld",
+     "venue": "Leicester Square Odeon",
      "times": [
-      "2026-12-21T14:50"
+      "2026-12-29T10:10",
+      "2026-12-30T21:10"
      ]
     },
     {
@@ -799,6 +824,12 @@
      ]
     },
     {
+     "venue": "PeckhamPlex",
+     "times": [
+      "2026-12-30T13:30"
+     ]
+    },
+    {
      "venue": "Putney Odeon",
      "times": [
       "2026-12-24T09:45"
@@ -820,33 +851,22 @@
      ]
     },
     {
-     "venue": "Richmond Odeon",
-     "times": [
-      "2026-12-20T20:20"
-     ]
-    },
-    {
      "venue": "Ruislip Cineworld",
      "times": [
-      "2026-12-21T13:10"
+      "2026-12-28T16:10"
      ]
     },
     {
      "venue": "Shaftesbury Avenue Picturehouse",
      "times": [
-      "2026-12-24T13:30"
+      "2026-12-24T13:30",
+      "2026-12-31T15:45"
      ]
     },
     {
      "venue": "Shepherds Bush Westfield Vue",
      "times": [
       "2026-12-21T21:50"
-     ]
-    },
-    {
-     "venue": "South Woodford Odeon",
-     "times": [
-      "2026-12-20T20:15"
      ]
     },
     {
@@ -868,13 +888,6 @@
      ]
     },
     {
-     "venue": "The Whiteley W1 Everyman",
-     "times": [
-      "2026-12-21T11:30",
-      "2026-12-21T13:30"
-     ]
-    },
-    {
      "venue": "Thurrock Vue",
      "times": [
       "2026-12-21T18:50"
@@ -887,34 +900,26 @@
      ]
     },
     {
-     "venue": "Uxbridge Odeon",
-     "times": [
-      "2026-12-20T21:20"
-     ]
-    },
-    {
      "venue": "Victoria Curzon",
      "times": [
       "2026-12-22T14:15"
      ]
     },
     {
-     "venue": "Wandsworth Cineworld",
+     "venue": "Walthamstow Forest Cinema",
      "times": [
-      "2026-12-21T14:30"
+      "2027-01-02T15:50",
+      "2027-01-06T15:50",
+      "2027-01-07T12:15"
      ]
     },
     {
      "venue": "Waterloo BFI IMAX",
      "times": [
       "2026-12-28T17:00",
-      "2027-01-06T17:00"
-     ]
-    },
-    {
-     "venue": "Wembley Cineworld",
-     "times": [
-      "2026-12-20T20:00"
+      "2027-01-06T17:00",
+      "2027-01-12T17:00",
+      "2027-01-18T17:00"
      ]
     },
     {
@@ -926,7 +931,7 @@
     {
      "venue": "West India Quay Cineworld",
      "times": [
-      "2026-12-21T16:40"
+      "2026-12-31T18:40"
      ]
     },
     {
@@ -944,7 +949,6 @@
     {
      "venue": "Wimbledon Odeon",
      "times": [
-      "2026-12-20T21:20",
       "2026-12-23T19:20"
      ]
     },
@@ -996,12 +1000,6 @@
      ]
     },
     {
-     "venue": "Eltham Vue",
-     "times": [
-      "2026-12-21T11:20"
-     ]
-    },
-    {
      "venue": "Epsom Odeon",
      "times": [
       "2026-12-22T10:45"
@@ -1037,12 +1035,6 @@
    "runtime": "2h 38m",
    "blurb": "Prequel set 24 years before the events of The Hunger Games",
    "shows": [
-    {
-     "venue": "Finsbury Picturehouse",
-     "times": [
-      "2026-12-21T12:45"
-     ]
-    },
     {
      "venue": "Sidcup Castle",
      "times": [
@@ -1139,15 +1131,29 @@
      ]
     },
     {
+     "venue": "Ealing Picturehouse",
+     "times": [
+      "2026-12-27T17:45",
+      "2026-12-29T10:15"
+     ]
+    },
+    {
      "venue": "Bluewater Showcase",
      "times": [
-      "2026-12-24T11:25"
+      "2026-12-24T11:25",
+      "2026-12-29T17:25"
      ]
     },
     {
      "venue": "Crouch End Picturehouse",
      "times": [
       "2026-12-24T10:00"
+     ]
+    },
+    {
+     "venue": "Crystal Palace Everyman",
+     "times": [
+      "2027-01-07T14:45"
      ]
     },
     {
@@ -1170,6 +1176,13 @@
      "times": [
       "2026-12-24T09:00",
       "2026-12-28T20:40"
+     ]
+    },
+    {
+     "venue": "Epsom Picturehouse",
+     "times": [
+      "2026-12-26T20:00",
+      "2026-12-28T10:30"
      ]
     },
     {
@@ -1215,6 +1228,12 @@
      "times": [
       "2026-12-24T10:30",
       "2026-12-28T20:40"
+     ]
+    },
+    {
+     "venue": "Holloway Odeon",
+     "times": [
+      "2026-12-29T20:45"
      ]
     },
     {
@@ -1315,6 +1334,13 @@
      ]
     },
     {
+     "venue": "Walthamstow Forest Cinema",
+     "times": [
+      "2027-01-06T16:55",
+      "2027-01-07T14:00"
+     ]
+    },
+    {
      "venue": "Wandsworth Cineworld",
      "times": [
       "2026-12-27T12:00"
@@ -1336,7 +1362,8 @@
     {
      "venue": "West End Odeon",
      "times": [
-      "2026-12-24T11:30"
+      "2026-12-24T11:30",
+      "2026-12-27T12:15"
      ]
     },
     {
@@ -1425,15 +1452,35 @@
      ]
     },
     {
+     "venue": "Ealing Picturehouse",
+     "times": [
+      "2027-01-01T11:30",
+      "2027-01-05T17:30"
+     ]
+    },
+    {
+     "venue": "Barbican Centre Barbican",
+     "times": [
+      "2027-01-04T15:10"
+     ]
+    },
+    {
      "venue": "Bexleyheath Cineworld",
      "times": [
       "2027-01-04T17:10"
      ]
     },
     {
-     "venue": "Chiswick Cinema",
+     "venue": "Crystal Palace Everyman",
      "times": [
-      "2027-01-07T20:00"
+      "2027-01-05T17:45"
+     ]
+    },
+    {
+     "venue": "Epsom Picturehouse",
+     "times": [
+      "2027-01-04T20:20",
+      "2027-01-05T14:45"
      ]
     },
     {
@@ -1446,6 +1493,12 @@
      "venue": "Greenwich O2 Cineworld",
      "times": [
       "2027-01-04T14:50"
+     ]
+    },
+    {
+     "venue": "Hackney Picturehouse",
+     "times": [
+      "2027-01-05T14:30"
      ]
     },
     {
@@ -1473,6 +1526,13 @@
      ]
     },
     {
+     "venue": "Walthamstow Forest Cinema",
+     "times": [
+      "2027-01-05T11:20",
+      "2027-01-07T11:20"
+     ]
+    },
+    {
      "venue": "Watford Cineworld",
      "times": [
       "2027-01-04T14:20"
@@ -1482,6 +1542,12 @@
      "venue": "West India Quay Cineworld",
      "times": [
       "2027-01-04T14:20"
+     ]
+    },
+    {
+     "venue": "White City Electric",
+     "times": [
+      "2027-01-05T14:00"
      ]
     },
     {
@@ -1533,18 +1599,6 @@
      ]
     },
     {
-     "venue": "Epsom Picturehouse",
-     "times": [
-      "2026-12-21T16:10"
-     ]
-    },
-    {
-     "venue": "Uxbridge Odeon",
-     "times": [
-      "2026-12-21T12:50"
-     ]
-    },
-    {
      "venue": "Walthamstow Forest Cinema",
      "times": [
       "2026-12-22T16:55"
@@ -1593,7 +1647,6 @@
     {
      "venue": "Barbican Centre Barbican",
      "times": [
-      "2026-12-21T15:00",
       "2026-12-23T18:20",
       "2026-12-28T19:10",
       "2026-12-31T16:50"
@@ -1612,21 +1665,15 @@
      ]
     },
     {
-     "venue": "Hackney Castle",
+     "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-21T12:15"
+      "2026-12-26T15:45"
      ]
     },
     {
      "venue": "Hackney Picturehouse",
      "times": [
       "2026-12-23T12:00"
-     ]
-    },
-    {
-     "venue": "Haymarket Odeon",
-     "times": [
-      "2026-12-21T13:45"
      ]
     },
     {
@@ -1645,7 +1692,9 @@
      "venue": "Shaftesbury Avenue Picturehouse",
      "times": [
       "2026-12-22T18:45",
-      "2026-12-25T11:40"
+      "2026-12-25T11:40",
+      "2026-12-29T15:10",
+      "2027-01-01T13:20"
      ]
     }
    ],
@@ -1690,12 +1739,6 @@
      ]
     },
     {
-     "venue": "Hoxton Curzon",
-     "times": [
-      "2026-12-21T15:00"
-     ]
-    },
-    {
      "venue": "Kilburn Kiln Cinema NW6",
      "times": [
       "2026-12-30T14:00"
@@ -1711,12 +1754,6 @@
      "venue": "PeckhamPlex",
      "times": [
       "2026-12-22T20:50"
-     ]
-    },
-    {
-     "venue": "Soho Curzon",
-     "times": [
-      "2026-12-21T11:00"
      ]
     },
     {
@@ -1761,6 +1798,12 @@
    "blurb": "Danny Boyle's latest drama about rise of media tycoon Rupert Murdoch's 'The Sun' newspaper",
    "shows": [
     {
+     "venue": "Acton Act One",
+     "times": [
+      "2027-01-11T18:00"
+     ]
+    },
+    {
      "venue": "Bexleyheath Cineworld",
      "times": [
       "2027-01-11T17:10"
@@ -1800,7 +1843,7 @@
    "title": "INK",
    "image": "https://image.tmdb.org/t/p/w1280/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
    "tmdb": 1532610,
-   "overview": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+   "overview": "In 1969, after buying a struggling British tabloid, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
    "released": "2026-12-10",
    "genre": "History",
    "ratings": [
@@ -1833,6 +1876,12 @@
      ]
     },
     {
+     "venue": "Bluewater Showcase",
+     "times": [
+      "2026-12-31T12:00"
+     ]
+    },
+    {
      "venue": "Bromley Vue",
      "times": [
       "2026-12-23T13:45",
@@ -1846,6 +1895,12 @@
      ]
     },
     {
+     "venue": "Crystal Palace Everyman",
+     "times": [
+      "2026-12-31T09:00"
+     ]
+    },
+    {
      "venue": "Edmonton Lee Valley Odeon",
      "times": [
       "2026-12-27T11:40"
@@ -1856,6 +1911,12 @@
      "times": [
       "2026-12-27T11:40",
       "2026-12-29T11:40"
+     ]
+    },
+    {
+     "venue": "Epsom Picturehouse",
+     "times": [
+      "2027-01-03T10:20"
      ]
     },
     {
@@ -1950,9 +2011,7 @@
     {
      "venue": "Streatham Odeon",
      "times": [
-      "2026-12-22T11:30",
-      "2026-12-27T11:40",
-      "2026-12-29T11:40"
+      "2026-12-22T11:30"
      ]
     },
     {
@@ -2013,12 +2072,6 @@
      "venue": "Victoria Curzon",
      "times": [
       "2026-12-22T14:45"
-     ]
-    },
-    {
-     "venue": "Wimbledon Odeon",
-     "times": [
-      "2026-12-21T11:40"
      ]
     }
    ],
@@ -2141,9 +2194,9 @@
    "blurb": "Dark comedy with John Malkovich and Sam Rockwell. A trio of CIA agents snipe and bicker as they await their latest mission",
    "shows": [
     {
-     "venue": "Shaftesbury Avenue Picturehouse",
+     "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-21T11:40"
+      "2026-12-27T10:00"
      ]
     }
    ],
@@ -2158,6 +2211,36 @@
      "source": "Rotten Tomatoes",
      "kind": "Critics",
      "value": "93%"
+    }
+   ]
+  },
+  {
+   "id": "ghosts",
+   "page": "https://www.yourlocalcinema.com/more.html",
+   "poster": "https://www.yourlocalcinema.com/ghosts.jpg",
+   "trailer": "https://www.youtube.com/watch?v=CPAuizBp8fY",
+   "rating": "PG",
+   "runtime": "1h 37m",
+   "blurb": "... The Possession of Button House. Comedy. A teenager is possessed by a ghost, with catastrophic consequences",
+   "shows": [
+    {
+     "venue": "Crystal Palace Everyman",
+     "times": [
+      "2027-01-06T10:00"
+     ]
+    }
+   ],
+   "title": "Ghosts: The Possession Of Button House",
+   "image": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+   "tmdb": 1643567,
+   "overview": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts.",
+   "released": "2026-10-23",
+   "genre": "Fantasy",
+   "ratings": [
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "100%"
     }
    ]
   },
@@ -2282,9 +2365,9 @@
    "blurb": "Two brothers get entangled in a dangerous Russian mafia scheme that terrorizes their family",
    "shows": [
     {
-     "venue": "Covent Garden Garden cinema",
+     "venue": "Acton Act One",
      "times": [
-      "2027-01-04T17:30"
+      "2027-01-06T20:20"
      ]
     }
    ],
