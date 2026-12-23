@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 23 December 2026
+- Evening update: added one find, Louie Vega & The Elements of Life at the Royal Festival Hall (on sale). Artificial with Andrew Garfield has sold out, and so has Werwulf apart from one wheelchair space. The other on-sale events in the next three weeks haven't changed.
+
 ## 22 December 2026
 - Evening update: added two finds, Artificial with Andrew Garfield at Picturehouse Central (members' booking only for now) and All of a Sudden with Virginie Efira at BFI Southbank (on sale). Werwulf is almost gone, with 2 of 249 seats left. The LSE talk on AI consciousness now has a sign-up button. The other on-sale events in the next three weeks haven't changed.
 

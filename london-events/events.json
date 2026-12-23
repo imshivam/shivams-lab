@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "events": [
+  {
+   "id": "louie-vega",
+   "found": "2026-12-23",
+   "title": "Louie Vega & The Elements of Life",
+   "tags": [
+    "Live music",
+    "House",
+    "Jazz"
+   ],
+   "url": "https://www.southbankcentre.co.uk/whats-on/louie-vega-the-elements-of-life/",
+   "lede": "Louie Vega, one half of Masters at Work, brings his Grammy-winning live band to play house mixed with jazz, funk and soul.",
+   "start": "2027-02-12T19:30",
+   "when": "Fri 12 Feb, 7:30pm, Royal Festival Hall. From £26.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale, but I couldn't see how many are left. The box package has sold out."
+    ],
+    [
+     "Good to know",
+     "it runs about 2 hours 30 minutes. For ages 14 and over; under-14s need an adult with them."
+    ]
+   ],
+   "site": "Southbank Centre",
+   "order": 1,
+   "place": "Royal Festival Hall",
+   "map": "Royal Festival Hall, London"
+  },
   {
    "id": "artificial-garfield",
    "found": "2026-12-22",
@@ -13,16 +42,12 @@
    "url": "https://www.picturehouses.com/movie-details/000/HO00019130/artificial-q-a-with-andrew-garfield/0000000016",
    "lede": "Luca Guadagnino's film about OpenAI and the race to build AI, with Andrew Garfield staying for a Q&A afterwards.",
    "start": "2027-01-13T17:45",
-   "when": "Wed 13 Jan, 5:45pm, Picturehouse Central. The cinema lists it at 170 minutes. I couldn't see the price.",
-   "status": "check",
+   "when": "Wed 13 Jan, 5:45pm, Picturehouse Central. The cinema lists it at 170 minutes.",
+   "status": "sold out",
    "facts": [
     [
      "Tickets",
-     "only Picturehouse members can book for now. The page gives no date for general sale, so it may go before then."
-    ],
-    [
-     "Membership",
-     "the [West End membership](https://www.picturehouses.com/membership) is the only one that covers Picturehouse Central: £15.99 a month or £159.90 a year."
+     "sold out during members' booking, a day after the scout found it. The page doesn't mention a waiting list."
     ]
    ],
    "site": "Picturehouse",
@@ -850,11 +875,11 @@
    "lede": "His new medieval folk horror, with Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe. Eggers in person.",
    "start": "2027-01-06T18:00",
    "when": "Wed 6 Jan, 6pm, Curzon Soho.",
-   "status": "on sale",
+   "status": "sold out",
    "facts": [
     [
      "Tickets",
-     "almost gone. On 22 December the seat map showed only 2 of 249 seats left, one of them a wheelchair space. Use \"Book now\" under \"35mm screenings | Robert Eggers Q&A\"."
+     "all the regular seats have gone. On 23 December the seat map showed one wheelchair space left. Use \"Book now\" under \"35mm screenings | Robert Eggers Q&A\"."
     ]
    ],
    "site": "Curzon",
