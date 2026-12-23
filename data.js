@@ -1,9 +1,35 @@
 // Everything in the Lab. To add a project, copy one entry, change it, and keep the list newest first.
 // kind: "app" | "web" | "artifact". icon: a key in ICONS (icons.js). shot: optional image in assets/shots.
 
-window.LAB_UPDATED = "2026-12-18";
+window.LAB_UPDATED = "2026-12-23";
 
 window.PROJECTS = [
+  {
+    id: "cliff-booth-songs",
+    tint: ["#CFE6DD", "#8FBFB0"],
+    tintDark: ["#1B2A28", "#0E1719"],
+    name: "Cliff Booth Songs",
+    kind: "web",
+    platform: "Web page, phone and Mac",
+    tagline: "Every song in The Further Mis-Adventures of Cliff Booth, scene by scene.",
+    about:
+      "All the music in David Fincher's film, from the title card to the end credits. Each piece has its start time, the scene it plays over, and whether it's on a radio, on speakers, on a screen or part of the score. The order was checked against the film's captions, and songs where sources disagree say so. It gives away the whole story.",
+    highlights: [
+      "51 songs and themes, plus the score",
+      "A car radio dial that moves through the film",
+      "30-second previews and cover art",
+      "Stories about how the sound was made",
+    ],
+    made: "December 2026",
+    updated: "2026-12-23",
+    version: "1.0",
+    stack: "HTML, CSS, JavaScript",
+    where: "~/Documents/cliff-booth-songs",
+    icon: "cliffBoothSongs",
+    links: [
+      { label: "Open Page", url: "https://imshivam.github.io/shivams-lab/cliff-booth-songs/", primary: true },
+    ],
+  },
   {
     id: "background-playground",
     tint: ["#FFD9C9", "#C9BEFF"],

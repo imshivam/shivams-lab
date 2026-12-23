@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Every song in The Further Mis-Adventures of Cliff Booth</title>
+<meta name="description" content="All the music in David Fincher’s Cliff Booth film, in order, with the scene each piece plays over.">
+<meta property="og:title" content="Every song in The Further Mis-Adventures of Cliff Booth">
+<meta property="og:description" content="All the music in the film, in order, with the scene each piece plays over.">
+<meta property="og:image" content="https://imshivam.github.io/shivams-lab/cliff-booth-songs/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9EDEB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1214" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E1214'/%3E%3Cpath d='M6 11v8M11 13v4M16 11v8M21 13v4M26 11v8' stroke='%239FD8C4' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M19 6v20' stroke='%23FF5A3C' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <img src="img/drive.webp" width="1200" height="499" alt="Cliff Booth driving at night in sunglasses" fetchpriority="high">
+  <div class="hero-text">
+    <h1>Every song in The Further Mis-Adventures of Cliff Booth</h1>
+    <p>In film order, with the scene each one plays over. It gives away the whole story.</p>
+  </div>
+</header>
+<main>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="What to show">
+      <button type="button" data-show="all" aria-pressed="true">Songs and score</button>
+      <button type="button" data-show="songs" aria-pressed="false">Songs only</button>
+    </div>
+  </div>
+  <div id="film"></div>
+
+  <section class="end">
+    <h2>Credited, but not placed</h2>
+    <p>These three are in the credits. No source says exactly where they play, so they’re not in the timeline.</p>
+    <ul>
+      <li><b>WB Shield</b>, The Warner Bros. Studio Orchestra. The narrator does say Charlie started out as a Warner Bros. contract player.</li>
+      <li><b>A Windy Murder and Finale</b>, Daniele Amfitheatrof</li>
+      <li><b>Journey Through the Castle, Part 1</b> from Where Eagles Dare, Ron Goodwin</li>
+    </ul>
+    <h2>Listed elsewhere, but not in the film’s captions</h2>
+    <ul>
+      <li><b>Black Dog</b>, Led Zeppelin, and <b>Hollywood Swinging</b>, Kool &amp; The Gang. Both are from the trailers.</li>
+      <li><b>Stratocaster Boogie</b>, Pappo’s Blues. <b>Brother Green</b>, Roy Ayers Ubiquity. <b>Disco 9000</b>, Johnnie Taylor. Only song-listing sites mention these.</li>
+    </ul>
+    <h2>How this was checked</h2>
+    <p>The order, and whether a song is on a radio, on speakers or on a screen, comes from the film’s captions in a <a href="https://scrapsfromtheloft.com/movies/the-further-mis-adventures-of-cliff-booth-2026-transcript/">published transcript</a>. Start times come from <a href="https://what-song.com/Movies/Soundtrack/109271/The-Adventures-of-Cliff-Booth">WhatSong</a> and may be a little out. A piece with no time has its place from the captions, but no source times it. Where sources disagree, the song says so.</p>
+    <p>The captions describe the score but don’t name it. Those pieces are listed by their caption, and Trent Reznor and Atticus Ross wrote the film’s score. Only the title track has been released.</p>
+    <p>Titles were compared with <a href="https://www.netflix.com/tudum/articles/further-mis-adventures-of-cliff-booth-burning-questions">Netflix’s own list</a>, <a href="https://www.whats-on-netflix.com/news/soundtracks/the-further-mis-adventures-of-cliff-booth-songs-list/">What’s on Netflix</a>, <a href="https://screenrant.com/the-further-mis-adventures-of-cliff-booth-soundtrack-all-artists-songs/">ScreenRant</a>, <a href="https://www.thewrap.com/creative-content/what-to-watch/the-further-mis-adventures-of-cliff-booth-soundtrack-songs-list/">TheWrap</a> and <a href="https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth">Wikipedia</a>. The stories about the sound come from <a href="https://www.netflix.com/tudum/features/the-crafts-of-cliff-booth">Netflix</a> and <a href="https://www.indiewire.com/features/craft/cliff-booth-sound-designer-ren-klyce-analog-approach-1970s-1235234204/">IndieWire</a>.</p>
+    <p class="small">Checked 23 December 2026. Stills: Netflix. Covers and 30-second previews: Apple Music. This is a fan page, not connected to Netflix.</p>
+  </section>
+</main>
+
+<div class="dial" id="dial">
+  <button type="button" id="play" aria-label="Play preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.2v13.6L19 12z"/><path class="i-pause" d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
+  <div class="now"><b id="now-title"></b><span id="now-by"></span></div>
+  <div class="band">
+    <div class="ticks" id="ticks" aria-hidden="true"></div>
+    <div class="needle" id="needle" aria-hidden="true"></div>
+    <input type="range" id="seek" min="0" step="1" aria-label="Move through the film">
+  </div>
+  <output id="clock"></output>
+</div>
+<script src="cues.js"></script>
+<script src="music.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.20",
+    date: "2026-12-23",
+    title: "Cliff Booth Songs",
+    summary: "All the music in the Cliff Booth film, scene by scene.",
+    changes: [
+      "Added Cliff Booth Songs 1.0.",
+    ],
+    why: "Shivam wanted an exact, start-to-finish account of the film's music, and the pages he found were incomplete or contradicted each other.",
+    shots: [],
+  },
+  {
     version: "2.19",
     date: "2026-12-18",
     title: "Background Playground",

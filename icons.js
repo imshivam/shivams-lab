@@ -22,6 +22,11 @@
     `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
 
   const ICONS = {
+    cliffBoothSongs: (u) => `
+      <rect width="100" height="100" fill="#10181A"/>
+      <rect x="12" y="28" width="76" height="44" rx="8" fill="#1D2B2B"/>
+      <path d="M20 40v20M29 46v14M38 46v14M47 40v20M56 46v14M65 46v14M74 40v20M80 46v14" stroke="#9FD8C4" stroke-width="3" stroke-linecap="round"/>
+      <path d="M60 22v56" stroke="#FF5A3C" stroke-width="5" stroke-linecap="round"/>`,
     backgroundPlayground: (u) => `
       <defs><linearGradient id="${u}bp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF6A45"/><stop offset=".5" stop-color="#FF9FC6"/><stop offset="1" stop-color="#6D5BFF"/></linearGradient></defs>
       <rect width="100" height="100" fill="url(#${u}bp)"/>
