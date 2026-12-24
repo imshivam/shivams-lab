@@ -26,7 +26,7 @@ window.CHAPTERS = [
   { title: "Desert Sands", by: "Paul Dunlap", how: "screen", scene: "Gus is watching this Foreign Legion film on TV. Cliff tells him the Ralph Meeker story over it." },
   { id: "canttake", t: "0:29:00", title: "Can’t Take My Eyes Off You", by: "Frankie Valli", year: 1967, how: "room", scene: "Cliff puts it on the stereo and gets dressed for work, with Rick Dalton’s engraved watch." }
 ]},
-{ title: "Beach Bum Bill’s", img: "bar", alt: "Cliff rings a bell behind a crowded bar", cap: "Cliff behind the bar", cues: [
+{ title: "Beach Bum Bill’s", img: "bar", alt: "Cliff rings a bell behind a crowded bar", cap: "Cliff behind the bar", drinks: ["banana", "What everyone’s drinking"], cues: [
   { id: "lovestheme", t: "0:30:03", title: "Love’s Theme", by: "The Love Unlimited Orchestra", year: 1973, how: "radio", scene: "The drive to work, at night, in sunglasses." },
   { id: "petergunn", t: "0:30:40", title: "Peter Gunn", by: "Emerson, Lake & Palmer", year: 1977, how: "room", scene: "Cliff arrives late and walks through the cheering crowd to the bar." },
   { id: "sexything", t: "0:31:41", title: "You Sexy Thing", by: "Hot Chocolate", year: 1975, how: "room", scene: "The cocktail orders start." },
@@ -89,7 +89,7 @@ window.CHAPTERS = [
   { id: "lowdown", t: "1:59:55", title: "Lowdown", by: "Boz Scaggs", year: 1976, how: "radio", scene: "Cliff leaves after the row with Charlie and stops to tell Toni she looks dynamite." },
   { t: "2:00:30", title: "Guns of the Magnificent Seven (Main Title)", by: "Elmer Bernstein", year: 1969, how: "screen", scene: "Gus is asleep in front of the TV. Cliff writes him a note and leaves the money.", note: "WhatSong links the 1960 Magnificent Seven recording. The captions name this 1969 sequel." }
 ]},
-{ title: "Lucy’s El Adobe", img: "lucys", alt: "Lucy’s El Adobe Cafe at night, with neon signs in the windows", cap: "Lucy’s El Adobe Cafe on Melrose Avenue", cues: [
+{ title: "Lucy’s El Adobe", drinks: ["kong", "The two cocktails Cliff makes here"], img: "lucys", alt: "Lucy’s El Adobe Cafe at night, with neon signs in the windows", cap: "Lucy’s El Adobe Cafe on Melrose Avenue", cues: [
   { t: "2:02:10", title: "Dramatic orchestral music", how: "score", scene: "Cliff drives to Lucy’s and tells the staff he’s closing up.", note: "WhatSong matches this to the title track." },
   { id: "wannabe", t: "2:02:53", title: "I Wanna Be Loved", by: "Ricky Nelson", year: 1959, how: "radio", scene: "Cliff vacuums the empty bar, while Karen calls KRLA." },
   { id: "violent", t: "2:03:47", title: "Violent Love", by: "Koko Taylor", year: 1972, how: "radio", scene: "Karen’s dedication: “To my daredevil in Marina del Rey, Randy.” It’s still playing when the Verduscos arrive and tell him to turn it off." },

@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.21",
+    date: "2026-12-24",
+    title: "Cliff Booth cocktails",
+    summary: "The film's drinks join its music.",
+    changes: [
+      "Cliff Booth Songs 1.1 adds a Cocktails page, and is now called Cliff Booth Songs and Cocktails.",
+    ],
+    why: "Shivam loved the music page and wanted the film's cocktails done the same way.",
+    shots: [],
+  },
+  {
     version: "2.20",
     date: "2026-12-23",
     title: "Cliff Booth Songs",

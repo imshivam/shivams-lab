@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Every cocktail in The Further Mis-Adventures of Cliff Booth</title>
+<meta name="description" content="All the drinks in David Fincher’s Cliff Booth film, in order, with who orders them and how to make them.">
+<meta property="og:title" content="Every cocktail in The Further Mis-Adventures of Cliff Booth">
+<meta property="og:description" content="All the drinks in the film, in order, with who orders them and how to make them.">
+<meta property="og:image" content="https://imshivam.github.io/shivams-lab/cliff-booth-songs/img/og-cocktails.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9EDEB" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1214" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E1214'/%3E%3Cpath d='M6 9h20L16 19zM16 19v7M11 26h10' fill='none' stroke='%239FD8C4' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M20 12l4-7' stroke='%23FF5A3C' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero bar-hero">
+  <nav class="pages" aria-label="Pages"><div><a href="./">Music</a><a href="cocktails.html" aria-current="page">Cocktails</a></div></nav>
+  <img src="img/bar.webp" width="1200" height="499" alt="Cliff rings a bell behind a crowded bar" fetchpriority="high">
+  <div class="hero-text">
+    <h1>Every cocktail in The Further Mis-Adventures of Cliff Booth</h1>
+    <p>In film order, with who orders each one and how to make it. It gives away the whole story.</p>
+  </div>
+</header>
+<main>
+  <div id="bars"></div>
+
+  <section class="end">
+    <h2>What’s from the film, and what isn’t</h2>
+    <p>The orders, names and ingredients come from the film’s captions in a <a href="https://scrapsfromtheloft.com/movies/the-further-mis-adventures-of-cliff-booth-2026-transcript/">published transcript</a>. A drink that’s only seen, and never named out loud, could be missing.</p>
+    <p>The film gives ingredients for just three drinks, and no amounts. <a href="https://www.netflix.com/tudum/articles/further-mis-adventures-of-cliff-booth-burning-questions">Netflix lists the two from Lucy’s</a> and says it has no exact measurements either. Where a real drink has a published recipe, it’s linked.</p>
+    <p>The photos show real drinks, not the film’s props. Each one says what it is.</p>
+    <p>The Scorpion bowl and more on the film’s tiki bar are in <a href="https://fresnoland.org/2026/12/17/fresno-tiki/">Vince Mancini’s piece for Fresnoland</a> and <a href="https://vincemancini.substack.com/p/tiki-cocktails-from-cliff-booth">his newsletter</a>. The picture of Lucy’s bar is from <a href="https://www.yahoo.com/entertainment/movies/articles/further-mis-adventures-cliff-booth-181500516.html">Variety’s location guide</a>, on Yahoo.</p>
+    <details><summary>Photo credits</summary><p>All cropped to fit. Photos under a BY-SA licence stay under it here.</p><ul id="credits"></ul></details>
+    <p class="small">Checked 24 December 2026. Stills: Netflix. This is a fan page, not connected to Netflix.</p>
+  </section>
+</main>
+
+<div class="dial bar">
+  <button type="button" id="pick" aria-label="Pick a drink for me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 2.5h5v3h-5zM8 5.5h8l1.5 4.5h-11zM6.5 10h11L16 21.5H8z"/></svg></button>
+  <div class="now" aria-live="polite"><b id="now-title"></b><span id="now-by"></span></div>
+  <div class="moods" id="moods" role="group" aria-label="Show drinks with"></div>
+</div>
+<script src="drinks.js"></script>
+<script src="photos.js"></script>
+<script src="cocktails.js"></script>
+</body>
+</html>

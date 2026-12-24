@@ -26,13 +26,16 @@
 
   const isSong = (c) => c.how !== "score" && !/unnamed|jingles/i.test(c.by || "");
 
+  // Songs get their own link (#sexything). A song that plays twice keeps it for the first time.
+  const first = (c, i) => (c.id && cues.findIndex((x) => x.id === c.id) === i ? c.id : `cue-${i}`);
+
   const row = (c, i) => {
     const m = c.id && MUSIC[c.id], score = c.how === "score" && !c.id;
     const pic = m
       ? `<button type="button" class="art" data-i="${i}" aria-label="Play a preview of ${esc(c.title)}"><img src="${m.art}" alt="" width="400" height="400" loading="lazy">${PLAY}</button>`
       : `<div class="plain"><svg viewBox="0 0 24 24" aria-hidden="true">${ICON[c.how]}</svg></div>`;
     const by = c.by ? `<p class="by">${esc(c.by)}${c.year ? ", " + c.year : ""}</p>` : "";
-    return `<li class="cue${c.big ? " big" : ""}${score ? " score-row" : ""}${isSong(c) ? "" : " is-score"}" id="cue-${i}" style="--c:var(--${c.how})">
+    return `<li class="cue${c.big ? " big" : ""}${score ? " score-row" : ""}${isSong(c) ? "" : " is-score"}" id="${first(c, i)}" style="--c:var(--${c.how})">
       <div class="time">${c.t || ""}</div>${pic}
       <div class="body"><h3>${esc(c.title)}</h3>${by}
         <p class="scene"><span class="how">${HOW[c.how]}</span> ${esc(c.scene)}</p>
@@ -42,7 +45,7 @@
   let n = 0;
   $("#film").innerHTML = CHAPTERS.map((ch, k) => `<section class="chapter">
     <figure><img src="img/${ch.img}.webp" width="1200" height="499" alt="${esc(ch.alt)}" ${k ? 'loading="lazy"' : ""}><figcaption>${esc(ch.cap)}</figcaption></figure>
-    <h2>${esc(ch.title)}</h2><ol>${ch.cues.map((c) => row(c, n++)).join("")}</ol></section>`).join("");
+    <h2>${esc(ch.title)}</h2>${ch.drinks ? `<p class="lede"><a href="cocktails.html#${ch.drinks[0]}">${esc(ch.drinks[1])}</a></p>` : ""}<ol>${ch.cues.map((c) => row(c, n++)).join("")}</ol></section>`).join("");
 
   // The dial
   const seek = $("#seek"), needle = $("#needle"), play = $("#play"), rows = [...document.querySelectorAll(".cue")];
@@ -112,5 +115,6 @@
     document.querySelectorAll("[data-show]").forEach((x) => x.setAttribute("aria-pressed", x === b));
     find();
   }));
+  if (location.hash.length > 1) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ block: "start", behavior: "instant" });
   find();
 })();
