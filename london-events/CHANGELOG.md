@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 24 December 2026
+- Evening update: added two finds, Rhythm Section's New Year's Eve party at EartH and Theo Parrish all night long at KOKO. Both on sale. Theo Parrish's cheapest tickets have gone, and DICE's New Year's Eve tickets start at £30, not £15. Hot Chip's early show has 128 tickets left. The other on-sale events in the next three weeks haven't changed.
+
 ## 23 December 2026
 - Evening update: added one find, Louie Vega & The Elements of Life at the Royal Festival Hall (on sale). Artificial with Andrew Garfield has sold out, and so has Werwulf apart from one wheelchair space. The other on-sale events in the next three weeks haven't changed.
 

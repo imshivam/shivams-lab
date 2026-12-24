@@ -1,6 +1,77 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "events": [
+  {
+   "id": "rhythm-section-nye",
+   "found": "2026-12-24",
+   "title": "Rhythm Section's New Year's Eve party",
+   "tags": [
+    "Club night",
+    "House"
+   ],
+   "url": "https://dice.fm/event/693al8-rhythm-section-does-nye-2026-31st-dec-earth-london-tickets",
+   "lede": "Bradley Zero's yearly party moves to EartH for the first time, with house, disco and a line-up of friends kept secret until the night.",
+   "start": "2026-12-31T22:00",
+   "end": "2027-01-01T05:00",
+   "when": "Thu 31 Dec, 10pm to 5am, EartH, Dalston. From £30 on DICE.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale, but I couldn't see how many are left. The promoter says it sells out every year."
+    ],
+    [
+     "Changed",
+     "first listed from £15, which RA's page still says, but DICE starts at £30."
+    ],
+    [
+     "Good to know",
+     "a normal ticket only guarantees entry before midnight. After that you join the main queue."
+    ],
+    [
+     "Needs",
+     "physical photo ID, 18 and over. No photos on the dancefloor."
+    ]
+   ],
+   "site": "EartH",
+   "pos": "50% 20%",
+   "order": 1,
+   "place": "EartH, Dalston",
+   "map": "EartH, 11-17 Stoke Newington Road, Dalston, London"
+  },
+  {
+   "id": "theo-parrish",
+   "found": "2026-12-24",
+   "title": "Theo Parrish all night long",
+   "tags": [
+    "DJ set",
+    "House"
+   ],
+   "url": "https://www.koko.co.uk/events/theo-parrish",
+   "lede": "The Detroit house DJ behind the Sound Signature label plays the whole night solo, in KOKO's theatre for the first time.",
+   "start": "2027-01-29T22:00",
+   "end": "2027-01-30T05:00",
+   "when": "Fri 29 Jan, 10pm to 5am, KOKO, Camden. £36.80 to arrive any time, or from £25.20 if you're in by 10:30pm.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale. The cheapest batch of each main ticket has already sold out."
+    ],
+    [
+     "Changed",
+     "first listed from £27.10. These are See Tickets prices on 24 December, before a £2.75 transaction fee."
+    ],
+    [
+     "Needs",
+     "physical photo ID, 19 and over. Last entry is 3am, and you can't go back in. Resale only through See Tickets, RA or DICE."
+    ]
+   ],
+   "site": "KOKO",
+   "order": 2,
+   "place": "KOKO, Camden",
+   "map": "KOKO, Camden High Street, London"
+  },
   {
    "id": "louie-vega",
    "found": "2026-12-23",
@@ -387,7 +458,7 @@
    "facts": [
     [
      "Tickets",
-     "this added early show is on sale. The 8:30pm show is out of stock."
+     "this added early show is on sale, with 128 left on 24 December. The 8:30pm show is out of stock."
     ],
     [
      "Also",
