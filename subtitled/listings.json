@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:48+00:00",
+ "updated": "2026-12-27T11:55+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-28",
@@ -51,7 +51,6 @@
     {
      "venue": "Bluewater Showcase",
      "times": [
-      "2026-12-26T12:10",
       "2026-12-30T18:00",
       "2027-01-03T16:10"
      ]
@@ -61,6 +60,18 @@
      "times": [
       "2026-12-29T15:30",
       "2027-01-04T09:15"
+     ]
+    },
+    {
+     "venue": "Brixton Picturehouse",
+     "times": [
+      "2026-12-30T12:00"
+     ]
+    },
+    {
+     "venue": "Bromley Vue",
+     "times": [
+      "2026-12-31T17:20"
      ]
     },
     {
@@ -97,7 +108,6 @@
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2026-12-26T19:30",
       "2026-12-28T15:50",
       "2026-12-30T13:10",
       "2026-12-30T19:30",
@@ -165,6 +175,13 @@
      ]
     },
     {
+     "venue": "Finchley Road O2 Vue",
+     "times": [
+      "2026-12-28T21:15",
+      "2026-12-31T18:35"
+     ]
+    },
+    {
      "venue": "Finsbury Everyman",
      "times": [
       "2026-12-28T20:30"
@@ -173,7 +190,6 @@
     {
      "venue": "Finsbury Picturehouse",
      "times": [
-      "2026-12-26T15:00",
       "2026-12-27T12:00",
       "2027-01-02T12:30",
       "2027-01-05T16:00"
@@ -217,7 +233,8 @@
     {
      "venue": "Hackney Picturehouse",
      "times": [
-      "2026-12-30T13:45"
+      "2026-12-30T13:45",
+      "2027-01-07T17:00"
      ]
     },
     {
@@ -239,7 +256,11 @@
       "2026-12-28T11:20",
       "2026-12-28T18:00",
       "2026-12-31T10:15",
-      "2026-12-31T17:30"
+      "2026-12-31T17:30",
+      "2027-01-04T18:30",
+      "2027-01-05T15:55",
+      "2027-01-07T14:20",
+      "2027-01-07T18:55"
      ]
     },
     {
@@ -269,12 +290,6 @@
      ]
     },
     {
-     "venue": "Ilford Cineworld",
-     "times": [
-      "2026-12-26T18:40"
-     ]
-    },
-    {
      "venue": "Islington Odeon",
      "times": [
       "2026-12-27T10:10"
@@ -284,6 +299,12 @@
      "venue": "Islington Vue",
      "times": [
       "2026-12-31T17:55"
+     ]
+    },
+    {
+     "venue": "King's Cross Everyman",
+     "times": [
+      "2027-01-07T20:15"
      ]
     },
     {
@@ -316,7 +337,8 @@
     {
      "venue": "Leicester Square Vue",
      "times": [
-      "2026-12-31T17:40"
+      "2026-12-31T17:40",
+      "2027-01-07T17:50"
      ]
     },
     {
@@ -340,7 +362,9 @@
     {
      "venue": "Piccadilly Circus Vue",
      "times": [
-      "2026-12-31T18:25"
+      "2026-12-31T16:25",
+      "2026-12-31T18:25",
+      "2027-01-07T18:45"
      ]
     },
     {
@@ -413,6 +437,12 @@
      ]
     },
     {
+     "venue": "Thurrock Vue",
+     "times": [
+      "2026-12-31T17:10"
+     ]
+    },
+    {
      "venue": "Uxbridge Odeon",
      "times": [
       "2026-12-27T20:30",
@@ -440,6 +470,18 @@
      ]
     },
     {
+     "venue": "Watford Vue",
+     "times": [
+      "2026-12-29T12:50",
+      "2026-12-29T16:10",
+      "2026-12-29T17:00",
+      "2026-12-29T19:30",
+      "2026-12-29T22:40",
+      "2026-12-31T17:10",
+      "2027-01-07T16:10"
+     ]
+    },
+    {
      "venue": "West India Quay Cineworld",
      "times": [
       "2026-12-27T12:40",
@@ -464,10 +506,17 @@
       "2026-12-27T21:30",
       "2026-12-31T15:00"
      ]
+    },
+    {
+     "venue": "Wood Green Cineworld",
+     "times": [
+      "2026-12-27T15:30",
+      "2026-12-31T19:50"
+     ]
     }
    ],
    "title": "Avengers: Doomsday",
-   "image": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
    "tmdb": 1003596,
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
    "released": "2026-12-16",
@@ -504,12 +553,6 @@
      "venue": "Acton Odeon",
      "times": [
       "2026-12-30T18:40"
-     ]
-    },
-    {
-     "venue": "Ealing Picturehouse",
-     "times": [
-      "2026-12-26T11:15"
      ]
     },
     {
@@ -560,8 +603,6 @@
     {
      "venue": "Bluewater Showcase",
      "times": [
-      "2026-12-27T17:00",
-      "2026-12-28T20:10",
       "2027-01-06T19:10"
      ]
     },
@@ -569,6 +610,19 @@
      "venue": "Borough Everyman",
      "times": [
       "2026-12-29T09:45"
+     ]
+    },
+    {
+     "venue": "Brixton Picturehouse",
+     "times": [
+      "2027-01-06T17:00"
+     ]
+    },
+    {
+     "venue": "Bromley Vue",
+     "times": [
+      "2026-12-27T11:45",
+      "2026-12-29T15:10"
      ]
     },
     {
@@ -617,7 +671,6 @@
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2026-12-26T12:20",
       "2026-12-31T11:00",
       "2026-12-31T18:30",
       "2027-01-01T20:10",
@@ -678,8 +731,13 @@
     {
      "venue": "Finchley North Vue",
      "times": [
-      "2026-12-26T15:25",
       "2026-12-29T18:10"
+     ]
+    },
+    {
+     "venue": "Finchley Road O2 Vue",
+     "times": [
+      "2026-12-30T14:20"
      ]
     },
     {
@@ -691,7 +749,6 @@
     {
      "venue": "Finsbury Picturehouse",
      "times": [
-      "2026-12-26T16:00",
       "2026-12-28T12:30",
       "2026-12-31T17:10",
       "2027-01-02T13:00",
@@ -702,7 +759,6 @@
     {
      "venue": "Fulham Broadway Vue",
      "times": [
-      "2026-12-26T11:45",
       "2026-12-29T17:25"
      ]
     },
@@ -721,7 +777,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-26T12:15",
       "2026-12-30T19:45",
       "2027-01-05T20:00",
       "2027-01-06T16:15"
@@ -737,7 +792,9 @@
      "venue": "Hackney Picturehouse",
      "times": [
       "2026-12-29T14:00",
-      "2027-01-07T16:50"
+      "2026-12-30T19:45",
+      "2027-01-07T16:50",
+      "2027-01-07T20:10"
      ]
     },
     {
@@ -755,8 +812,8 @@
     {
      "venue": "Harrow Vue",
      "times": [
-      "2026-12-26T11:50",
-      "2026-12-29T18:15"
+      "2026-12-29T18:15",
+      "2027-01-06T15:25"
      ]
     },
     {
@@ -790,12 +847,6 @@
      ]
     },
     {
-     "venue": "Ilford Cineworld",
-     "times": [
-      "2026-12-26T16:10"
-     ]
-    },
-    {
      "venue": "Islington Odeon",
      "times": [
       "2026-12-30T20:00"
@@ -804,7 +855,6 @@
     {
      "venue": "Islington Vue",
      "times": [
-      "2026-12-26T12:10",
       "2026-12-29T17:10"
      ]
     },
@@ -812,6 +862,14 @@
      "venue": "Islington Screen On The Green Everyman",
      "times": [
       "2027-01-07T10:15"
+     ]
+    },
+    {
+     "venue": "Kilburn Kiln Cinema NW6",
+     "times": [
+      "2027-01-02T13:00",
+      "2027-01-06T14:00",
+      "2027-01-07T20:10"
      ]
     },
     {
@@ -848,8 +906,15 @@
     {
      "venue": "Leicester Square Vue",
      "times": [
-      "2026-12-26T21:00",
-      "2026-12-29T15:00"
+      "2026-12-29T15:00",
+      "2027-01-06T12:00"
+     ]
+    },
+    {
+     "venue": "Maida Vale Everyman",
+     "times": [
+      "2027-01-04T13:00",
+      "2027-01-05T10:00"
      ]
     },
     {
@@ -879,7 +944,10 @@
     {
      "venue": "Piccadilly Circus Vue",
      "times": [
-      "2026-12-29T18:50"
+      "2026-12-29T18:50",
+      "2026-12-30T12:00",
+      "2027-01-05T19:40",
+      "2027-01-06T13:00"
      ]
     },
     {
@@ -916,7 +984,6 @@
     {
      "venue": "Shepherds Bush Westfield Vue",
      "times": [
-      "2026-12-26T10:50",
       "2026-12-29T18:30"
      ]
     },
@@ -958,6 +1025,12 @@
       "2027-01-04T12:00",
       "2027-01-05T12:00",
       "2027-01-07T11:00"
+     ]
+    },
+    {
+     "venue": "Thurrock Vue",
+     "times": [
+      "2026-12-29T16:00"
      ]
     },
     {
@@ -1003,9 +1076,13 @@
      "venue": "Waterloo BFI IMAX",
      "times": [
       "2026-12-28T17:00",
-      "2027-01-06T17:00",
-      "2027-01-12T17:00",
-      "2027-01-18T17:00"
+      "2027-01-06T17:00"
+     ]
+    },
+    {
+     "venue": "Watford Vue",
+     "times": [
+      "2027-01-06T14:00"
      ]
     },
     {
@@ -1024,6 +1101,12 @@
      "venue": "Wimbledon Odeon",
      "times": [
       "2026-12-30T18:40"
+     ]
+    },
+    {
+     "venue": "Wood Green Cineworld",
+     "times": [
+      "2026-12-28T20:10"
      ]
     },
     {
@@ -1049,109 +1132,6 @@
      "source": "Metacritic",
      "kind": "Critics",
      "value": "67 / 100"
-    }
-   ]
-  },
-  {
-   "id": "hexed",
-   "page": "https://www.yourlocalcinema.com/hexed.html",
-   "poster": "https://www.yourlocalcinema.com/hexed.jpg",
-   "trailer": "https://www.youtube.com/watch?v=KXO21xZdUaM",
-   "rating": "PG",
-   "runtime": "1h 49m",
-   "blurb": "Billie discovers magical powers that take her into Hexe, the world of witches",
-   "shows": [
-    {
-     "venue": "Hampstead Everyman",
-     "times": [
-      "2026-12-31T09:00",
-      "2027-01-05T09:45"
-     ]
-    }
-   ],
-   "title": "Disney's Hexed",
-   "image": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-   "tmdb": 1538497,
-   "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-   "released": "2026-11-25",
-   "genre": "Animation",
-   "ratings": [
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "69%"
-    }
-   ]
-  },
-  {
-   "id": "fockerinlaw",
-   "page": "https://www.yourlocalcinema.com/fockerinlaw.html",
-   "poster": "https://www.yourlocalcinema.com/fockerinlaw.jpg",
-   "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
-   "rating": "12A",
-   "runtime": "1h 45m",
-   "blurb": "Comedy. FBI hostage negotiator Olivia joins the Focker family. Stars Ben Stiller, Robert De Niro and Ariana Grande",
-   "shows": [
-    {
-     "venue": "Barnet Everyman",
-     "times": [
-      "2027-01-03T10:00"
-     ]
-    },
-    {
-     "venue": "Chelsea Everyman",
-     "times": [
-      "2027-01-04T17:15"
-     ]
-    },
-    {
-     "venue": "Gerrards Cross Everyman",
-     "times": [
-      "2026-12-28T09:30"
-     ]
-    },
-    {
-     "venue": "Haymarket Odeon",
-     "times": [
-      "2026-12-28T17:00"
-     ]
-    },
-    {
-     "venue": "Holloway Odeon",
-     "times": [
-      "2026-12-31T20:30"
-     ]
-    },
-    {
-     "venue": "Islington Odeon",
-     "times": [
-      "2026-12-31T09:40"
-     ]
-    },
-    {
-     "venue": "Islington Vue",
-     "times": [
-      "2026-12-28T18:00"
-     ]
-    },
-    {
-     "venue": "Richmond Odeon",
-     "times": [
-      "2026-12-30T21:30"
-     ]
-    }
-   ],
-   "title": "Focker In-Law",
-   "image": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-   "tmdb": 1400336,
-   "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-   "released": "2026-11-21",
-   "genre": "Comedy",
-   "ratings": [
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "38%"
     }
    ]
   },
@@ -1255,6 +1235,13 @@
      ]
     },
     {
+     "venue": "Enfield Cineworld",
+     "times": [
+      "2027-01-04T17:20",
+      "2027-01-07T20:10"
+     ]
+    },
+    {
      "venue": "Epsom Odeon",
      "times": [
       "2026-12-28T20:40"
@@ -1263,7 +1250,6 @@
     {
      "venue": "Epsom Picturehouse",
      "times": [
-      "2026-12-26T20:00",
       "2026-12-28T10:30"
      ]
     },
@@ -1274,9 +1260,21 @@
      ]
     },
     {
+     "venue": "Feltham Cineworld",
+     "times": [
+      "2027-01-07T16:50"
+     ]
+    },
+    {
      "venue": "Finchley North Vue",
      "times": [
       "2026-12-27T12:35"
+     ]
+    },
+    {
+     "venue": "Finchley Road O2 Vue",
+     "times": [
+      "2026-12-29T18:25"
      ]
     },
     {
@@ -1312,13 +1310,17 @@
     {
      "venue": "Greenwich O2 Cineworld",
      "times": [
-      "2026-12-27T15:30"
+      "2026-12-27T15:30",
+      "2027-01-03T14:50",
+      "2027-01-07T14:50"
      ]
     },
     {
      "venue": "Harrow Vue",
      "times": [
-      "2026-12-27T12:30"
+      "2026-12-27T12:30",
+      "2027-01-02T12:00",
+      "2027-01-05T18:45"
      ]
     },
     {
@@ -1331,6 +1333,13 @@
      "venue": "Holloway Odeon",
      "times": [
       "2026-12-29T20:45"
+     ]
+    },
+    {
+     "venue": "Hounslow Cineworld",
+     "times": [
+      "2027-01-03T14:10",
+      "2027-01-04T17:00"
      ]
     },
     {
@@ -1355,13 +1364,20 @@
     {
      "venue": "Leicester Square Cineworld",
      "times": [
-      "2026-12-27T14:50"
+      "2026-12-27T14:50",
+      "2027-01-02T08:50",
+      "2027-01-03T08:50",
+      "2027-01-03T11:40",
+      "2027-01-04T17:20",
+      "2027-01-07T17:20"
      ]
     },
     {
      "venue": "Leicester Square Vue",
      "times": [
-      "2026-12-27T16:15"
+      "2026-12-27T16:15",
+      "2027-01-02T14:45",
+      "2027-01-05T19:40"
      ]
     },
     {
@@ -1380,7 +1396,11 @@
     {
      "venue": "Piccadilly Circus Vue",
      "times": [
-      "2026-12-27T15:00"
+      "2026-12-27T10:00",
+      "2026-12-27T15:00",
+      "2026-12-27T18:00",
+      "2027-01-03T10:15",
+      "2027-01-05T18:15"
      ]
     },
     {
@@ -1446,6 +1466,13 @@
      ]
     },
     {
+     "venue": "Thurrock Vue",
+     "times": [
+      "2026-12-27T13:00",
+      "2026-12-28T20:30"
+     ]
+    },
+    {
      "venue": "Tottenham Court Rd Odeon",
      "times": [
       "2026-12-27T20:30",
@@ -1456,14 +1483,7 @@
     {
      "venue": "Uxbridge Odeon",
      "times": [
-      "2026-12-28T20:40",
       "2026-12-28T20:50"
-     ]
-    },
-    {
-     "venue": "Victoria Curzon",
-     "times": [
-      "2026-12-26T13:45"
      ]
     },
     {
@@ -1476,13 +1496,24 @@
     {
      "venue": "Wandsworth Cineworld",
      "times": [
-      "2026-12-27T12:00"
+      "2026-12-27T12:00",
+      "2027-01-03T12:20",
+      "2027-01-07T17:30"
      ]
     },
     {
      "venue": "Watford Cineworld",
      "times": [
-      "2026-12-27T14:50"
+      "2026-12-27T14:50",
+      "2027-01-03T13:10"
+     ]
+    },
+    {
+     "venue": "Watford Vue",
+     "times": [
+      "2026-12-27T12:30",
+      "2027-01-02T12:40",
+      "2027-01-05T18:05"
      ]
     },
     {
@@ -1513,9 +1544,15 @@
      ]
     },
     {
+     "venue": "Wood Green Cineworld",
+     "times": [
+      "2027-01-07T17:20"
+     ]
+    },
+    {
      "venue": "Wood Green Vue",
      "times": [
-      "2026-12-27T16:05"
+      "2026-12-27T15:55"
      ]
     }
    ],
@@ -1525,6 +1562,155 @@
    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
    "released": "2026-12-23",
    "genre": "Adventure"
+  },
+  {
+   "id": "hexed",
+   "page": "https://www.yourlocalcinema.com/hexed.html",
+   "poster": "https://www.yourlocalcinema.com/hexed.jpg",
+   "trailer": "https://www.youtube.com/watch?v=KXO21xZdUaM",
+   "rating": "PG",
+   "runtime": "1h 49m",
+   "blurb": "Billie discovers magical powers that take her into Hexe, the world of witches",
+   "shows": [
+    {
+     "venue": "Hampstead Everyman",
+     "times": [
+      "2026-12-31T09:00",
+      "2027-01-05T09:45"
+     ]
+    }
+   ],
+   "title": "Disney's Hexed",
+   "image": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+   "tmdb": 1538497,
+   "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+   "released": "2026-11-25",
+   "genre": "Animation",
+   "ratings": [
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "69%"
+    }
+   ]
+  },
+  {
+   "id": "thehungergames",
+   "page": "https://www.yourlocalcinema.com/thehungergames.html",
+   "poster": "https://www.yourlocalcinema.com/thehungergames.jpg",
+   "trailer": "https://www.youtube.com/watch?v=utqe5NB5uwA",
+   "rating": "12A",
+   "runtime": "2h 38m",
+   "blurb": "Prequel set 24 years before the events of The Hunger Games",
+   "shows": [
+    {
+     "venue": "Borehamwood Reel",
+     "times": [
+      "2026-11-24T16:40"
+     ]
+    },
+    {
+     "venue": "Sidcup Castle",
+     "times": [
+      "2026-12-14T16:40"
+     ]
+    }
+   ],
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "image": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+   "tmdb": 1300968,
+   "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+   "released": "2026-11-18",
+   "genre": "Science Fiction",
+   "ratings": [
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "7.6 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "67%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "56 / 100"
+    }
+   ]
+  },
+  {
+   "id": "fockerinlaw",
+   "page": "https://www.yourlocalcinema.com/fockerinlaw.html",
+   "poster": "https://www.yourlocalcinema.com/fockerinlaw.jpg",
+   "trailer": "https://www.youtube.com/watch?v=vyISuWUWcFs",
+   "rating": "12A",
+   "runtime": "1h 45m",
+   "blurb": "Comedy. FBI hostage negotiator Olivia joins the Focker family. Stars Ben Stiller, Robert De Niro and Ariana Grande",
+   "shows": [
+    {
+     "venue": "Barnet Everyman",
+     "times": [
+      "2027-01-03T10:00"
+     ]
+    },
+    {
+     "venue": "Chelsea Everyman",
+     "times": [
+      "2027-01-04T17:15"
+     ]
+    },
+    {
+     "venue": "Gerrards Cross Everyman",
+     "times": [
+      "2026-12-28T09:30"
+     ]
+    },
+    {
+     "venue": "Haymarket Odeon",
+     "times": [
+      "2026-12-28T17:00"
+     ]
+    },
+    {
+     "venue": "Holloway Odeon",
+     "times": [
+      "2026-12-31T20:30"
+     ]
+    },
+    {
+     "venue": "Islington Odeon",
+     "times": [
+      "2026-12-31T09:40"
+     ]
+    },
+    {
+     "venue": "Islington Vue",
+     "times": [
+      "2026-12-28T18:00"
+     ]
+    },
+    {
+     "venue": "Richmond Odeon",
+     "times": [
+      "2026-12-30T21:30"
+     ]
+    }
+   ],
+   "title": "Focker In-Law",
+   "image": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+   "tmdb": 1400336,
+   "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+   "released": "2026-11-21",
+   "genre": "Comedy",
+   "ratings": [
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "38%"
+    }
+   ]
   },
   {
    "id": "werwulf",
@@ -1571,7 +1757,9 @@
     {
      "venue": "Bexleyheath Cineworld",
      "times": [
-      "2027-01-04T17:10"
+      "2027-01-03T15:40",
+      "2027-01-04T17:10",
+      "2027-01-04T20:00"
      ]
     },
     {
@@ -1585,6 +1773,12 @@
      "venue": "Borough Everyman",
      "times": [
       "2027-01-05T17:15"
+     ]
+    },
+    {
+     "venue": "Brixton Picturehouse",
+     "times": [
+      "2027-01-05T11:40"
      ]
     },
     {
@@ -1632,6 +1826,12 @@
      ]
     },
     {
+     "venue": "Enfield Cineworld",
+     "times": [
+      "2027-01-03T12:00"
+     ]
+    },
+    {
      "venue": "Epsom Picturehouse",
      "times": [
       "2027-01-04T20:20",
@@ -1647,7 +1847,14 @@
     {
      "venue": "Feltham Cineworld",
      "times": [
+      "2027-01-01T17:10",
       "2027-01-03T17:10"
+     ]
+    },
+    {
+     "venue": "Finsbury Everyman",
+     "times": [
+      "2027-01-07T14:30"
      ]
     },
     {
@@ -1709,9 +1916,21 @@
      ]
     },
     {
+     "venue": "King's Cross Everyman",
+     "times": [
+      "2027-01-04T12:45"
+     ]
+    },
+    {
      "venue": "Leicester Square Cineworld",
      "times": [
       "2027-01-05T14:20"
+     ]
+    },
+    {
+     "venue": "Maida Vale Everyman",
+     "times": [
+      "2027-01-07T20:45"
      ]
     },
     {
@@ -1746,9 +1965,20 @@
      ]
     },
     {
+     "venue": "Wandsworth Cineworld",
+     "times": [
+      "2027-01-04T17:40"
+     ]
+    },
+    {
      "venue": "Watford Cineworld",
      "times": [
-      "2027-01-04T14:20"
+      "2027-01-04T12:50",
+      "2027-01-04T14:20",
+      "2027-01-04T18:40",
+      "2027-01-05T12:50",
+      "2027-01-06T12:50",
+      "2027-01-07T12:50"
      ]
     },
     {
@@ -1773,6 +2003,7 @@
     {
      "venue": "Wood Green Cineworld",
      "times": [
+      "2027-01-03T15:50",
       "2027-01-04T14:20"
      ]
     }
@@ -1814,6 +2045,12 @@
      ]
     },
     {
+     "venue": "Brixton Picturehouse",
+     "times": [
+      "2026-12-29T12:00"
+     ]
+    },
+    {
      "venue": "Chelsea Everyman",
      "times": [
       "2027-01-05T10:30"
@@ -1822,7 +2059,6 @@
     {
      "venue": "Greenwich Picturehouse",
      "times": [
-      "2026-12-26T15:45",
       "2026-12-28T16:30",
       "2027-01-07T15:50"
      ]
@@ -1911,6 +2147,12 @@
      ]
     },
     {
+     "venue": "Covent Garden Garden cinema",
+     "times": [
+      "2027-01-11T15:35"
+     ]
+    },
+    {
      "venue": "Greenwich O2 Cineworld",
      "times": [
       "2027-01-11T14:40"
@@ -1920,6 +2162,13 @@
      "venue": "Kensal Rise Lexi",
      "times": [
       "2027-01-13T18:00"
+     ]
+    },
+    {
+     "venue": "Kilburn Kiln Cinema NW6",
+     "times": [
+      "2027-01-16T15:30",
+      "2027-01-20T13:30"
      ]
     },
     {
@@ -1955,6 +2204,243 @@
    ]
   },
   {
+   "id": "thedebut",
+   "page": "https://www.yourlocalcinema.com/thedebut.html",
+   "poster": "https://www.yourlocalcinema.com/thedebut.jpg",
+   "trailer": "https://www.youtube.com/watch?v=clyzHmBx43E",
+   "rating": "15",
+   "runtime": "1h 45m",
+   "blurb": "A shy woman is unexpectedly cast in a local theatre musical",
+   "shows": [
+    {
+     "venue": "Kilburn Kiln Cinema NW6",
+     "times": [
+      "2027-01-15T15:00",
+      "2027-01-20T15:50",
+      "2027-01-23T12:30",
+      "2027-01-27T13:30",
+      "2027-01-27T20:35"
+     ]
+    }
+   ],
+   "title": "The Debut",
+   "image": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+   "tmdb": 1391239,
+   "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+   "released": "2026-12-10",
+   "genre": "Music"
+  },
+  {
+   "id": "papertiger",
+   "page": "https://www.yourlocalcinema.com/papertiger.html",
+   "poster": "https://www.yourlocalcinema.com/papertiger.jpg",
+   "trailer": "https://www.youtube.com/watch?v=MLwTyQOhBkw",
+   "rating": "15",
+   "runtime": "2h",
+   "blurb": "Two brothers get entangled in a dangerous Russian mafia scheme that terrorizes their family",
+   "shows": [
+    {
+     "venue": "Acton Act One",
+     "times": [
+      "2027-01-06T20:20"
+     ]
+    },
+    {
+     "venue": "Ealing Picturehouse",
+     "times": [
+      "2027-01-03T14:40"
+     ]
+    },
+    {
+     "venue": "Barbican Centre Barbican",
+     "times": [
+      "2026-12-29T17:30",
+      "2027-01-02T17:35",
+      "2027-01-03T14:50",
+      "2027-01-05T17:50"
+     ]
+    },
+    {
+     "venue": "Barnet Everyman",
+     "times": [
+      "2026-12-30T10:30",
+      "2027-01-07T21:15"
+     ]
+    },
+    {
+     "venue": "Belsize Park Everyman",
+     "times": [
+      "2026-12-29T17:30"
+     ]
+    },
+    {
+     "venue": "Brixton Picturehouse",
+     "times": [
+      "2027-01-07T14:45"
+     ]
+    },
+    {
+     "venue": "Camden Curzon",
+     "times": [
+      "2026-12-31T14:50"
+     ]
+    },
+    {
+     "venue": "Covent Garden Garden cinema",
+     "times": [
+      "2027-01-04T17:40"
+     ]
+    },
+    {
+     "venue": "Crouch End Picturehouse",
+     "times": [
+      "2026-12-30T20:10",
+      "2027-01-03T20:00",
+      "2027-01-07T12:40"
+     ]
+    },
+    {
+     "venue": "Epsom Picturehouse",
+     "times": [
+      "2026-12-28T20:30",
+      "2027-01-02T17:15",
+      "2027-01-04T13:20"
+     ]
+    },
+    {
+     "venue": "Esher Everyman",
+     "times": [
+      "2027-01-07T20:50"
+     ]
+    },
+    {
+     "venue": "Finsbury Everyman",
+     "times": [
+      "2027-01-06T17:30"
+     ]
+    },
+    {
+     "venue": "Greenwich Picturehouse",
+     "times": [
+      "2026-12-29T20:30",
+      "2027-01-02T14:30"
+     ]
+    },
+    {
+     "venue": "Hackney Castle",
+     "times": [
+      "2027-01-04T12:50"
+     ]
+    },
+    {
+     "venue": "Hackney Picturehouse",
+     "times": [
+      "2027-01-06T14:20"
+     ]
+    },
+    {
+     "venue": "Kilburn Kiln Cinema NW6",
+     "times": [
+      "2027-01-09T12:30",
+      "2027-01-12T17:00",
+      "2027-01-14T16:30"
+     ]
+    },
+    {
+     "venue": "King's Cross Everyman",
+     "times": [
+      "2026-12-30T21:15",
+      "2027-01-04T11:00"
+     ]
+    },
+    {
+     "venue": "Kingston Curzon",
+     "times": [
+      "2026-12-31T14:30"
+     ]
+    },
+    {
+     "venue": "Muswell Hill Everyman",
+     "times": [
+      "2027-01-06T14:00"
+     ]
+    },
+    {
+     "venue": "Notting Hill Electric",
+     "times": [
+      "2027-01-05T14:00"
+     ]
+    },
+    {
+     "venue": "Notting Hill Picturehouse",
+     "times": [
+      "2027-01-02T11:45"
+     ]
+    },
+    {
+     "venue": "Regent Street Cinema",
+     "times": [
+      "2027-01-06T17:00"
+     ]
+    },
+    {
+     "venue": "Richmond Curzon",
+     "times": [
+      "2026-12-28T11:20",
+      "2026-12-30T17:30"
+     ]
+    },
+    {
+     "venue": "Sidcup Castle",
+     "times": [
+      "2027-01-04T14:00"
+     ]
+    },
+    {
+     "venue": "The Whiteley W1 Everyman",
+     "times": [
+      "2027-01-05T10:15"
+     ]
+    },
+    {
+     "venue": "Walthamstow Forest Cinema",
+     "times": [
+      "2027-01-05T17:15",
+      "2027-01-07T17:15"
+     ]
+    },
+    {
+     "venue": "Whitechapel Genesis",
+     "times": [
+      "2027-01-05T17:50"
+     ]
+    }
+   ],
+   "title": "Paper Tiger",
+   "image": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+   "tmdb": 1381273,
+   "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+   "released": "2026-11-13",
+   "genre": "Crime",
+   "ratings": [
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "7.0 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "87%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "79 / 100"
+    }
+   ]
+  },
+  {
    "id": "angrybirds",
    "page": "https://www.yourlocalcinema.com/angrybirds.html",
    "poster": "https://www.yourlocalcinema.com/angrybirds.jpg",
@@ -1981,6 +2467,12 @@
      "times": [
       "2026-12-31T12:00",
       "2027-01-02T11:45"
+     ]
+    },
+    {
+     "venue": "Bromley Vue",
+     "times": [
+      "2026-12-30T16:00"
      ]
     },
     {
@@ -2041,6 +2533,18 @@
      ]
     },
     {
+     "venue": "Finchley Road O2 Vue",
+     "times": [
+      "2026-12-27T17:20"
+     ]
+    },
+    {
+     "venue": "Fulham Broadway Vue",
+     "times": [
+      "2026-12-30T12:15"
+     ]
+    },
+    {
      "venue": "Greenwich Odeon",
      "times": [
       "2026-12-27T11:40",
@@ -2050,7 +2554,8 @@
     {
      "venue": "Harrow Vue",
      "times": [
-      "2026-12-30T12:15"
+      "2026-12-30T12:15",
+      "2027-01-03T15:45"
      ]
     },
     {
@@ -2082,7 +2587,8 @@
     {
      "venue": "Leicester Square Vue",
      "times": [
-      "2026-12-30T14:40"
+      "2026-12-30T14:40",
+      "2027-01-03T14:20"
      ]
     },
     {
@@ -2094,13 +2600,21 @@
     {
      "venue": "Piccadilly Circus Vue",
      "times": [
-      "2026-12-30T12:30"
+      "2026-12-30T12:30",
+      "2027-01-03T13:15",
+      "2027-01-06T13:00"
      ]
     },
     {
      "venue": "Richmond Odeon",
      "times": [
       "2026-12-27T10:30"
+     ]
+    },
+    {
+     "venue": "Shepherds Bush Westfield Vue",
+     "times": [
+      "2026-12-30T09:40"
      ]
     },
     {
@@ -2113,9 +2627,14 @@
     {
      "venue": "Streatham Odeon",
      "times": [
-      "2026-12-27T11:40",
       "2026-12-29T11:40",
       "2026-12-31T11:40"
+     ]
+    },
+    {
+     "venue": "Thurrock Vue",
+     "times": [
+      "2026-12-30T13:15"
      ]
     },
     {
@@ -2123,6 +2642,13 @@
      "times": [
       "2026-12-27T11:40",
       "2026-12-29T11:40"
+     ]
+    },
+    {
+     "venue": "Watford Vue",
+     "times": [
+      "2026-12-30T14:40",
+      "2027-01-03T13:25"
      ]
     },
     {
@@ -2270,6 +2796,46 @@
    ]
   },
   {
+   "id": "forgottenisland",
+   "page": "https://www.yourlocalcinema.com/more.html",
+   "poster": "https://www.yourlocalcinema.com/forgottenisland.jpg",
+   "trailer": "https://www.youtube.com/watch?v=a8RHqN93qfo",
+   "rating": "PG",
+   "runtime": "1h 49m",
+   "blurb": "Two best friends become stranded on the mystical world of Nakali",
+   "shows": [
+    {
+     "venue": "Sutton Surrey Omniplex",
+     "times": [
+      "2026-12-27T10:15"
+     ]
+    }
+   ],
+   "title": "Forgotten Island",
+   "image": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
+   "tmdb": 1465063,
+   "overview": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
+   "released": "2026-09-10",
+   "genre": "Animation",
+   "ratings": [
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "7.4 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "93%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "74 / 100"
+    }
+   ]
+  },
+  {
    "id": "iseebuildings",
    "page": "https://www.yourlocalcinema.com/more.html",
    "poster": "https://www.yourlocalcinema.com/iseebuildings.jpg",
@@ -2370,46 +2936,6 @@
    ]
   },
   {
-   "id": "forgottenisland",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/forgottenisland.jpg",
-   "trailer": "https://www.youtube.com/watch?v=a8RHqN93qfo",
-   "rating": "PG",
-   "runtime": "1h 49m",
-   "blurb": "Two best friends become stranded on the mystical world of Nakali",
-   "shows": [
-    {
-     "venue": "Sutton Surrey Omniplex",
-     "times": [
-      "2026-12-27T10:15"
-     ]
-    }
-   ],
-   "title": "Forgotten Island",
-   "image": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
-   "tmdb": 1465063,
-   "overview": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
-   "released": "2026-09-10",
-   "genre": "Animation",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "kind": "",
-     "value": "7.4 / 10"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "93%"
-    },
-    {
-     "source": "Metacritic",
-     "kind": "Critics",
-     "value": "74 / 100"
-    }
-   ]
-  },
-  {
    "id": "elsinore",
    "page": "https://www.yourlocalcinema.com/more.html",
    "poster": "https://www.yourlocalcinema.com/elsinore.jpg",
@@ -2446,46 +2972,6 @@
      "source": "Metacritic",
      "kind": "Critics",
      "value": "74 / 100"
-    }
-   ]
-  },
-  {
-   "id": "papertiger",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/papertiger.jpg",
-   "trailer": "https://www.youtube.com/watch?v=MLwTyQOhBkw",
-   "rating": "15",
-   "runtime": "2h",
-   "blurb": "Two brothers get entangled in a dangerous Russian mafia scheme that terrorizes their family",
-   "shows": [
-    {
-     "venue": "Acton Act One",
-     "times": [
-      "2027-01-06T20:20"
-     ]
-    }
-   ],
-   "title": "Paper Tiger",
-   "image": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-   "tmdb": 1381273,
-   "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-   "released": "2026-11-13",
-   "genre": "Crime",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "kind": "",
-     "value": "7.0 / 10"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "87%"
-    },
-    {
-     "source": "Metacritic",
-     "kind": "Critics",
-     "value": "79 / 100"
     }
    ]
   }
