@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-27",
  "events": [
+  {
+   "id": "kazuo-ishiguro",
+   "found": "2026-12-27",
+   "title": "Kazuo Ishiguro launches his new novel",
+   "tags": [
+    "Talk",
+    "Books"
+   ],
+   "url": "https://www.southbankcentre.co.uk/whats-on/kazuo-ishiguro-miss-lambert-steps-aboard-danger/",
+   "lede": "The Nobel Prize-winning author of Never Let Me Go and The Remains of the Day presents Miss Lambert Steps Aboard Danger, a mystery set in London in 1938.",
+   "start": "2027-03-07T16:00",
+   "when": "Sun 7 Mar, 4pm, Queen Elizabeth Hall. £35 to £50.19 for the seats still left.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "last few tickets, according to the Southbank Centre."
+    ],
+    [
+     "Price",
+     "the dearest seats include a copy of the book. With any other ticket you can add it for £15.19."
+    ],
+    [
+     "Good to know",
+     "it runs about 1 hour 15 minutes, for ages 15 and over. Books must be collected on the day."
+    ]
+   ],
+   "site": "Southbank Centre",
+   "pos": "50% 25%",
+   "order": 1,
+   "place": "Queen Elizabeth Hall",
+   "map": "Queen Elizabeth Hall, Southbank Centre, London"
+  },
+  {
+   "id": "somewhere-soul",
+   "found": "2026-12-26",
+   "title": "Somewhere Soul all night long",
+   "tags": [
+    "DJ set",
+    "Soul",
+    "Funk"
+   ],
+   "url": "https://ra.co/events/2581281",
+   "lede": "One DJ plays the whole night, moving through Afro funk, Brazilian boogie, Middle Eastern disco, soulful house and jazz dance.",
+   "start": "2027-01-22T22:30",
+   "end": "2027-01-23T03:00",
+   "when": "Fri 22 Jan, 10:30pm to 3am, The Jazz Cafe, Camden. £12 to £28.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale, but I couldn't see how many are left. Prices go up on Fri 1 Jan at 12pm."
+    ],
+    [
+     "Needs",
+     "18 and over."
+    ]
+   ],
+   "site": "Resident Advisor",
+   "order": 1,
+   "place": "The Jazz Cafe, Camden",
+   "map": "The Jazz Cafe, Camden, London"
+  },
+  {
+   "id": "todd-terje",
+   "found": "2026-12-26",
+   "title": "Todd Terje at KOKO",
+   "tags": [
+    "Club night",
+    "Electronic"
+   ],
+   "url": "https://www.koko.co.uk/events/todd-terje",
+   "lede": "The Norwegian disco producer behind Inspector Norse plays KOKO's theatre.",
+   "start": "2027-01-30T22:00",
+   "end": "2027-01-31T05:00",
+   "when": "Sat 30 Jan, 10pm to 5am, KOKO, Camden. From £25.20 to arrive any time, or from £13.60 if you're in by 10:30pm.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale, with the cheapest batch still available on 27 December."
+    ],
+    [
+     "Good to know",
+     "KOKO doesn't say whether it's a DJ set or a live show."
+    ],
+    [
+     "Needs",
+     "physical photo ID, 19 and over. Last entry is 3am, and you can't go back in. Resale only through See Tickets, RA or DICE."
+    ]
+   ],
+   "site": "KOKO",
+   "order": 2,
+   "place": "KOKO, Camden",
+   "map": "KOKO, Camden High Street, London"
+  },
+  {
+   "id": "anya-hindmarch",
+   "found": "2026-12-25",
+   "title": "An Evening with Anya Hindmarch",
+   "tags": [
+    "Talk",
+    "Design",
+    "Fashion"
+   ],
+   "url": "https://beta.designmuseum.org/whats-on/talks-courses-and-workshops/an-evening-with-anya-hindmarch",
+   "lede": "The designer on building her accessories brand since 1987, and the role of humour and curiosity in design, with the Design Museum's Lucia Savi.",
+   "start": "2027-02-09T19:00",
+   "end": "2027-02-09T20:20",
+   "when": "Tue 9 Feb, 7pm to 8:20pm, Design Museum, Kensington. £29, or £49 for the first three rows.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale, but I couldn't see how many are left."
+    ],
+    [
+     "Price",
+     "students pay £28. Members pay £27, or £45 for the first three rows."
+    ],
+    [
+     "Good to know",
+     "tickets can't be refunded or exchanged."
+    ]
+   ],
+   "site": "Design Museum",
+   "order": 1,
+   "place": "Design Museum, Kensington",
+   "map": "Design Museum, 224-238 Kensington High Street, London"
+  },
   {
    "id": "rhythm-section-nye",
    "found": "2026-12-24",
@@ -13,7 +143,7 @@
    "lede": "Bradley Zero's yearly party moves to EartH for the first time, with house, disco and a line-up of friends kept secret until the night.",
    "start": "2026-12-31T22:00",
    "end": "2027-01-01T05:00",
-   "when": "Thu 31 Dec, 10pm to 5am, EartH, Dalston. From £30 on DICE.",
+   "when": "Thu 31 Dec, 10pm to 5am, EartH, Dalston. From £28 on DICE.",
    "status": "on sale",
    "facts": [
     [
@@ -22,7 +152,7 @@
     ],
     [
      "Changed",
-     "first listed from £15, which RA's page still says, but DICE starts at £30."
+     "first listed from £15. DICE started at £28 on 27 December."
     ],
     [
      "Good to know",
@@ -458,7 +588,7 @@
    "facts": [
     [
      "Tickets",
-     "this added early show is on sale, with 128 left on 24 December. The 8:30pm show is out of stock."
+     "this added early show is on sale, with 120 left on 27 December. The 8:30pm show is out of stock."
     ],
     [
      "Also",

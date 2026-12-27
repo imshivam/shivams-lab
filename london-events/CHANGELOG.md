@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 27 December 2026
+- Evening update: added four finds from the last three days: Kazuo Ishiguro at the Queen Elizabeth Hall (last few tickets), Somewhere Soul at the Jazz Cafe, Todd Terje at KOKO, and Anya Hindmarch at the Design Museum. All on sale. Rhythm Section's New Year's Eve tickets now start at £28 on DICE, and Hot Chip's early show has 120 tickets left. No other on-sale event in the next three weeks has sold out or moved.
+
 ## 24 December 2026
 - Evening update: added two finds, Rhythm Section's New Year's Eve party at EartH and Theo Parrish all night long at KOKO. Both on sale. Theo Parrish's cheapest tickets have gone, and DICE's New Year's Eve tickets start at £30, not £15. Hot Chip's early show has 128 tickets left. The other on-sale events in the next three weeks haven't changed.
 
