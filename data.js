@@ -5,6 +5,33 @@ window.LAB_UPDATED = "2026-12-27";
 
 window.PROJECTS = [
   {
+    id: "ai-design-playground",
+    tint: ["#FFE98F", "#FFD43B"],
+    tintDark: ["#2A2F6B", "#171B45"],
+    name: "AI Design Playground",
+    kind: "web",
+    platform: "Web page, phone and Mac",
+    tagline: "Six ways to play with what AI can do in app design.",
+    about:
+      "Three things to try with AI designing apps, and three with AI working inside them. Each opens with a saved example, says when the AI goes wrong, and links to a source. The live version runs in Claude, where you can describe your own app, sketch it by hand or have a screenshot critiqued.",
+    highlights: [
+      "Words or a hand-drawn sketch become a working screen",
+      "A critique pinned to the screen, then the fixed version",
+      "Answers built from interface parts instead of text",
+      "A form that shows what it guessed, and an assistant that asks first",
+    ],
+    made: "December 2026",
+    updated: "2026-12-27",
+    version: "1.0",
+    stack: "HTML, CSS, JavaScript, Claude",
+    where: "~/Documents/ai-design-playground",
+    icon: "aiDesignPlayground",
+    links: [
+      { label: "Open Playground", url: "https://imshivam.github.io/shivams-lab/ai-design-playground/", primary: true },
+      { label: "Live Version in Claude", url: "https://claude.ai/artifact/GhVggJm5z8kwA37E8crFj3" },
+    ],
+  },
+  {
     id: "flight-tracker",
     private: true,
     tint: ["#CFE3F7", "#7FB2E5"],

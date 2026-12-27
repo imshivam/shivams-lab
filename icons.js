@@ -22,6 +22,13 @@
     `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
 
   const ICONS = {
+    aiDesignPlayground: (u) => `
+      <rect width="50" height="100" fill="#FFD43B"/>
+      <rect x="50" width="50" height="100" fill="#2344E0"/>
+      <rect x="27" y="14" width="46" height="72" rx="9" fill="#fff"/>
+      <rect x="34" y="23" width="32" height="24" rx="4" fill="#111318"/>
+      <rect x="34" y="54" width="32" height="5" rx="2.5" fill="#111318"/>
+      <circle cx="50" cy="73" r="6" fill="#FF5A3C"/>`,
     flightTracker: (u) => `
       <defs>${lg(u + "b", "#0F4F94", "#08294D")}</defs>
       <rect width="100" height="100" fill="url(#${u}b)"/>

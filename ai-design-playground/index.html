@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>AI design playground</title>
+<meta name="claude:search" content="A playground for seeing what AI can do in mobile and web app design. Six interactive demos: describe an app and get a working screen, sketch one by hand, get a screen critiqued and fixed, see answers built from interface parts, talk to fill in a form, and let an assistant change a calendar with your approval. Yellow and blue halves, with live answers from Claude and saved examples.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="home">
+  <header class="intro"><h1>AI design playground</h1><p id="introline">Six things to try. Each opens with a saved example, then you change it.</p></header>
+  <div class="halves">
+    <section class="half a"><h2>AI designs apps</h2><nav id="listA" aria-label="AI designs apps"></nav></section>
+    <section class="half b"><h2>AI inside apps</h2><nav id="listB" aria-label="AI inside apps"></nav></section>
+  </div>
+</main>
+<main id="demo" hidden></main>
+<div id="pill"><span></span><button type="button" class="soft">Stop</button></div>
+<script src="examples.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

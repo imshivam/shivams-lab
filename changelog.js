@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.23",
+    date: "2026-12-27",
+    title: "AI Design Playground",
+    summary: "A place to try what AI can do in mobile and web app design.",
+    changes: [
+      "Added AI Design Playground, with six things to try. The page here plays saved examples, and the live version runs in Claude.",
+    ],
+    why: "Shivam wanted to see, understand and play with what AI can do in app design.",
+    shots: [],
+  },
+  {
     version: "2.22",
     date: "2026-12-27",
     title: "Two widgets",
