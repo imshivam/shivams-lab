@@ -1,5 +1,13 @@
 # AI Creative Playground changelog
 
+## 27 December 2026 (later)
+- 2.0: rebuilt around the edge of what AI can do today. Shivam found the first version "below basic": it only showed what Claude can draw or write unaided, in one go.
+- One storm, made three ways: Claude's quick drawing, a live storm Claude wrote as maths (steer it, calm it, call lightning, turn the sound on), and a film shot Claude directed using other AI models.
+- The edge in each field: film, action, worlds, voice, song, pictures, 3D and games. Each has one strong film from the maker, what Claude manages alone, how far it gets with help, and what's still weak, with sources. Shivam asked for examples Claude can't do alone but can reach with other tools.
+- The still was made with Z-Image Turbo and the shot and its sound with LTX-2.5, on free public demos. MiniMax H3 was left out because its licence doesn't cover the UK.
+- The free daily allowance ended after one shot. A second still, the keeper, is ready to be filmed.
+- The first version moved to `basics/`, linked at the foot of the page.
+
 ## 27 December 2026
 - 1.0: one idea, made in eight creative fields: drawing, music, writing, poster, motion, 3D, game and app screen. Shivam wanted a playground to see, understand and play with what AI can do in different kinds of creative work.
 - One idea runs through every field, so the results can be compared.

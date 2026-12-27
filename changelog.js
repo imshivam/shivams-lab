@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.25",
+    date: "2026-12-27",
+    title: "AI Creative Playground 2.0",
+    summary: "Rebuilt to show the edge of AI in creative work.",
+    changes: [
+      "AI Creative Playground 2.0: a live storm to steer, a film shot Claude directed with other AI models, and the strongest work in eight fields. The first version is still there, linked at the foot of the page.",
+    ],
+    why: "Shivam found the first version too basic and wanted to see what the technology can really do now, including where Claude needs help from other tools.",
+    shots: [],
+  },
+  {
     version: "2.24",
     date: "2026-12-27",
     title: "AI Creative Playground",
