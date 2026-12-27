@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.29",
+    date: "2026-12-27",
+    title: "The Missing Milk 2.0",
+    summary: "The same story, told one picture at a time.",
+    changes: [
+      "The Missing Milk 2.0: every screen now has one sentence, one picture and one button. True stories about real companies each get their own screen.",
+    ],
+    why: "The first version put too much on one screen, so it was hard to know where to look.",
+    shots: [],
+  },
+  {
     version: "2.28",
     date: "2026-12-27",
     title: "AI Creative Playground 3.0",

@@ -1,5 +1,14 @@
 # The Missing Milk: changelog
 
+## 2.0, 27 December 2026
+
+- Rebuilt as a picture story: one sentence, one picture and one button at a time. The tabs, side columns and second button are gone.
+- Each true story about a real company has its own yellow screen, after the scene it belongs to.
+- You can still try the app, look for the mistake and spot the odd customer. Trying is optional, and the button always moves the story on.
+- Version 1.0 is kept in `v1/` to compare.
+
+Why: Shivam couldn't get past the first desk in 1.0. Too many things asked for attention at once, so he had no idea where to look.
+
 ## 1.0, 27 December 2026
 
 - One complaint about missing milk travels through a made-up grocery delivery company. At eight desks (customer support, product manager, designer, engineer, tester, going live, marketing, finance) you hand the job to AI and see the work it produces.
