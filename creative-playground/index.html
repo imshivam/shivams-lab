@@ -4,66 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AI Creative Playground</title>
-<meta name="description" content="What AI can do in creative work today: what Claude manages alone, and where it gets to with other tools.">
-<meta name="theme-color" content="#070b0e">
+<meta name="description" content="Nine creative fields, and what AI can make in each. Open one and play with it.">
+<meta name="theme-color" content="#0b0c10">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main>
-  <section class="stage" id="stage" data-way="pushed" aria-labelledby="title">
-    <img class="layer" id="onego" src="edge/one-go.svg" alt="A flat drawing of a lighthouse in a storm">
-    <canvas class="layer" id="storm" role="img" aria-label="A live storm at sea around a lighthouse. Drag to look around."></canvas>
-    <video class="layer" id="film" src="edge/film.mp4" poster="edge/still.jpg" muted loop playsinline preload="metadata" aria-label="A wave breaking over a lighthouse at night"></video>
-    <div class="shade"></div>
-    <div class="over">
-      <h1 id="title">One storm, made three ways</h1>
-      <p id="caption" aria-live="polite"></p>
-      <div class="ways" role="group" aria-label="Ways of making it">
-        <button type="button" data-way="onego">Claude, quick</button>
-        <button type="button" data-way="pushed">Claude, pushed</button>
-        <button type="button" data-way="film">With film AI</button>
-      </div>
-      <div class="tools">
-        <label class="slider" data-for="pushed"><span>Calm</span><input id="force" type="range" min="0" max="100" value="85" aria-label="Strength of the storm"><span>Storm</span></label>
-        <button type="button" id="strike" data-for="pushed">Lightning</button>
-        <button type="button" id="sound" data-for="pushed film" aria-pressed="false">Sound on</button>
-        <button type="button" id="how">How it's made</button>
-      </div>
+<main id="home">
+  <header>
+    <h1>AI Creative Playground</h1>
+    <p>Nine creative fields, and what AI can make in each. Open one and play with it.</p>
+  </header>
+  <nav class="grid" id="grid" aria-label="Creative fields"></nav>
+  <footer><p>Instrument recordings from <a href="https://github.com/gleitz/midi-js-soundfonts">FluidR3 GM</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. <a href="basics/">See the first version of this playground</a>.</p></footer>
+</main>
+<main id="field" hidden>
+  <section class="stage" id="stage" aria-labelledby="name">
+    <div id="view"></div>
+    <div class="top">
+      <button type="button" id="back">All fields</button>
+      <button type="button" id="next"></button>
     </div>
   </section>
-
-  <section class="edge" id="edge" aria-labelledby="edge-title">
-    <h2 id="edge-title">The edge in each field</h2>
-    <p class="lead">The strongest work I could find as of December 2026, and how far Claude gets in it.</p>
-    <nav class="fields" id="fields" aria-label="Creative fields"></nav>
-    <div class="piece">
-      <div class="screen" id="screen"></div>
-      <div class="words">
-        <h3 id="f-title"></h3>
-        <p id="f-what"></p>
-        <dl>
-          <dt>Claude alone</dt><dd id="f-alone"></dd>
-          <dt>Claude with help</dt><dd id="f-help"></dd>
-          <dt>Still weak</dt><dd id="f-weak"></dd>
-        </dl>
-        <div class="links" id="f-links"></div>
-      </div>
+  <section class="panel">
+    <div class="head"><h1 id="name" tabindex="-1"></h1><p id="line"></p></div>
+    <div class="tools" id="tools"></div>
+    <div class="notes">
+      <div><h2 id="who"></h2><p id="use"></p></div>
+      <div><h2>How it was made</h2><p id="made"></p></div>
+      <div><h2>Where it falls short</h2><p id="weak"></p></div>
     </div>
   </section>
 </main>
-<footer>
-  <p>Films belong to their makers and play from YouTube. Checked 27 December 2026. <a href="basics/">See the first version of this playground</a>.</p>
-</footer>
-
-<dialog id="sheet" aria-labelledby="sheet-title">
-  <form method="dialog"><button aria-label="Close">Close</button></form>
-  <h2 id="sheet-title"></h2>
-  <div id="sheet-body"></div>
-</dialog>
 <script src="edge/storm.js"></script>
 <script src="edge/sound.js"></script>
-<script src="edge/fields.js"></script>
+<script src="pieces/watch.js"></script>
+<script src="pieces/motion.js"></script>
+<script src="pieces/paint.js"></script>
+<script src="pieces/score.js"></script>
+<script src="pieces/music.js"></script>
+<script src="pieces/poster.js"></script>
+<script src="pieces/game.js"></script>
+<script src="pieces/script.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

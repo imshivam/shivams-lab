@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.28",
+    date: "2026-12-27",
+    title: "AI Creative Playground 3.0",
+    summary: "Nine creative fields, each with its own piece to play with.",
+    changes: [
+      "AI Creative Playground 3.0: a watch, a film shot, a poster campaign, a title sequence, a film score, a game, a painting, a script and a live storm, each with controls and how a professional would use it.",
+    ],
+    why: "The last version was really one example. This one shows a different ability in each field, at a standard professionals would recognise.",
+    shots: [],
+  },
+  {
     version: "2.27",
     date: "2026-12-27",
     title: "The Missing Milk",
