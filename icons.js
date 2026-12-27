@@ -23,12 +23,10 @@
 
   const ICONS = {
     aiDesignPlayground: (u) => `
-      <rect width="50" height="100" fill="#FFD43B"/>
-      <rect x="50" width="50" height="100" fill="#2344E0"/>
-      <rect x="27" y="14" width="46" height="72" rx="9" fill="#fff"/>
-      <rect x="34" y="23" width="32" height="24" rx="4" fill="#111318"/>
-      <rect x="34" y="54" width="32" height="5" rx="2.5" fill="#111318"/>
-      <circle cx="50" cy="73" r="6" fill="#FF5A3C"/>`,
+      <rect width="100" height="100" fill="#fff"/>
+      <rect width="34" height="100" fill="#2344E0"/>
+      <rect x="34" width="28" height="100" fill="#C9D3FF"/>
+      <rect x="62" width="9" height="100" fill="#FF5A1F"/>`,
     flightTracker: (u) => `
       <defs>${lg(u + "b", "#0F4F94", "#08294D")}</defs>
       <rect width="100" height="100" fill="url(#${u}b)"/>

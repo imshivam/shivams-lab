@@ -1,141 +1,49 @@
-// Saved examples, made by Claude. They play without asking Claude again.
-// Screens are HTML strings; everything else is the same JSON the live calls return.
+// Saved examples. Claude made all of these ahead of time, so the page works before you ask it anything.
+const LIGHT = (() => {
+  const css = `<style>#r{min-height:780px;background:#0c1a2b;color:#f3ead7;padding:52px 22px 26px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+h1{font-size:34px;line-height:1.05;letter-spacing:-.03em;margin:0}p{margin:0}.m{color:#a9b9cc}button{border:0;font:600 17px/1.25 inherit;font-family:inherit;color:inherit;cursor:pointer;text-align:left}
+.row{display:flex;justify-content:space-between;align-items:center;width:100%;background:none;padding:15px 0;border-top:1px solid #2b3d53}.row small{display:block;font-weight:400;font-size:15px;color:#a9b9cc;margin-top:2px}
+.go{background:#ffd23f;color:#0c1a2b;border-radius:16px;min-height:58px;padding:0 20px;font-weight:700;text-align:center;width:100%}.go.red{background:#ff5a4d}.back{background:none;padding:10px 0;color:#ffd23f;margin-bottom:8px}.sp{flex:1}
+@keyframes beam{from{transform:rotate(-26deg)}to{transform:rotate(18deg)}}.beam{transform-origin:78px 92px;animation:beam 5s ease-in-out infinite alternate}@media(prefers-reduced-motion:reduce){.beam{animation:none}}</style>`;
+  const back = `<button class="back" data-go="tonight">‹ Tonight</button>`;
+  return {
+    tonight: css + `<h1>The lamp is lit</h1><p class="m" style="margin-top:6px">Sunset was 15:54. Dawn is in 10 h 18 min.</p>
+<svg viewBox="0 0 346 236" style="display:block;margin:14px -22px 6px;width:390px"><g class="beam"><path d="M78 92 420 28v128z" fill="#ffd23f" opacity=".3"/><path d="M78 92 420 62v60z" fill="#ffe89a" opacity=".45"/></g><path d="M0 206q60-14 120 0t120 0 120 0v40H0z" fill="#173554"/><path d="M30 210c10-20 80-22 100 0z" fill="#2b3d53"/><path d="M62 108h32l8 92H54z" fill="#f3ead7"/><path d="M60 130h36l3 24H57zM55 176h47l2 24H53z" fill="#ff5a4d"/><path d="M60 80h36v26H60z" fill="#ffd23f"/><path d="M56 104h44v7H56zM58 80l20-18 20 18z" fill="#ff5a4d"/><path d="M236 190h54l-9 16h-37zM252 190v-16h16v16" fill="#a9b9cc"/></svg>
+<button class="row" data-go="ship"><span>Marguerite, trawler<small>2.1 miles out, drifting towards the rocks</small></span><b style="color:#ff5a4d">Look</b></button>
+<button class="row" data-go="log"><span>Logbook<small>Nothing written since 18:20</small></span><span>›</span></button><div class="sp"></div>
+<button class="go" data-go="horn">Fog coming in. Sound the horn</button>`,
+    ship: css + back + `<h1>Marguerite is too close</h1><p class="m" style="margin-top:6px">She reaches the rocks in about 14 minutes.</p>
+<svg viewBox="0 0 346 330" style="display:block;margin:16px 0;width:100%"><rect width="346" height="330" rx="22" fill="#173554"/><g fill="none" stroke="#2f567c" stroke-width="2"><circle cx="70" cy="262" r="70"/><circle cx="70" cy="262" r="140"/><circle cx="70" cy="262" r="210"/></g><path d="M100 190l26-14 30 10 12 26-20 22-34-4z" fill="#ff5a4d"/><path d="M272 58 160 186" stroke="#f3ead7" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/><path d="m272 40 13 30-13-7-13 7z" fill="#f3ead7" transform="rotate(221 272 58)"/><circle cx="70" cy="262" r="11" fill="#ffd23f"/><g fill="#f3ead7" font-size="15" font-weight="600"><text x="196" y="42">Marguerite</text><text x="172" y="232">Rocks</text><text x="90" y="292">You</text></g></svg>
+<button class="row" data-go="horn"><span>Sound the horn<small>They'll hear it at this distance</small></span><span>›</span></button><div class="sp"></div><button class="go red" data-go="called">Radio the skipper</button>`,
+    called: css + back + `<h1>She's turning away</h1><p class="m" style="margin-top:6px">The skipper answered in 20 seconds.</p><div style="margin:26px 0;display:grid;gap:12px;font-size:18px;line-height:1.35"><p style="background:#ffd23f;color:#0c1a2b;border-radius:20px 20px 4px 20px;padding:14px 16px;margin-left:40px">Marguerite, you're drifting onto the Teeth. Come about to the south.</p><p style="background:#1f3a58;border-radius:20px 20px 20px 4px;padding:14px 16px;margin-right:40px">Seen it. Engine's running, coming south now. Thank you, keeper.</p></div>
+<svg viewBox="0 0 346 120" style="width:100%"><path d="M40 20C130 20 150 60 130 104" fill="none" stroke="#f3ead7" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/><path d="m130 118-11-24 11 5 11-5z" fill="#f3ead7"/><path d="M230 30l26-14 30 10 12 26-20 22-34-4z" fill="#ff5a4d"/></svg><div class="sp"></div><button class="go" data-go="log">Write it in the logbook</button>`,
+    horn: css + back + `<h1>Hold to sound the horn</h1><p class="m" style="margin-top:6px">In fog: one long blast every 90 seconds.</p><div style="flex:1;display:grid;place-items:center"><button id="h" data-local aria-label="Sound the horn" style="width:250px;height:250px;border-radius:50%;background:#ff5a4d;box-shadow:0 0 0 18px #3a2532;display:grid;place-items:center;transition:box-shadow .15s"><svg viewBox="0 0 100 80" width="130" fill="#0c1a2b"><path d="M8 30h22L72 6v68L30 50H8z"/><path d="M82 24q12 16 0 32" fill="none" stroke="#0c1a2b" stroke-width="7" stroke-linecap="round"/></svg></button></div><p id="n" class="m" style="text-align:center;margin-bottom:20px;font-size:18px">Not sounded yet</p><button class="go" data-go="log">Write it in the logbook</button>
+<script>(function(){var h=document.getElementById("h"),n=document.getElementById("n"),c,g,o,t,k=0;function on(e){e.preventDefault();if(o)return;c=c||new (window.AudioContext||webkitAudioContext)();c.resume();g=c.createGain();g.gain.value=0;g.gain.linearRampToValueAtTime(.16,c.currentTime+.12);g.connect(c.destination);o=[92,138.5].map(function(f){var x=c.createOscillator();x.type="sawtooth";x.frequency.value=f;var l=c.createBiquadFilter();l.frequency.value=420;x.connect(l);l.connect(g);x.start();return x});h.style.boxShadow="0 0 0 44px #3a2532";t=Date.now();n.textContent="Sounding"}function off(){if(!o)return;g.gain.linearRampToValueAtTime(0,c.currentTime+.25);o.forEach(function(x){x.stop(c.currentTime+.3)});o=null;h.style.boxShadow="0 0 0 18px #3a2532";k++;n.textContent=(k>1?k+" blasts. ":"")+"Last one: "+((Date.now()-t)/1000).toFixed(1)+" seconds"}h.addEventListener("pointerdown",on);["pointerup","pointerleave","pointercancel"].forEach(function(e){h.addEventListener(e,off)});h.addEventListener("keydown",function(e){if(e.key===" "||e.key==="Enter")on(e)});h.addEventListener("keyup",off)})()<\/script>`,
+    log: `<style>#r{min-height:780px;background:#f3ead7;color:#0c1a2b;padding:52px 24px 26px;display:flex;flex-direction:column;font-family:Georgia,"Times New Roman",serif}button{font-family:inherit;cursor:pointer;border:0}h1{font-size:38px;line-height:1;margin:6px 0 22px;font-weight:400}ol{list-style:none;margin:0;padding:0;font-size:19px;line-height:1.4}li{display:grid;grid-template-columns:66px 1fr;padding:14px 0;border-top:1px solid #c9bb9d}time{color:#a63a2c}</style>
+<button data-go="tonight" style="background:none;padding:10px 0;text-align:left;font-size:17px;color:#a63a2c">‹ Tonight</button><h1>27 December</h1><ol><li><time>15:54</time>Lamp lit at sunset. Wind south-west, steady.</li><li><time>18:20</time>Two gannets on the gallery rail. Wouldn't move.</li><li><time>21:47</time>Marguerite drifting towards the Teeth. Fog from the west.</li></ol><div style="flex:1"></div><button data-local onclick="this.previousElementSibling.previousElementSibling.insertAdjacentHTML('beforeend','<li><time>21:52</time>All quiet. Tea.</li>');this.disabled=true;this.style.opacity=.4" style="background:#0c1a2b;color:#f3ead7;border-radius:16px;min-height:58px;font-size:19px">Add “All quiet. Tea.”</button>`,
+  };
+})();
 
-window.BRIEF = "An app for splitting a restaurant bill with friends";
+// A small booking app with two real faults in it, and the repaired version.
+const POTTERY = fixed => `<style>#r{padding:50px 20px 24px;min-height:780px;display:flex;flex-direction:column;background:#fbf6ef;color:#2b211a}h1{font-size:31px;line-height:1.05;letter-spacing:-.03em;margin:0 0 4px}p{margin:0}h2{font-size:17px;margin:20px 0 8px}
+.o{display:flex;gap:8px}.o button,.n button{flex:1;min-height:52px;border:1.5px solid #8a7666;background:#fff;border-radius:12px;font:600 17px system-ui;color:inherit;cursor:pointer}.o button[aria-pressed=true]{background:#a4452c;border-color:#a4452c;color:#fff}
+.n{display:flex;align-items:center;gap:14px}.n button{flex:none;width:52px}.n b{font-size:22px;min-width:24px;text-align:center}label{display:flex;gap:12px;align-items:center;margin-top:20px;min-height:44px;font-size:16px}input{width:24px;height:24px;accent-color:#a4452c;margin:0}
+.go{margin-top:auto;width:100%;min-height:56px;border:0;border-radius:14px;background:#a4452c;color:#fff;font:700 18px system-ui;cursor:pointer}.go:disabled{background:#e4d9cc;color:#5d4d40}.t{display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid #d9ccbd;font-size:17px}.t.b{font-weight:700;font-size:21px}</style>
+<div id="a" style="display:contents"></div><script>(function(){var s={day:null,time:null,n:1,pack:${fixed ? "false" : "true"},page:1},a=document.getElementById("a");
+function sum(){return s.n*28+(s.pack?s.n*14:0)}function opt(k,l){return '<div class="o">'+l.map(function(v){return '<button data-k="'+k+'" data-v="'+v+'" aria-pressed="'+(s[k]===v)+'">'+v+'</button>'}).join("")+'</div>'}
+function draw(){a.innerHTML=s.page===1?'<svg viewBox="0 0 350 96" style="display:block;margin-bottom:12px"><rect width="350" height="96" rx="16" fill="#e9b872"/><path d="M130 30h54q-4 14 6 26 8 14-6 28h-54q-14-14-6-28 10-12 6-26z" fill="#a4452c"/><path d="M210 48h48q0 26-12 36h-24q-12-10-12-36z" fill="#fbf6ef"/><path d="M0 84h350v12H0z" fill="#7a3320"/></svg><h1>Pottery for beginners</h1><p>£28 each</p><h2>Day</h2>'+opt("day",["Tue","Thu","Sat"])+'<h2>Time</h2>'+opt("time",["18:00","19:30"])+'<h2>People</h2><div class="n"><button data-n="-1" aria-label="One fewer">–</button><b>'+s.n+'</b><button data-n="1" aria-label="One more">+</button></div><label><input type="checkbox" '+(s.pack?"checked":"")+'>Take-home clay pack${fixed ? ", £14 each" : ""}</label>'+${fixed ? `'<button class="go" '+(s.day&&s.time?"":"disabled")+'>'+(!s.day?"Pick a day to continue":!s.time?"Pick a time to continue":"Continue, £"+sum())+'</button>'` : `'<button class="go">Continue</button>'`}
+:'<h1 style="margin-bottom:18px">Check and pay</h1><div class="t"><span>'+s.day+', '+s.time+'</span><span>'+s.n+(s.n>1?" people":" person")+'</span></div><div class="t"><span>Class</span><span>£'+s.n*28+'</span></div>'+(s.pack?'<div class="t"><span>Clay pack</span><span>£'+s.n*14+'</span></div>':'')+'<div class="t b"><span>Total</span><span>£'+sum()+'</span></div><button data-b style="border:0;background:none;padding:14px 0;text-align:left;font:600 17px system-ui;color:#a4452c;cursor:pointer">Back</button><button class="go" data-pay>Pay £'+sum()+'</button>'}
+a.addEventListener("click",function(e){var b=e.target.closest("button,input");if(!b)return;if(b.dataset.k)s[b.dataset.k]=b.dataset.v;else if(b.dataset.n)s.n=Math.max(1,Math.min(6,s.n+ +b.dataset.n));else if(b.type==="checkbox")s.pack=b.checked;else if("b" in b.dataset)s.page=1;else if("pay" in b.dataset){a.innerHTML='<h1>Booked</h1>';return}else if(b.className==="go"){if(!s.day||!s.time)return;s.page=2}draw()});draw()})()<\/script>`;
+const TASK = "Book Thursday's class for two people. No extras.";
+// [what it tapped, what it noticed]
+const RUN1 = [["Thu", "Thursday is there, so I pick it."], ["One more", "Two people."], ["Continue", "That should be everything."], ["Continue", "Nothing happened, and there's no message. I'll try again."], ["19:30", "Still nothing. Maybe it needs a time, though nothing says so."], ["Continue", "That was it."], ["Back", "£84 for two £28 classes? There's a clay pack I didn't ask for."], ["Take-home clay pack", "It was already ticked. I untick it."], ["Continue", "Check the total again."], [null, "£56 for two on Thursday at 19:30. Paying is your decision, so I stop here."]];
+const FOUND = ["Continue does nothing until you pick a time, and never tells you.", "The clay pack is ticked for you, and its price only shows at the end."];
+const RUN2 = [["Thu", "Thursday."], ["One more", "Two people."], ["19:30", "The button now says “Pick a time to continue”, so I do."], ["Continue", "It shows £56 before I tap. No extras."], [null, "£56 for two on Thursday at 19:30. Ready for you to pay."]];
 
-const splitScript = `<script>
-var P=[['You','#ff7a59'],['Asha','#35c2a1'],['Tom','#f2b632']],me=0;
-var I=[['Margherita',1150,[0]],['Nduja pizza',1400,[2]],['Burrata',950,[0,1,2]],['Two beers',1200,[0,2]],['Tiramisu',700,[1]]];
-function m(p){return '\\u00a3'+(p/100).toFixed(2)}
-function draw(){
- var t=[0,0,0];
- I.forEach(function(i){i[2].forEach(function(p){t[p]+=i[1]/i[2].length})});
- document.getElementById('items').innerHTML=I.map(function(i,n){return '<button class="it" data-n="'+n+'" aria-pressed="'+(i[2].indexOf(me)>=0)+'"><span>'+i[0]+'</span><span class="dots">'+i[2].map(function(p){return '<i style="background:'+P[p][1]+'"></i>'}).join('')+'</span><b>'+m(i[1])+'</b></button>'}).join('');
- document.getElementById('people').innerHTML=P.map(function(p,n){return '<button class="pe" data-p="'+n+'" aria-pressed="'+(n===me)+'" style="--c:'+p[1]+'"><span>'+p[0]+'</span><b>'+m(t[n])+'</b></button>'}).join('');
-}
-document.addEventListener('click',function(e){
- var a=e.target.closest('.pe'),b=e.target.closest('.it');
- if(a)me=+a.dataset.p;
- if(b){var l=I[+b.dataset.n][2],k=l.indexOf(me);if(k<0)l.push(me);else if(l.length>1)l.splice(k,1)}
- if(a||b)draw();
-});
-draw();
-<\/script>`;
-
-const splitCss = `
-.it,.pe{font:inherit;color:inherit;border:0;background:none;cursor:pointer;text-align:left}
-.it{display:flex;align-items:center;gap:10px;width:100%;min-height:50px;padding:0 20px;border-bottom:1px dashed #d9d3e0}
-.it span:first-child{flex:1}.it b{font-weight:600;font-variant-numeric:tabular-nums}
-.it[aria-pressed=true]{background:#f4eff8}
-.dots{display:flex;gap:4px}.dots i{width:12px;height:12px;border-radius:50%}
-.pe{border-radius:18px;padding:14px;background:rgba(255,255,255,.1);border:2px solid transparent}
-.pe span{display:flex;align-items:center;gap:7px;font-size:15px}.pe span:before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}
-.pe b{display:block;font-size:21px;margin-top:6px;font-variant-numeric:tabular-nums}
-.pe[aria-pressed=true]{border-color:var(--c);background:rgba(255,255,255,.18)}
-.sum{display:flex;justify-content:space-between;padding:16px 20px;font-weight:700;font-size:19px}`;
-
-window.SCREENS = {
-  splitPhone: `<style>${splitCss}
-.app{min-height:780px;background:#2b1436;color:#fff;padding:48px 18px 20px;display:flex;flex-direction:column}
-h1{font-size:30px;line-height:1.1;margin:0 0 6px}.app>p{margin:0 0 20px;color:#d9cbe2}
-.rc{background:#fff;color:#22102b;border-radius:18px;overflow:hidden}
-.people{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}
-.go{margin-top:auto;min-height:54px;border:0;border-radius:27px;background:#fff;color:#2b1436;font:700 17px system-ui}
-</style><div class="app"><h1>Who had what?</h1><p>Pick a person, then tap what they had.</p>
-<div class="rc"><div id="items"></div><div class="sum"><span>Total</span><span>£54.00</span></div></div>
-<div class="people" id="people"></div><button class="go">Send requests</button></div>${splitScript}`,
-
-  splitWeb: `<style>${splitCss}
-.app{min-height:800px;background:#2b1436;color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:80px;padding:90px 100px;align-items:center}
-h1{font-size:64px;line-height:1;margin:0 0 16px;letter-spacing:-.02em}.l p{margin:0 0 36px;color:#d9cbe2;font-size:21px}
-.rc{background:#fff;color:#22102b;border-radius:24px;overflow:hidden;font-size:20px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
-.it{min-height:76px;padding:0 32px}.sum{padding:26px 32px;font-size:26px}
-.people{display:grid;gap:12px}.pe{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;font-size:20px}.pe span{font-size:20px}.pe b{margin:0;font-size:28px}
-.go{margin-top:28px;min-height:60px;padding:0 36px;border:0;border-radius:30px;background:#fff;color:#2b1436;font:700 19px system-ui}
-</style><div class="app"><div class="l"><h1>Who had what?</h1><p>Pick a person, then click what they had.</p><div class="people" id="people"></div><button class="go">Send requests</button></div>
-<div class="rc"><div id="items"></div><div class="sum"><span>Total</span><span>£54.00</span></div></div></div>${splitScript}`,
-
-  plant: `<style>
-.app{min-height:780px;background:#f3f7ee;color:#17301f;display:flex;flex-direction:column}
-.pic{height:290px;background:#bfe0c0;overflow:hidden}.pic svg{display:block;width:100%;height:100%}
-.b{padding:22px 20px 20px;flex:1;display:flex;flex-direction:column}
-h1{margin:0 0 18px;font-size:30px;line-height:1.1}
-.r{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center;margin-bottom:18px}
-.c{width:78px;height:78px;margin:0 auto 6px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:18px;background:#fff;border:5px solid var(--k)}
-.r span{font-size:15px}
-.t{display:flex;justify-content:space-between;padding:13px 0;border-top:1px solid #cfdccb}.t span:last-child{color:#48604f}
-button{margin-top:auto;min-height:54px;border:0;border-radius:27px;background:#1f6b3b;color:#fff;font:700 17px system-ui;cursor:pointer}
-</style><div class="app"><div class="pic"><svg viewBox="0 0 390 290" preserveAspectRatio="xMidYMid slice"><rect y="232" width="390" height="58" fill="#8fc39a"/><path d="M195 205C190 150 150 110 92 104c10 52 48 88 103 101z" fill="#2f8f52"/><path d="M195 205c4-66 48-116 118-120-8 64-54 108-118 120z" fill="#1f6b3b"/><path d="M195 205C176 140 184 76 214 34c28 52 22 118-19 171z" fill="#3fa866"/><path d="M146 200h98l-13 66h-72z" fill="#e2734a"/><path d="M138 188h114v22H138z" fill="#f08a5f"/></svg></div>
-<div class="b"><h1>Kitchen peace lily</h1><div class="r"><div><div class="c" style="--k:#3b9fd1" id="w">20%</div><span>Water</span></div><div><div class="c" style="--k:#f0b429">Good</div><span>Light</span></div><div><div class="c" style="--k:#e2734a">19°</div><span>Room</span></div></div>
-<div class="t"><span>Water</span><span id="n">Today</span></div><div class="t"><span>Turn the pot</span><span>Friday</span></div>
-<button id="g">Water now</button></div></div><script>document.getElementById('g').onclick=function(){document.getElementById('w').textContent='100%';document.getElementById('n').textContent='In 7 days';this.textContent='Watered'}<\/script>`,
-
-  ticket: `<style>
-.app{min-height:780px;background:#fff;color:#10233d;padding:48px 20px 20px;display:flex;flex-direction:column}
-h1{font-size:28px;margin:0 0 16px}.trip{background:#e8f0fb;border-radius:18px;padding:18px;margin-bottom:22px}
-.trip b{font-size:20px}.trip p{margin:4px 0 0}
-label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
-input[type=text]{width:100%;height:50px;border:1.5px solid #71809a;border-radius:12px;padding:0 14px;font:17px system-ui;color:inherit;background:#fff;margin-bottom:16px}
-.bad input{border:2px solid #b3261e;margin-bottom:6px}.bad p{margin:0 0 16px;color:#b3261e;font-size:15px}
-.ok{display:flex;gap:12px;align-items:center;min-height:44px;font-weight:400;font-size:16px}.ok input{width:24px;height:24px;margin:0}
-.pay{margin-top:auto;min-height:56px;border:0;border-radius:28px;background:#174ea6;color:#fff;font:700 18px system-ui}
-.no{min-height:48px;border:0;background:none;color:#174ea6;font:600 16px system-ui}
-</style><div class="app"><h1>Your booking</h1><div class="trip"><b>London to Bristol</b><p>Friday, 09:30 to 11:12</p><p>1 adult, any seat</p></div>
-<label for="a">Name on card</label><input id="a" type="text" value="S. Example"><div class="bad"><label for="b">Expiry date</label><input id="b" type="text" value="03/24"><p>This card has expired. Try another card or check the date.</p></div>
-<label class="ok"><input type="checkbox"> Email me offers</label><button class="pay">Pay £38.50</button><button class="no">Cancel</button></div>`,
-};
-
-// The screen with problems, used by "Critique a screen". It is a picture, so Claude sees only what you see.
-window.BAD = `<svg xmlns="http://www.w3.org/2000/svg" width="780" height="1560" viewBox="0 0 390 780" font-family="Helvetica,Arial,sans-serif"><rect width="390" height="780" fill="#fff"/><text x="195" y="66" text-anchor="middle" font-size="17" fill="#333">Your booking</text><rect x="20" y="98" width="350" height="112" fill="#fafafa"/><g fill="#b9b9b9"><text x="34" y="132" font-size="15">London to Bristol</text><text x="34" y="156" font-size="13">Friday, 09:30 to 11:12, 1 adult, any seat</text><text x="34" y="190" font-size="11">£38.50</text></g><g font-size="12" fill="#8a8a8a"><text x="20" y="250">NAME ON CARD</text><text x="20" y="330">EXPIRY</text></g><rect x="20" y="260" width="350" height="40" fill="none" stroke="#ccc"/><text x="32" y="285" font-size="15" fill="#333">S. Example</text><rect x="20" y="340" width="350" height="40" fill="none" stroke="#e53935" stroke-width="1.5"/><text x="32" y="365" font-size="15" fill="#333">03/24</text><rect x="20" y="436" width="10" height="10" fill="#1e88e5"/><path d="M22 441l2.5 2.5 4-5" stroke="#fff" fill="none"/><text x="36" y="445" font-size="11" fill="#8a8a8a">Email me offers</text><rect x="20" y="684" width="170" height="46" fill="#1e88e5"/><rect x="200" y="684" width="170" height="46" fill="#1e88e5"/><g font-size="15" fill="#fff" text-anchor="middle"><text x="105" y="712">Submit</text><text x="285" y="712">Cancel</text></g></svg>`;
-
-window.NOTES = [
-  { x: 50, y: 90.5, title: "The two buttons look the same", why: "Paying and cancelling have the same colour and size, and “Submit” doesn't say that money will be taken.", fix: "One strong button that says “Pay £38.50”, with Cancel as plain text below it." },
-  { x: 90, y: 46, title: "The red box doesn't say what's wrong", why: "Only the colour signals an error. Someone who can't see red gets nothing, and nobody learns that the card has expired.", fix: "Say it in words under the field: “This card has expired.”" },
-  { x: 88, y: 17, title: "The trip is too pale to read", why: "This grey on near-white has a contrast of about 2 to 1. The accessibility guideline is 4.5 to 1.", fix: "Use the main text colour for the route and time." },
-  { x: 26, y: 24, title: "The price is the smallest thing here", why: "It's what people check before paying, and it's set in the smallest, palest text.", fix: "Put the price on the pay button." },
-  { x: 46, y: 56.5, title: "The offers box is tiny and already ticked", why: "It's far smaller than a fingertip, and it opts people in without asking.", fix: "A larger box, unticked, with the whole line tappable." },
-];
-
-window.ANSWERS = [
-  { q: "How do I repot a monstera?", blocks: [
-    { type: "checklist", title: "Get ready", items: ["A pot one size up, with drainage holes", "Fresh, chunky potting mix", "A stake or moss pole", "Something to cover the floor"] },
-    { type: "steps", title: "Repot it", items: [ { title: "Water it the day before", detail: "Damp roots come out more easily." }, { title: "Ease it out", detail: "Tip the pot sideways and support the stem." }, { title: "Loosen the roots", detail: "Trim any that are brown and soft." }, { title: "Settle it in", detail: "Keep the soil at the same height on the stem as before." }, { title: "Water, then leave it", detail: "A little drooping for a few days is normal." } ] } ] },
-  { q: "Should I cycle or take the train to work?", blocks: [
-    { type: "compare", title: "Side by side", a: "Cycle", b: "Train", rows: [ ["Cost", "Very little once you own a bike", "A fare every trip"], ["Time", "About the same every day", "Depends on delays"], ["Bad weather", "You get wet", "You stay dry"], ["On the way", "Exercise", "Time to read"] ] },
-    { type: "choice", title: "How far is it?", options: [ { label: "Under 5 km", result: "Cycle. Door to door, it's often as quick as the train." }, { label: "5 to 12 km", result: "Try cycling twice a week and see how it feels." }, { label: "Further", result: "Take the train, or cycle to a station closer in." } ] } ] },
-  { q: "How much paint do I need for my bedroom?", blocks: [
-    { type: "estimate", title: "Paint for the walls", op: "multiply", factor: 0.1, base: 0, suffix: " litres", inputs: [ { label: "Distance around the room (m)", min: 6, max: 30, step: 1, value: 14 }, { label: "Wall height (m)", min: 2, max: 4, step: 0.1, value: 2.4 }, { label: "Coats", min: 1, max: 3, step: 1, value: 2 } ] },
-    { type: "note", text: "This assumes a litre covers about 10 square metres. Check the tin, and buy a little extra for touch-ups." } ] },
-];
-
-window.FORMS = [
-  { q: "So the kitchen tap's been dripping since, I think, Tuesday. It's not terrible, but the cupboard under it is getting wet. I work from home on Thursdays.", fields: {
-    problem: { value: "Kitchen tap is dripping and the cupboard under it is getting wet", state: "said", why: "the kitchen tap's been dripping" },
-    room: { value: "Kitchen", state: "said", why: "the kitchen tap" },
-    since: { value: "Tuesday", state: "guessed", why: "since, I think, Tuesday" },
-    urgency: { value: "Soon", state: "guessed", why: "not terrible, but … getting wet" },
-    visit: { value: "Thursday", state: "guessed", why: "I work from home on Thursdays" },
-    access: { value: "", state: "missing", why: "Should they ring the bell, or is there a key safe?" } } },
-  { q: "There's no heating at all and the baby's freezing. Come any time, just ring the top bell.", fields: {
-    problem: { value: "No heating at all", state: "said", why: "no heating at all" },
-    room: { value: "Whole home", state: "guessed", why: "no heating at all" },
-    since: { value: "", state: "missing", why: "When did the heating stop?" },
-    urgency: { value: "Emergency", state: "guessed", why: "the baby's freezing" },
-    visit: { value: "Any time", state: "said", why: "Come any time" },
-    access: { value: "Ring the top bell", state: "said", why: "just ring the top bell" } } },
-];
-
-window.DAY = [
-  { id: "standup", title: "Team catch-up", start: "09:00", end: "09:30", others: 6 },
-  { id: "brief", title: "Write project brief", start: "10:00", end: "11:30", others: 0 },
-  { id: "lunch", title: "Lunch with a friend", start: "12:30", end: "13:30", others: 1 },
-  { id: "review", title: "Design review", start: "14:00", end: "15:00", others: 4 },
-  { id: "email", title: "Reply to emails", start: "15:00", end: "16:00", others: 0 },
-  { id: "gym", title: "Gym", start: "17:00", end: "18:00", others: 0 },
-];
-
-window.PLANS = [
-  { q: "I'm not feeling well. Clear my afternoon.", reply: "I'd cancel everything after lunch. I left lunch alone because it starts before 1. Say so if you want that gone too.", changes: [ { op: "cancel", id: "review" }, { op: "cancel", id: "email" }, { op: "cancel", id: "gym" } ] },
-  { q: "Make room for a half-hour walk before lunch.", reply: "You're free from 11:30, so a walk fits right before lunch.", changes: [ { op: "add", title: "Walk", start: "12:00", end: "12:30" } ] },
-  { q: "I need two hours to write, and move the gym earlier.", reply: "Your brief can run until 12:00, and the gym can start an hour earlier.", changes: [ { op: "move", id: "brief", start: "10:00", end: "12:00" }, { op: "move", id: "gym", start: "16:00", end: "17:00" } ] },
+const SWIM = "A night swimming club at a London lido";
+const DIRS = [
+  { name: "In the water", html: `<style>#r{height:780px;position:relative;overflow:hidden;background:#04243f;color:#eaf7ff}h1{position:absolute;left:22px;right:10px;top:78px;margin:0;font-size:78px;line-height:.88;letter-spacing:-.055em;font-weight:800;filter:url(#w)}p{position:absolute;left:24px;width:300px;top:318px;margin:0;font-size:19px;line-height:1.35}button{position:absolute;left:24px;right:24px;bottom:28px;min-height:60px;border:0;border-radius:30px;background:#eaf7ff;color:#04243f;font:700 19px system-ui}svg.b{position:absolute;inset:0}</style><svg class="b" width="390" height="780"><defs><radialGradient id="m" cx="70%" cy="62%" r="60%"><stop stop-color="#2fc4d8"/><stop offset=".5" stop-color="#0b6b95"/><stop offset="1" stop-color="#04243f"/></radialGradient><filter id="w" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".006 .035" numOctaves="2" seed="4"><animate attributeName="baseFrequency" dur="14s" values=".006 .03;.009 .045;.006 .03" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter></defs><rect width="390" height="780" fill="url(#m)"/><g filter="url(#w)" fill="none" stroke="#eaf7ff" stroke-width="15" stroke-dasharray="30 18"><path d="M-60 830 176 440M150 850 296 440M392 850 404 440" stroke="#ff7a59"/></g></svg><h1>Swim when the city stops</h1><p>The lido, after ten. Lamps under the water, nobody on the phone.</p><button>Come this Friday</button>` },
+  { name: "The timetable", html: `<style>#r{height:780px;background:#fff;color:#000;padding:52px 20px 24px;display:flex;flex-direction:column;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}h1{font-size:23px;line-height:1.12;letter-spacing:-.02em;margin:0 0 18px;width:240px}button.s{all:unset;cursor:pointer;box-sizing:border-box;display:grid;grid-template-columns:1fr auto;align-items:end;border-top:3px solid #000;padding:7px 0 12px;width:100%}.s b{font-size:87px;line-height:.86;letter-spacing:-.07em;font-weight:700}.s span{text-align:right;font-size:17px;line-height:1.2}.s[aria-pressed=true]{color:#e10600;border-color:#e10600}.go{margin-top:auto;border:0;background:#e10600;color:#fff;min-height:60px;font:700 20px "Helvetica Neue",Arial;text-align:left;padding:0 18px}</style><h1>Night swimming at the lido, every Friday</h1><button class="s" data-local aria-pressed="false"><b>21.00</b><span>Slow lane<br>14 left</span></button><button class="s" data-local aria-pressed="true"><b>22.00</b><span>All lanes<br>6 left</span></button><button class="s" data-local aria-pressed="false"><b>23.00</b><span>Lights off<br>2 left</span></button><button class="s" data-local aria-pressed="false"><b>00.00</b><span>Members<br>9 left</span></button><button class="go">Swim at 22.00</button><script>document.querySelectorAll(".s").forEach(function(b){b.onclick=function(){document.querySelectorAll(".s").forEach(function(x){x.setAttribute("aria-pressed",x===b)});document.querySelector(".go").textContent="Swim at "+b.querySelector("b").textContent}})<\/script>` },
+  { name: "Cut paper", html: `<style>#r{height:780px;background:#f7c59f;position:relative;overflow:hidden;color:#2a1a5e}svg{position:absolute;inset:0}h1{position:absolute;left:24px;top:56px;margin:0;font:400 53px/.94 Georgia,serif;letter-spacing:-.03em;color:#2a1a5e}button{position:absolute;left:24px;bottom:28px;min-height:58px;border:0;background:#f7c59f;color:#2a1a5e;padding:0 26px;font:700 19px Georgia,serif;border-radius:4px 22px 6px 18px}</style><svg viewBox="0 0 390 780"><circle cx="282" cy="298" r="92" fill="#fff3dc"/><path d="M0 384q70-26 140-4t130-6 120 4v402H0z" fill="#2a1a5e"/><path d="M190 392h186l-20 18h-150zM214 424h138l-24 16h-94zM238 456h92l-20 14h-56z" fill="#fff3dc"/><path d="M0 560q90-34 190-8t200-14v242H0z" fill="#ef4b3f"/><path d="M0 660q110-30 210 0t180-8v128H0z" fill="#177e6b"/><path d="M66 520q34-46 88-28l64 26q-10 20-34 16l-46-6q-30 22-72-8z" fill="#f7c59f"/><path d="M130 498q30-62 96-58l4 16q-44 6-62 50z" fill="#f7c59f"/><circle cx="82" cy="488" r="23" fill="#f7c59f"/><path d="M58 486a24 24 0 0 1 46-8z" fill="#ef4b3f"/></svg><h1>Under the moon, over the lanes</h1><button>Save me a lane</button>` },
+  { name: "How cold is it", html: `<style>#r{height:780px;position:relative;color:#fff;background:var(--c,#1b4fd8);transition:background .2s;padding:54px 24px 28px;display:flex;flex-direction:column}#d{font-size:236px;line-height:.8;letter-spacing:-.08em;font-weight:200;margin:36px 0 20px -14px;font-variant-numeric:tabular-nums}h1{font-size:30px;line-height:1.1;margin:0;letter-spacing:-.02em;min-height:100px}p{margin:0;font-size:18px}input{width:100%;height:44px;margin:0;accent-color:#fff}button{min-height:60px;border:0;border-radius:12px;background:#fff;color:#111;font:700 19px system-ui;margin-top:20px}.l{display:flex;justify-content:space-between}</style><p>The lido at ten tonight</p><div id="d">7°</div><h1 id="h"></h1><div style="flex:1"></div><input id="m" type="range" min="0" max="11" value="11" aria-label="Month"><p class="l"><span>January</span><span>December</span></p><button id="b">Join for the cold</button><script>(function(){var T=[5,5,7,11,15,19,22,21,17,13,9,7],m=document.getElementById("m");function f(){var t=T[m.value],k=(t-5)/17;document.getElementById("d").textContent=t+"°";document.getElementById("r").style.setProperty("--c","hsl("+(226+k*132)+" "+(76-k*4)+"% "+(44+k*2)+"%)");document.getElementById("h").textContent=t<8?"Two minutes is plenty. We bring the tea.":t<14?"Ten minutes, then a hot shower and a story.":t<19?"Long enough for proper lengths.":"Stay in until they make you leave.";document.getElementById("b").textContent=t<14?"Join for the cold":"Join for the summer"}m.oninput=f;f()})()<\/script>` },
 ];

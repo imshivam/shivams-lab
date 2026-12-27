@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.26",
+    date: "2026-12-27",
+    title: "The Edge of AI in App Design",
+    summary: "AI Design Playground, rebuilt as a map of what AI can and can't do.",
+    changes: [
+      "AI Design Playground 2.0 has a new name, The Edge of AI in App Design. Eight stops replace the six demos: what works now, what works but needs checking, and what isn't possible yet, each with dated sources.",
+    ],
+    why: "Shivam found the first version very basic. He wants to finish it knowing clearly where the edge of this technology is today.",
+    shots: [],
+  },
+  {
     version: "2.25",
     date: "2026-12-27",
     title: "AI Creative Playground 2.0",
