@@ -22,6 +22,19 @@
     `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
 
   const ICONS = {
+    flightTracker: (u) => `
+      <defs>${lg(u + "b", "#0F4F94", "#08294D")}</defs>
+      <rect width="100" height="100" fill="url(#${u}b)"/>
+      <path d="M16 74Q30 40 56 38" fill="none" stroke="#FFCB3D" stroke-width="4" stroke-linecap="round"/>
+      <path d="M62 38Q78 42 85 62" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 8"/>
+      <circle cx="16" cy="74" r="5" fill="#FFCB3D"/>
+      <circle cx="85" cy="66" r="5" fill="#fff"/>
+      <path d="M76 38c0-2-2-3.5-5-3.5H61L49 18h-6l6 16.5H39L34 28h-5l3 10-3 10h5l5-6.5h10L43 58h6l12-16.5h10c3 0 5-1.5 5-3.5z" fill="#fff"/>`,
+    yesAnd: (u) => `
+      <rect width="100" height="100" fill="#CFC6B0"/>
+      <rect x="11" y="14" width="78" height="72" rx="14" fill="#23251D"/>
+      <rect x="15" y="18" width="70" height="64" rx="11" fill="#C6D19B"/>
+      <path d="M21.4 23.0h4.6v4.6h-4.6zM31.8 23.0h4.6v4.6h-4.6zM21.4 28.2h4.6v4.6h-4.6zM31.8 28.2h4.6v4.6h-4.6zM26.6 33.4h4.6v4.6h-4.6zM26.6 38.6h4.6v4.6h-4.6zM26.6 43.8h4.6v4.6h-4.6zM42.2 23.0h4.6v4.6h-4.6zM47.4 23.0h4.6v4.6h-4.6zM52.6 23.0h4.6v4.6h-4.6zM42.2 28.2h4.6v4.6h-4.6zM42.2 33.4h4.6v4.6h-4.6zM47.4 33.4h4.6v4.6h-4.6zM42.2 38.6h4.6v4.6h-4.6zM42.2 43.8h4.6v4.6h-4.6zM47.4 43.8h4.6v4.6h-4.6zM52.6 43.8h4.6v4.6h-4.6zM63.0 23.0h4.6v4.6h-4.6zM68.2 23.0h4.6v4.6h-4.6zM73.4 23.0h4.6v4.6h-4.6zM63.0 28.2h4.6v4.6h-4.6zM63.0 33.4h4.6v4.6h-4.6zM68.2 33.4h4.6v4.6h-4.6zM73.4 33.4h4.6v4.6h-4.6zM73.4 38.6h4.6v4.6h-4.6zM63.0 43.8h4.6v4.6h-4.6zM68.2 43.8h4.6v4.6h-4.6zM73.4 43.8h4.6v4.6h-4.6zM24.0 52.0h4.6v4.6h-4.6zM18.8 57.2h4.6v4.6h-4.6zM29.2 57.2h4.6v4.6h-4.6zM18.8 62.4h4.6v4.6h-4.6zM24.0 62.4h4.6v4.6h-4.6zM29.2 62.4h4.6v4.6h-4.6zM18.8 67.6h4.6v4.6h-4.6zM29.2 67.6h4.6v4.6h-4.6zM18.8 72.8h4.6v4.6h-4.6zM29.2 72.8h4.6v4.6h-4.6zM39.6 52.0h4.6v4.6h-4.6zM55.2 52.0h4.6v4.6h-4.6zM39.6 57.2h4.6v4.6h-4.6zM44.8 57.2h4.6v4.6h-4.6zM55.2 57.2h4.6v4.6h-4.6zM39.6 62.4h4.6v4.6h-4.6zM50.0 62.4h4.6v4.6h-4.6zM55.2 62.4h4.6v4.6h-4.6zM39.6 67.6h4.6v4.6h-4.6zM55.2 67.6h4.6v4.6h-4.6zM39.6 72.8h4.6v4.6h-4.6zM55.2 72.8h4.6v4.6h-4.6zM65.6 52.0h4.6v4.6h-4.6zM70.8 52.0h4.6v4.6h-4.6zM65.6 57.2h4.6v4.6h-4.6zM76.0 57.2h4.6v4.6h-4.6zM65.6 62.4h4.6v4.6h-4.6zM76.0 62.4h4.6v4.6h-4.6zM65.6 67.6h4.6v4.6h-4.6zM76.0 67.6h4.6v4.6h-4.6zM65.6 72.8h4.6v4.6h-4.6zM70.8 72.8h4.6v4.6h-4.6z" fill="#20280F"/>`,
     cliffBoothSongs: (u) => `
       <rect width="100" height="100" fill="#10181A"/>
       <rect x="12" y="28" width="76" height="44" rx="8" fill="#1D2B2B"/>

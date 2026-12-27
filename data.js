@@ -1,9 +1,32 @@
 // Everything in the Lab. To add a project, copy one entry, change it, and keep the list newest first.
 // kind: "app" | "web" | "artifact". icon: a key in ICONS (icons.js). shot: optional image in assets/shots.
 
-window.LAB_UPDATED = "2026-12-24";
+window.LAB_UPDATED = "2026-12-27";
 
 window.PROJECTS = [
+  {
+    id: "flight-tracker",
+    private: true,
+    tint: ["#CFE3F7", "#7FB2E5"],
+    tintDark: ["#0F2A47", "#0A1B30"],
+    name: "Flight Tracker",
+    kind: "artifact",
+    platform: "Claude widget, iPhone",
+    tagline: "A widget that follows a flight from take-off to landing.",
+    about:
+      "A widget for the Claude app that shows where a flight is and when it arrives. Each stage has its own design, so a glance is enough: before take-off, in the air, the last hour, landed, or not confirmed. The live position comes from public flight data, and the arrival time is worked out from distance and speed.",
+    highlights: [
+      "A different colour and layout for each stage",
+      "Dotted map with the route flown and the route left",
+      "Countdown in the last hour",
+      "Home screen and lock screen sizes",
+    ],
+    made: "December 2026",
+    updated: "2026-12-23",
+    stack: "JavaScript, Claude widgets, adsb.lol, adsbdb",
+    icon: "flightTracker",
+    links: [{ label: "Open", url: "https://claude.ai/artifact/S1vZbiWmvcJzA4Btaets66", primary: true }],
+  },
   {
     id: "cliff-booth-songs",
     tint: ["#CFE6DD", "#8FBFB0"],
@@ -31,6 +54,28 @@ window.PROJECTS = [
       { label: "Open Page", url: "https://imshivam.github.io/shivams-lab/cliff-booth-songs/", primary: true },
       { label: "Cocktails", url: "https://imshivam.github.io/shivams-lab/cliff-booth-songs/cocktails.html" },
     ],
+  },
+  {
+    id: "yes-and",
+    tint: ["#DCE6B4", "#A9B878"],
+    tintDark: ["#2C3819", "#151C0B"],
+    name: "90 Days of Yes, And",
+    kind: "artifact",
+    platform: "Claude widget, iPhone",
+    tagline: "A widget for practising improv's \"yes, and\" for 90 days.",
+    about:
+      "A widget for the Claude app that counts 90 days of practising \"yes, and\", the improv habit of accepting an idea and adding to it. The words YES, AND are built from exactly 90 pixels, and each day that passes fills one in. It looks like an old handheld display, with a domed green screen in a putty-coloured case.",
+    highlights: [
+      "90 pixels spell YES, AND, one for each day",
+      "Retro display with its own pixel letters",
+      "Larger sizes show progress month by month",
+      "Home screen and lock screen sizes",
+    ],
+    made: "December 2026",
+    updated: "2026-12-22",
+    stack: "JavaScript, Claude widgets",
+    icon: "yesAnd",
+    links: [{ label: "Open", url: "https://claude.ai/artifact/12iKyy3ixgLKVbcUmi4NVK", primary: true }],
   },
   {
     id: "background-playground",
@@ -82,6 +127,7 @@ window.PROJECTS = [
     icon: "londonEvents",
     links: [
       { label: "Open Page", url: "https://imshivam.github.io/shivams-lab/london-events/", primary: true },
+      { label: "First Digest", url: "https://claude.ai/artifact/DiZLEDZUqKf9oa7ozG3equ" },
     ],
   },
   {
@@ -567,7 +613,7 @@ window.PROJECTS = [
       "Picks saved where Claude can read them",
     ],
     made: "October 2026",
-    updated: "2026-11-09",
+    updated: "2026-12-18",
     version: "0.1",
     stack: "Python, yt-dlp, ffmpeg, HTML",
     where: "~/Documents/references",
@@ -575,6 +621,7 @@ window.PROJECTS = [
     links: [
       { label: "Card Game Board", url: "https://claude.ai/artifact/5odjRkw1ivwmXGFKZ8AuDR", primary: true },
       { label: "Pink and Black Board", url: "https://claude.ai/artifact/1zQaHbQxy6B2rNn8176MZr" },
+      { label: "Music Board", url: "https://claude.ai/artifact/DZKQhW8U7c8oFu6RPDnifR" },
     ],
   },
   {

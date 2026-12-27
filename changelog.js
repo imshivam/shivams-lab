@@ -2,6 +2,19 @@
 
 window.VERSIONS = [
   {
+    version: "2.22",
+    date: "2026-12-27",
+    title: "Two widgets",
+    summary: "The first widgets made for the Claude app on iPhone, plus two private links on older projects.",
+    changes: [
+      "Added 90 Days of Yes, And, a widget that fills one pixel a day for 90 days.",
+      "Added Flight Tracker, marked private.",
+      "Reference Kit now links to the Music board, and London Events Scout to the digest it grew from. Both open only for Shivam.",
+    ],
+    why: "The weekly check found them in Claude. Flight Tracker is about travel, so it's private and its description has no personal details.",
+    shots: [],
+  },
+  {
     version: "2.21",
     date: "2026-12-24",
     title: "Cliff Booth cocktails",
