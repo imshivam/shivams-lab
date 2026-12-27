@@ -5,6 +5,33 @@ window.LAB_UPDATED = "2026-12-27";
 
 window.PROJECTS = [
   {
+    id: "creative-playground",
+    tint: ["#FFD0DC", "#FF9DB8"],
+    tintDark: ["#5A1636", "#320B1E"],
+    name: "AI Creative Playground",
+    kind: "web",
+    platform: "Web page, phone and Mac",
+    tagline: "One idea, made by AI in eight creative fields.",
+    about:
+      "A place to see, understand and play with what AI can do in creative work. Pick an idea and move between a drawing, a tune, a poem, a poster, a moving picture, a 3D scene, a game and an app screen. Each one says how Claude made it and where it tends to slip, and has controls to change it.",
+    highlights: [
+      "The same idea in eight fields, so they can be compared",
+      "Build-up replays a piece shape by shape or word by word",
+      "Change a tune's mood, pull a 3D scene apart, play the games",
+      "The live version makes any idea and takes changes in plain words",
+    ],
+    made: "December 2026",
+    updated: "2026-12-27",
+    version: "1.0",
+    stack: "HTML, CSS, JavaScript, Web Audio, Three.js, Claude",
+    where: "~/Documents/creative-playground",
+    icon: "creativePlayground",
+    links: [
+      { label: "Open Playground", url: "https://imshivam.github.io/shivams-lab/creative-playground/", primary: true },
+      { label: "Live version (private)", url: "https://claude.ai/artifact/LjH5tpH15SuGJNp1EJbGpq" },
+    ],
+  },
+  {
     id: "ai-design-playground",
     tint: ["#FFE98F", "#FFD43B"],
     tintDark: ["#2A2F6B", "#171B45"],

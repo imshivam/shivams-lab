@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.24",
+    date: "2026-12-27",
+    title: "AI Creative Playground",
+    summary: "One idea, made by AI in eight creative fields.",
+    changes: [
+      "Added AI Creative Playground 1.0, with a private live version that takes any idea. It sits next to AI Design Playground, which goes deeper on app design.",
+    ],
+    why: "Shivam wanted a place to see, understand and play with what AI can do in different creative fields.",
+    shots: [],
+  },
+  {
     version: "2.23",
     date: "2026-12-27",
     title: "AI Design Playground",

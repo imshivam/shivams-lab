@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>AI Creative Playground</title>
+<meta name="claude:search" content="A playground for seeing what AI can make in eight creative fields: drawing, music, writing, posters, motion, 3D, games and app screens. Pick or type one idea, move between fields, and change each result with sliders. Each field says how the AI made it and where it tends to slip. A big stage on flat, bright colour.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>AI Creative Playground</h1>
+  <div id="ideas" role="group" aria-label="Ideas"></div>
+</header>
+<main>
+  <div id="ideabox">
+    <h2 id="idea"></h2>
+    <label id="typed" hidden><span class="hide">Your idea</span><textarea id="ideatext" rows="1" maxlength="160" placeholder="Type or say an idea"></textarea></label>
+  </div>
+  <nav id="crafts" aria-label="Creative fields"></nav>
+  <div id="work">
+    <section id="stage" aria-live="off"></section>
+    <aside id="side">
+      <button type="button" class="solid" id="make" hidden></button>
+      <div id="change" hidden>
+        <label for="changetext">Ask for a change</label>
+        <div class="line"><input id="changetext" maxlength="200" autocomplete="off" placeholder="Make it calmer"><button type="button" id="changego">Change</button></div>
+      </div>
+      <div id="versions" hidden><button type="button" id="older">Earlier</button><span id="vlabel"></span><button type="button" id="newer">Later</button></div>
+      <p id="status" role="status"></p>
+      <div id="knobs"></div>
+      <h3>How it's made</h3><p id="how"></p>
+      <h3>Where it slips</h3><p id="slip"></p>
+      <button type="button" id="raw" aria-pressed="false">See what Claude wrote</button>
+    </aside>
+  </div>
+</main>
+<footer>
+  <p>Everything here was written by Claude as text: shapes, notes, words or code. Photos, film and recorded voices come from other kinds of AI, so they aren't on this page.</p>
+  <p id="own" hidden></p>
+</footer>
+<script src="screen-bill.js"></script>
+<script src="pieces.js"></script>
+<script src="music.js"></script>
+<script src="space.js"></script>
+<script src="stage.js"></script>
+<script src="live.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
