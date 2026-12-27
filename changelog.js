@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.27",
+    date: "2026-12-27",
+    title: "The Missing Milk",
+    summary: "One customer complaint, followed through a software company as AI does each job.",
+    changes: [
+      "New project: The Missing Milk. Eight jobs in a made-up grocery delivery company, the work AI does at each one, and real companies doing the same.",
+    ],
+    why: "Shivam found the earlier AI page confusing. He understands through real examples, so this one tells a single story.",
+    shots: [],
+  },
+  {
     version: "2.26",
     date: "2026-12-27",
     title: "The Edge of AI in App Design",

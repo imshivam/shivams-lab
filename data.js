@@ -31,6 +31,32 @@ window.PROJECTS = [
     ],
   },
   {
+    id: "ai-at-work",
+    tint: ["#FFEE8A", "#FFDF1F"],
+    tintDark: ["#4A4210", "#2B2608"],
+    name: "The Missing Milk",
+    kind: "web",
+    platform: "Web page, phone and Mac",
+    tagline: "How AI does the work inside a software company.",
+    about:
+      "A customer's milk never arrives. Follow that one complaint through a made-up grocery delivery company and hand each job to AI, from customer support to finance. Every desk shows the finished work, a real company doing the same thing, and what a person still does.",
+    highlights: [
+      "Eight jobs, one story, no technical words",
+      "A small grocery app that really runs, with a mistake in it to find",
+      "Real companies, including where it went wrong",
+      "A till receipt at the end showing who did what",
+    ],
+    made: "December 2026",
+    updated: "2026-12-27",
+    version: "1.0",
+    stack: "HTML, CSS, JavaScript",
+    where: "~/Documents/ai-at-work",
+    icon: "aiAtWork",
+    links: [
+      { label: "Open The Missing Milk", url: "https://imshivam.github.io/shivams-lab/ai-at-work/", primary: true },
+    ],
+  },
+  {
     id: "ai-design-playground",
     tint: ["#C9D3FF", "#8FA2F5"],
     tintDark: ["#2A2F6B", "#171B45"],

@@ -22,6 +22,9 @@
     `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
 
   const ICONS = {
+    aiAtWork: (u) => `
+      <rect width="100" height="100" fill="#FFDF1F"/>
+      <path d="M33 84V46l9-15V17h16v14l9 15v38z" fill="none" stroke="#161616" stroke-width="5" stroke-dasharray="9 6" stroke-linejoin="round"/>`,
     aiDesignPlayground: (u) => `
       <rect width="100" height="100" fill="#fff"/>
       <rect width="34" height="100" fill="#2344E0"/>
