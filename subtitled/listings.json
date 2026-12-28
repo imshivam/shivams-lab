@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:55+00:00",
+ "updated": "2026-12-28T14:36+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2026-12-28",
@@ -20,7 +20,6 @@
     {
      "venue": "Acton Odeon",
      "times": [
-      "2026-12-27T21:30",
       "2026-12-31T14:20"
      ]
     },
@@ -40,12 +39,6 @@
      "venue": "Barnet Everyman",
      "times": [
       "2026-12-31T16:45"
-     ]
-    },
-    {
-     "venue": "Bexleyheath Cineworld",
-     "times": [
-      "2026-12-27T16:30"
      ]
     },
     {
@@ -119,7 +112,6 @@
     {
      "venue": "Edmonton Lee Valley Odeon",
      "times": [
-      "2026-12-27T21:10",
       "2026-12-31T15:40"
      ]
     },
@@ -145,14 +137,7 @@
     {
      "venue": "Epsom Odeon",
      "times": [
-      "2026-12-27T19:30",
       "2026-12-31T14:30"
-     ]
-    },
-    {
-     "venue": "Epsom Picturehouse",
-     "times": [
-      "2026-12-27T10:20"
      ]
     },
     {
@@ -164,7 +149,6 @@
     {
      "venue": "Feltham Cineworld",
      "times": [
-      "2026-12-27T10:40",
       "2026-12-28T10:40"
      ]
     },
@@ -190,7 +174,6 @@
     {
      "venue": "Finsbury Picturehouse",
      "times": [
-      "2026-12-27T12:00",
       "2027-01-02T12:30",
       "2027-01-05T16:00"
      ]
@@ -210,7 +193,6 @@
     {
      "venue": "Greenwich Odeon",
      "times": [
-      "2026-12-27T19:30",
       "2026-12-31T15:00"
      ]
     },
@@ -225,7 +207,6 @@
     {
      "venue": "Greenwich O2 Cineworld",
      "times": [
-      "2026-12-27T15:20",
       "2026-12-28T11:30",
       "2026-12-31T15:20"
      ]
@@ -266,7 +247,6 @@
     {
      "venue": "Hatfield Odeon",
      "times": [
-      "2026-12-27T19:30",
       "2026-12-31T15:50"
      ]
     },
@@ -278,21 +258,9 @@
      ]
     },
     {
-     "venue": "Holloway Odeon",
-     "times": [
-      "2026-12-27T18:00"
-     ]
-    },
-    {
      "venue": "Hoxton Curzon",
      "times": [
       "2026-12-30T17:00"
-     ]
-    },
-    {
-     "venue": "Islington Odeon",
-     "times": [
-      "2026-12-27T10:10"
      ]
     },
     {
@@ -316,7 +284,6 @@
     {
      "venue": "Kingston Odeon",
      "times": [
-      "2026-12-27T21:00",
       "2026-12-31T15:30"
      ]
     },
@@ -329,7 +296,6 @@
     {
      "venue": "Leicester Square Odeon",
      "times": [
-      "2026-12-27T13:20",
       "2026-12-28T20:20",
       "2026-12-31T15:00"
      ]
@@ -374,22 +340,14 @@
      ]
     },
     {
-     "venue": "Richmond Odeon",
-     "times": [
-      "2026-12-27T21:30"
-     ]
-    },
-    {
      "venue": "Ruislip Cineworld",
      "times": [
-      "2026-12-27T16:20",
       "2026-12-31T16:20"
      ]
     },
     {
      "venue": "Shaftesbury Avenue Picturehouse",
      "times": [
-      "2026-12-27T14:30",
       "2026-12-30T12:00",
       "2027-01-02T12:45"
      ]
@@ -404,8 +362,6 @@
     {
      "venue": "South Woodford Odeon",
      "times": [
-      "2026-12-27T19:30",
-      "2026-12-27T21:50",
       "2026-12-31T14:40"
      ]
     },
@@ -419,7 +375,6 @@
     {
      "venue": "Streatham Odeon",
      "times": [
-      "2026-12-27T19:30",
       "2026-12-31T14:40"
      ]
     },
@@ -445,7 +400,6 @@
     {
      "venue": "Uxbridge Odeon",
      "times": [
-      "2026-12-27T20:30",
       "2026-12-31T15:00"
      ]
     },
@@ -484,7 +438,6 @@
     {
      "venue": "West India Quay Cineworld",
      "times": [
-      "2026-12-27T12:40",
       "2026-12-28T19:40"
      ]
     },
@@ -503,20 +456,18 @@
     {
      "venue": "Wimbledon Odeon",
      "times": [
-      "2026-12-27T21:30",
       "2026-12-31T15:00"
      ]
     },
     {
      "venue": "Wood Green Cineworld",
      "times": [
-      "2026-12-27T15:30",
       "2026-12-31T19:50"
      ]
     }
    ],
    "title": "Avengers: Doomsday",
-   "image": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
    "tmdb": 1003596,
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
    "released": "2026-12-16",
@@ -556,12 +507,6 @@
      ]
     },
     {
-     "venue": "Aldgate Curzon",
-     "times": [
-      "2026-12-27T12:00"
-     ]
-    },
-    {
      "venue": "Baker Street Everyman",
      "times": [
       "2026-12-30T13:00"
@@ -570,7 +515,6 @@
     {
      "venue": "Barbican Centre Barbican",
      "times": [
-      "2026-12-27T13:45",
       "2026-12-28T13:50",
       "2027-01-01T20:15",
       "2027-01-07T20:15"
@@ -621,14 +565,7 @@
     {
      "venue": "Bromley Vue",
      "times": [
-      "2026-12-27T11:45",
       "2026-12-29T15:10"
-     ]
-    },
-    {
-     "venue": "Camden Curzon",
-     "times": [
-      "2026-12-27T13:40"
      ]
     },
     {
@@ -692,15 +629,8 @@
      ]
     },
     {
-     "venue": "Eltham Vue",
-     "times": [
-      "2026-12-27T13:00"
-     ]
-    },
-    {
      "venue": "Enfield Cineworld",
      "times": [
-      "2026-12-27T13:20",
       "2026-12-31T13:20"
      ]
     },
@@ -783,12 +713,6 @@
      ]
     },
     {
-     "venue": "Hackney Castle",
-     "times": [
-      "2026-12-27T13:45"
-     ]
-    },
-    {
      "venue": "Hackney Picturehouse",
      "times": [
       "2026-12-29T14:00",
@@ -823,21 +747,9 @@
      ]
     },
     {
-     "venue": "Haymarket Odeon",
-     "times": [
-      "2026-12-27T15:40"
-     ]
-    },
-    {
      "venue": "Holloway Odeon",
      "times": [
       "2026-12-28T11:45"
-     ]
-    },
-    {
-     "venue": "Hounslow Cineworld",
-     "times": [
-      "2026-12-27T16:10"
      ]
     },
     {
@@ -920,7 +832,8 @@
     {
      "venue": "Muswell Hill Everyman",
      "times": [
-      "2026-12-27T09:30"
+      "2026-12-31T11:00",
+      "2027-01-05T12:15"
      ]
     },
     {
@@ -985,12 +898,6 @@
      "venue": "Shepherds Bush Westfield Vue",
      "times": [
       "2026-12-29T18:30"
-     ]
-    },
-    {
-     "venue": "Sidcup Castle",
-     "times": [
-      "2026-12-27T12:30"
      ]
     },
     {
@@ -1064,12 +971,6 @@
      "venue": "Walton On Thames Everyman",
      "times": [
       "2026-12-30T21:00"
-     ]
-    },
-    {
-     "venue": "Wandsworth Cineworld",
-     "times": [
-      "2026-12-27T14:30"
      ]
     },
     {
@@ -1153,14 +1054,12 @@
     {
      "venue": "Ealing Picturehouse",
      "times": [
-      "2026-12-27T17:45",
       "2026-12-29T10:15"
      ]
     },
     {
      "venue": "Barnet Everyman",
      "times": [
-      "2026-12-27T10:45",
       "2027-01-04T11:45"
      ]
     },
@@ -1180,7 +1079,6 @@
     {
      "venue": "Clapham Picturehouse",
      "times": [
-      "2026-12-27T13:40",
       "2026-12-31T15:10"
      ]
     },
@@ -1192,12 +1090,6 @@
      ]
     },
     {
-     "venue": "Croydon Valley Park Leisure Vue",
-     "times": [
-      "2026-12-27T12:25"
-     ]
-    },
-    {
      "venue": "Crystal Palace Everyman",
      "times": [
       "2027-01-07T14:45"
@@ -1206,7 +1098,6 @@
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2026-12-27T13:20",
       "2026-12-29T16:50",
       "2027-01-01T14:10",
       "2027-01-03T10:00",
@@ -1256,19 +1147,13 @@
     {
      "venue": "Esher Everyman",
      "times": [
-      "2026-12-27T10:15"
+      "2027-01-05T10:30"
      ]
     },
     {
      "venue": "Feltham Cineworld",
      "times": [
       "2027-01-07T16:50"
-     ]
-    },
-    {
-     "venue": "Finchley North Vue",
-     "times": [
-      "2026-12-27T12:35"
      ]
     },
     {
@@ -1280,19 +1165,12 @@
     {
      "venue": "Finsbury Picturehouse",
      "times": [
-      "2026-12-27T11:00",
       "2026-12-28T12:00",
       "2026-12-28T14:45",
       "2026-12-29T14:45",
       "2026-12-31T10:45",
       "2027-01-03T12:15",
       "2027-01-05T12:45"
-     ]
-    },
-    {
-     "venue": "Fulham Broadway Vue",
-     "times": [
-      "2026-12-27T12:40"
      ]
     },
     {
@@ -1310,7 +1188,6 @@
     {
      "venue": "Greenwich O2 Cineworld",
      "times": [
-      "2026-12-27T15:30",
       "2027-01-03T14:50",
       "2027-01-07T14:50"
      ]
@@ -1318,7 +1195,6 @@
     {
      "venue": "Harrow Vue",
      "times": [
-      "2026-12-27T12:30",
       "2027-01-02T12:00",
       "2027-01-05T18:45"
      ]
@@ -1350,12 +1226,6 @@
      ]
     },
     {
-     "venue": "Islington Vue",
-     "times": [
-      "2026-12-27T12:30"
-     ]
-    },
-    {
      "venue": "Kingston Odeon",
      "times": [
       "2026-12-28T20:40"
@@ -1364,7 +1234,6 @@
     {
      "venue": "Leicester Square Cineworld",
      "times": [
-      "2026-12-27T14:50",
       "2027-01-02T08:50",
       "2027-01-03T08:50",
       "2027-01-03T11:40",
@@ -1375,7 +1244,6 @@
     {
      "venue": "Leicester Square Vue",
      "times": [
-      "2026-12-27T16:15",
       "2027-01-02T14:45",
       "2027-01-05T19:40"
      ]
@@ -1388,25 +1256,10 @@
      ]
     },
     {
-     "venue": "Norwood Picturehouse",
-     "times": [
-      "2026-12-27T20:00"
-     ]
-    },
-    {
      "venue": "Piccadilly Circus Vue",
      "times": [
-      "2026-12-27T10:00",
-      "2026-12-27T15:00",
-      "2026-12-27T18:00",
       "2027-01-03T10:15",
       "2027-01-05T18:15"
-     ]
-    },
-    {
-     "venue": "Putney Odeon",
-     "times": [
-      "2026-12-27T09:45"
      ]
     },
     {
@@ -1414,18 +1267,6 @@
      "times": [
       "2026-12-29T15:30",
       "2026-12-31T10:40"
-     ]
-    },
-    {
-     "venue": "Ruislip Cineworld",
-     "times": [
-      "2026-12-27T14:20"
-     ]
-    },
-    {
-     "venue": "Shepherds Bush Westfield Vue",
-     "times": [
-      "2026-12-27T11:15"
      ]
     },
     {
@@ -1455,7 +1296,6 @@
     {
      "venue": "Swiss Cottage Odeon",
      "times": [
-      "2026-12-27T12:00",
       "2026-12-29T21:00"
      ]
     },
@@ -1468,14 +1308,12 @@
     {
      "venue": "Thurrock Vue",
      "times": [
-      "2026-12-27T13:00",
       "2026-12-28T20:30"
      ]
     },
     {
      "venue": "Tottenham Court Rd Odeon",
      "times": [
-      "2026-12-27T20:30",
       "2026-12-28T10:40",
       "2026-12-30T17:40"
      ]
@@ -1496,7 +1334,6 @@
     {
      "venue": "Wandsworth Cineworld",
      "times": [
-      "2026-12-27T12:00",
       "2027-01-03T12:20",
       "2027-01-07T17:30"
      ]
@@ -1504,14 +1341,12 @@
     {
      "venue": "Watford Cineworld",
      "times": [
-      "2026-12-27T14:50",
       "2027-01-03T13:10"
      ]
     },
     {
      "venue": "Watford Vue",
      "times": [
-      "2026-12-27T12:30",
       "2027-01-02T12:40",
       "2027-01-05T18:05"
      ]
@@ -1519,15 +1354,8 @@
     {
      "venue": "West End Odeon",
      "times": [
-      "2026-12-27T12:15",
       "2026-12-29T18:15",
       "2026-12-31T09:30"
-     ]
-    },
-    {
-     "venue": "West India Quay Cineworld",
-     "times": [
-      "2026-12-27T14:50"
      ]
     },
     {
@@ -1547,12 +1375,6 @@
      "venue": "Wood Green Cineworld",
      "times": [
       "2027-01-07T17:20"
-     ]
-    },
-    {
-     "venue": "Wood Green Vue",
-     "times": [
-      "2026-12-27T15:55"
      ]
     }
    ],
@@ -2034,7 +1856,6 @@
     {
      "venue": "Bloomsbury Renoir Curzon",
      "times": [
-      "2026-12-27T11:50",
       "2026-12-29T20:20"
      ]
     },
@@ -2096,7 +1917,7 @@
     }
    ],
    "title": "You Can See Everything",
-   "image": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
    "tmdb": 1765072,
    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
    "released": "2026-10-16",
@@ -2452,7 +2273,6 @@
     {
      "venue": "Acton Odeon",
      "times": [
-      "2026-12-27T11:40",
       "2026-12-29T11:40"
      ]
     },
@@ -2490,7 +2310,6 @@
     {
      "venue": "Edmonton Lee Valley Odeon",
      "times": [
-      "2026-12-27T11:40",
       "2026-12-29T14:10"
      ]
     },
@@ -2509,7 +2328,6 @@
     {
      "venue": "Epsom Odeon",
      "times": [
-      "2026-12-27T11:40",
       "2026-12-29T11:40"
      ]
     },
@@ -2533,12 +2351,6 @@
      ]
     },
     {
-     "venue": "Finchley Road O2 Vue",
-     "times": [
-      "2026-12-27T17:20"
-     ]
-    },
-    {
      "venue": "Fulham Broadway Vue",
      "times": [
       "2026-12-30T12:15"
@@ -2547,7 +2359,6 @@
     {
      "venue": "Greenwich Odeon",
      "times": [
-      "2026-12-27T11:40",
       "2026-12-29T11:40"
      ]
     },
@@ -2561,14 +2372,7 @@
     {
      "venue": "Hatfield Odeon",
      "times": [
-      "2026-12-27T11:40",
       "2026-12-29T14:10"
-     ]
-    },
-    {
-     "venue": "Holloway Odeon",
-     "times": [
-      "2026-12-27T09:50"
      ]
     },
     {
@@ -2580,7 +2384,6 @@
     {
      "venue": "Kingston Odeon",
      "times": [
-      "2026-12-27T11:30",
       "2026-12-29T14:10"
      ]
     },
@@ -2606,12 +2409,6 @@
      ]
     },
     {
-     "venue": "Richmond Odeon",
-     "times": [
-      "2026-12-27T10:30"
-     ]
-    },
-    {
      "venue": "Shepherds Bush Westfield Vue",
      "times": [
       "2026-12-30T09:40"
@@ -2620,7 +2417,6 @@
     {
      "venue": "South Woodford Odeon",
      "times": [
-      "2026-12-27T11:40",
       "2026-12-29T14:10"
      ]
     },
@@ -2640,7 +2436,6 @@
     {
      "venue": "Uxbridge Odeon",
      "times": [
-      "2026-12-27T11:40",
       "2026-12-29T11:40"
      ]
     },
@@ -2654,7 +2449,6 @@
     {
      "venue": "Wimbledon Odeon",
      "times": [
-      "2026-12-27T11:40",
       "2026-12-28T11:40",
       "2026-12-29T11:40",
       "2026-12-30T11:40",
@@ -2716,46 +2510,6 @@
    ]
   },
   {
-   "id": "arco",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/arco.jpg",
-   "trailer": "https://www.youtube.com/watch?v=drWEEuLc3jg",
-   "rating": "PG",
-   "runtime": "1h 29m",
-   "blurb": "A boy from the future who accidentally travels back in time sets out on a quest to return home",
-   "shows": [
-    {
-     "venue": "Barbican Centre Barbican",
-     "times": [
-      "2026-12-27T12:00"
-     ]
-    }
-   ],
-   "title": "Arco",
-   "image": "https://image.tmdb.org/t/p/w1280/7qSUxLjtgU97nSGNzvw8rdNJ0FT.jpg",
-   "tmdb": 804370,
-   "overview": "Ten-year-old Arco lives in a far future. During his first flight in his rainbow suit, he loses control and falls into the past. Iris, a girl his age from 2075, comes to his rescue and tries by any means to help send him back to his own era.",
-   "released": "2025-10-22",
-   "genre": "Animation",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "kind": "",
-     "value": "7.2 / 10"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "93%"
-    },
-    {
-     "source": "Metacritic",
-     "kind": "Critics",
-     "value": "72 / 100"
-    }
-   ]
-  },
-  {
    "id": "senseandsensibility",
    "page": "https://www.yourlocalcinema.com/more.html",
    "poster": "https://www.yourlocalcinema.com/senseandsensibility.jpg",
@@ -2796,42 +2550,32 @@
    ]
   },
   {
-   "id": "forgottenisland",
+   "id": "wildhorsenine",
    "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/forgottenisland.jpg",
-   "trailer": "https://www.youtube.com/watch?v=a8RHqN93qfo",
-   "rating": "PG",
-   "runtime": "1h 49m",
-   "blurb": "Two best friends become stranded on the mystical world of Nakali",
+   "poster": "https://www.yourlocalcinema.com/wildhorsenine.jpg",
+   "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
+   "rating": "15",
+   "runtime": "2h",
+   "blurb": "Dark comedy with John Malkovich and Sam Rockwell. A trio of CIA agents snipe and bicker as they await their latest mission",
    "shows": [
     {
-     "venue": "Sutton Surrey Omniplex",
+     "venue": "Gerrards Cross Everyman",
      "times": [
-      "2026-12-27T10:15"
+      "2027-01-05T11:45"
      ]
     }
    ],
-   "title": "Forgotten Island",
-   "image": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
-   "tmdb": 1465063,
-   "overview": "Two high school best friends stumble upon a mysterious portal that takes them to a fantastical island, where they must find a way home before losing the memories of their friendship forever.",
-   "released": "2026-09-10",
-   "genre": "Animation",
+   "title": "Wild Horse Nine",
+   "image": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+   "tmdb": 891621,
+   "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+   "released": "2026-10-30",
+   "genre": "Comedy",
    "ratings": [
-    {
-     "source": "IMDb",
-     "kind": "",
-     "value": "7.4 / 10"
-    },
     {
      "source": "Rotten Tomatoes",
      "kind": "Critics",
      "value": "93%"
-    },
-    {
-     "source": "Metacritic",
-     "kind": "Critics",
-     "value": "74 / 100"
     }
    ]
   },
@@ -2902,36 +2646,6 @@
      "source": "Rotten Tomatoes",
      "kind": "Critics",
      "value": "100%"
-    }
-   ]
-  },
-  {
-   "id": "wildhorsenine",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/wildhorsenine.jpg",
-   "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
-   "rating": "15",
-   "runtime": "2h",
-   "blurb": "Dark comedy with John Malkovich and Sam Rockwell. A trio of CIA agents snipe and bicker as they await their latest mission",
-   "shows": [
-    {
-     "venue": "Crouch End Picturehouse",
-     "times": [
-      "2026-12-27T14:15"
-     ]
-    }
-   ],
-   "title": "Wild Horse Nine",
-   "image": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-   "tmdb": 891621,
-   "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-   "released": "2026-10-30",
-   "genre": "Comedy",
-   "ratings": [
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "93%"
     }
    ]
   },
