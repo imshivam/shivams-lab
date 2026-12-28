@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "events": [
+  {
+   "id": "haigh-double-bill",
+   "found": "2026-12-28",
+   "title": "All of Us Strangers and Weekend, introduced by Andrew Haigh",
+   "tags": [
+    "Film",
+    "Drama",
+    "Director in person"
+   ],
+   "url": "https://thearzner.com/TheArzner.dll/WhatsOn?f=428356",
+   "lede": "Two Andrew Haigh films back to back in a 48-seat cinema, with a long introduction from Haigh himself.",
+   "start": "2027-01-10T17:00",
+   "end": "2027-01-10T20:57",
+   "when": "Sun 10 Jan, 5pm to 8:57pm, The Arzner, Bermondsey. £16.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale, with 18 seats and one wheelchair space left on 28 December. You pick your seat, up to 10 per booking."
+    ],
+    [
+     "Good to know",
+     "there's a 10-minute break between the films. Rated 18. The £14 member concession can only be bought in person."
+    ],
+    [
+     "Also",
+     "A Long Winter with a Haigh Q&A is at 2pm the same day, but it has sold out. He's also at [BFI Southbank](https://whatson.bfi.org.uk/Online/default.asp?BOparam::WScontent::loadArticle::permalink=long-winter-q-and-a) with that film on Fri 15 Jan."
+    ],
+    [
+     "Same day",
+     "Hanif Kureishi is at Riverside Studios at 4pm, so you can't do both."
+    ]
+   ],
+   "site": "The Arzner",
+   "order": 1,
+   "place": "The Arzner",
+   "map": "The Arzner, 10 Bermondsey Square, London SE1 3UN"
+  },
   {
    "id": "kazuo-ishiguro",
    "found": "2026-12-27",
@@ -588,7 +626,7 @@
    "facts": [
     [
      "Tickets",
-     "this added early show is on sale, with 120 left on 27 December. The 8:30pm show is out of stock."
+     "this added early show is on sale, with 114 left on 28 December. The 8:30pm show is out of stock."
     ],
     [
      "Also",

@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 28 December 2026
+- Evening update: added one find, All of Us Strangers and Weekend introduced by Andrew Haigh at The Arzner (on sale, 18 seats left). Hot Chip's early show has 114 tickets left. No other on-sale event in the next three weeks has sold out or moved.
+
 ## 27 December 2026
 - Evening update: added four finds from the last three days: Kazuo Ishiguro at the Queen Elizabeth Hall (last few tickets), Somewhere Soul at the Jazz Cafe, Todd Terje at KOKO, and Anya Hindmarch at the Design Museum. All on sale. Rhythm Section's New Year's Eve tickets now start at £28 on DICE, and Hot Chip's early show has 120 tickets left. No other on-sale event in the next three weeks has sold out or moved.
 
