@@ -39,6 +39,9 @@ button { font: inherit; color: inherit; letter-spacing: inherit; }
 .intro h1 { margin: 0; font-size: 38px; font-weight: 500; letter-spacing: -0.06em; line-height: .95; }
 .intro p { margin: 0; color: var(--muted); font-size: 16px; letter-spacing: -0.03em; }
 @media (min-width: 760px) { .intro { padding-top: 64px; } .intro h1 { font-size: 58px; } .intro p { font-size: 20px; } }
+.times { display: flex; align-self: flex-start; max-width: 100%; background: var(--card); border-radius: 999px; padding: 4px; gap: 4px; margin-top: 6px; }
+.times button { border: 0; background: none; font-size: 15px; padding: 10px 18px; border-radius: 999px; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.times button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
 .grid { display: grid; grid-template-columns: 1fr; gap: 16px; padding: 28px 0 64px; }
 @media (min-width: 640px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; } }
 @media (min-width: 1000px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); padding-top: 36px; } }
@@ -95,6 +98,7 @@ footer { color: var(--muted); font-size: 13px; padding: 0 0 max(40px, env(safe-a
 .trv span { display: inline-flex; gap: 5px; align-items: center; white-space: nowrap; }
 .trv .ol { color: var(--ink); }
 .note { margin: 12px 0 0; font-size: 13px; color: var(--muted); }
+.mores { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
 .more { border: 0; background: var(--card); color: var(--ink); border-radius: 999px; padding: 12px 20px; cursor: pointer; align-self: flex-start; }
 
 /* Sheets: maps menu and places */
@@ -216,13 +220,16 @@ function bestMin(origin, venue) {
 }
 
 // ---- Shows ----
-function showsFor(film) {
+// Off: weekdays after 5pm, weekends and bank holidays any time. On: every show. Goes back to off on the next visit.
+const anyTime = () => { try { return sessionStorage.getItem("anytime") === "1"; } catch { return false; } };
+const setAnyTime = on => { try { sessionStorage.setItem("anytime", on ? "1" : "0"); } catch {} };
+function showsFor(film, any = anyTime()) {
   const now = new Date(), out = [];
   for (const s of film.shows) {
     if (!VENUES[s.venue]) continue;
     for (const t of s.times) {
       const d = parse(t);
-      if (d < now || !fits(d)) continue;
+      if (d < now || !(any || fits(d))) continue;
       const origin = isFree(d) ? "home" : "work";
       out.push({ d, venue: s.venue, origin, best: bestMin(origin, s.venue) });
     }
@@ -240,6 +247,7 @@ function render() {
 }
 
 function renderHome() {
+  const any = anyTime();
   const cards = [], none = [];
   for (const f of DATA.films) {
     const s = showsFor(f).find(near);
@@ -250,7 +258,11 @@ function renderHome() {
   <div class="wrap">
     <header class="intro">
       <h1>Subtitled film shows in London</h1>
-      <p>Shows after 5pm on weekdays and all day at weekends, with journey times from your <button class="link" data-place="work">work</button> and <button class="link" data-place="home">home</button>.</p>
+      <p>${any ? "Shows at any time of day, every day" : "Shows after 5pm on weekdays and all day at weekends"}, with journey times from your <button class="link" data-place="work">work</button> and <button class="link" data-place="home">home</button>.</p>
+      <div class="times" role="group" aria-label="Which shows to list">
+        <button data-times="0" aria-pressed="${!any}">Evenings and weekends</button>
+        <button data-times="1" aria-pressed="${any}">Any time</button>
+      </div>
     </header>
     <div class="grid">${cards.map(({ f, s }) => {
       const w = walk[s.origin][s.venue];
@@ -260,7 +272,7 @@ function renderHome() {
         <p class="when">${whenShort(s.d)} · ${t12(s.d)}</p>
         <p class="cin">${esc(vname(s.venue))}${w ? ` · ${fmtMi(w.m)} mi` : ""}</p>
       </a>`; }).join("")}</div>
-    ${none.length ? `<section class="rest"><h2>Also showing, but not nearby at a time that fits</h2><p>${none.map(f => esc(f.title)).join(", ")}</p></section>` : ""}
+    ${none.length ? `<section class="rest"><h2>Also showing, but not nearby${any ? "" : " at a time that fits"}</h2><p>${none.map(f => esc(f.title)).join(", ")}</p></section>` : ""}
     <footer>Listings from Your Local Cinema, updated ${new Date(DATA.updated).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}. Journeys: TfL and OpenStreetMap. Film details: TMDB and Letterboxd.</footer>
   </div>`;
   queueTransit(cards.map(c => c.f));
@@ -278,6 +290,7 @@ function travelRows(venue) {
 function renderFilm(f) {
   const all = showsFor(f), showFar = sessionStorage.getItem("far:" + f.id) === "1";
   const list = showFar ? all : all.filter(near), far = all.length - all.filter(near).length;
+  const any = anyTime(), daytime = showsFor(f, true).filter(s => !fits(s.d) && (showFar || near(s))).length;
   const groups = [];
   for (const s of list) { const k = s.d.toDateString(); if (!groups.length || groups.at(-1).k !== k) groups.push({ k, d: s.d, shows: [] }); groups.at(-1).shows.push(s); }
   const vid = (f.trailer || "").match(/[?&]v=([^&]+)/)?.[1];
@@ -307,9 +320,12 @@ function renderFilm(f) {
         <div class="days">${groups.map(g => `
           <div class="dg"><h2 class="day">${dayHeading(g.d)}</h2>
           ${g.shows.map(s => `<div class="show"><div class="top"><p class="tm">${t12(s.d)}</p><button class="link cn" data-venue="${esc(s.venue)}">${esc(vname(s.venue))}</button></div>${travelRows(s.venue)}</div>`).join("")}
-          </div>`).join("") || `<p class="note">No shows within ${NEAR_MIN} minutes at a time that fits.</p>`}
+          </div>`).join("") || `<p class="note">No shows within ${NEAR_MIN} minutes${any ? "" : " at a time that fits"}.</p>`}
         </div>
-        ${far ? `<button class="more" data-far>${showFar ? "Only nearby cinemas" : `Farther away (${far})`}</button>` : ""}
+        <div class="mores">
+          ${daytime ? `<button class="more" data-times="${any ? 0 : 1}">${any ? "Hide weekday daytime" : `Weekday daytime (${daytime})`}</button>` : ""}
+          ${far ? `<button class="more" data-far>${showFar ? "Only nearby cinemas" : `Farther away (${far})`}</button>` : ""}
+        </div>
       </div>
     </div>
   </div>`;
@@ -357,12 +373,13 @@ function openPlace(which) {
 }
 
 document.addEventListener("click", e => {
-  const el = e.target.closest("[data-place],[data-venue],[data-tab],[data-far],.back,[data-close]");
+  const el = e.target.closest("[data-place],[data-venue],[data-tab],[data-times],[data-far],.back,[data-close]");
   if (!el) return;
   if (el.matches("[data-close]") && e.target !== el) return;
   if (el.dataset.place) openPlace(el.dataset.place);
   else if (el.dataset.venue) openMaps(el.dataset.venue);
   else if (el.dataset.tab) { tab = el.dataset.tab; render(); }
+  else if (el.dataset.times) { setAnyTime(el.dataset.times === "1"); render(); }
   else if (el.hasAttribute("data-far")) { const id = new URLSearchParams(location.hash.slice(1)).get("film"); sessionStorage.setItem("far:" + id, sessionStorage.getItem("far:" + id) === "1" ? "0" : "1"); render(); }
   else if (el.classList.contains("back")) history.length > 1 ? history.back() : (location.hash = "");
   else if (el.matches("[data-close]")) closeSheet();

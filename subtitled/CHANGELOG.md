@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2 — 29 December 2026
+
+- What's on has a switch under the description: "Evenings and weekends" (as before) or "Any time", which also lists weekday shows before 5pm. The description changes to match.
+- The Film page has a "Weekday daytime" button under the shows, with how many there are. It uses the same setting as the switch.
+- Every new visit starts on "Evenings and weekends".
+
+Why: Shivam wanted a way to see shows beyond the 5pm limit on weekdays.
+
 ## 2.1 — 11 December 2026
 
 - The About tab's ratings now include IMDb, Rotten Tomatoes (Critics) and Metacritic (Critics), from OMDb, next to Letterboxd. Films too new to have scores show only what exists.

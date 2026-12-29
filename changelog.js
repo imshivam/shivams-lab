@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.30",
+    date: "2026-12-29",
+    title: "Subtitled films: any time of day",
+    summary: "A switch shows weekday daytime screenings too.",
+    changes: [
+      "Subtitled films 2.2: switch between \"Evenings and weekends\" and \"Any time\" on What's on, or tap \"Weekday daytime\" on a film's page.",
+    ],
+    why: "Shivam wanted a way to see shows beyond the 5pm limit on weekdays.",
+    shots: [],
+  },
+  {
     version: "2.29",
     date: "2026-12-27",
     title: "The Missing Milk 2.0",
