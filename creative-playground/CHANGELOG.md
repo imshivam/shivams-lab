@@ -1,5 +1,16 @@
 # AI Creative Playground changelog
 
+## 4.0 · 29 December 2026
+- Every field now has three parts: something to play with, real projects in the wild, and what you could do with it (ideas first, then what's easy, hard and not possible yet). These replace the three blocks of text.
+- 3D: a slider pulls the watch apart into glass, bezel, hands, dial, movement and case, each labelled. The black dots while turning it are gone: light is now shared between neighbouring pixels until enough has arrived.
+- Games: a new one, Bring Them Home. Aim the lighthouse at a boat and it turns for home. The mountain ride stays as a second game.
+- Music: one tune that slides from heartbroken to triumphant while it plays. The full film score is still there.
+- Painting: three pictures, four styles, and a brush to paint them yourself.
+- Writing: one evening told as a film scene, comedy, text messages, a poem, a bedtime story and from next door, with a slider for how much the characters say.
+- Film: a second, very different shot, a clay fox baker, with the words behind each one. It was made with Z-Image and LTX-2.5. Two more were planned, but the free daily allowance ran out.
+- Visual effects, motion and graphic design are unchanged, apart from the new examples and ideas.
+- **Why:** Shivam loved the first version's pull-apart slider and its clear lighthouse game, and only their quality let them down. He suggested pairing each piece with examples from the wild, so he can see what AI can do now, where it stops, and what he might make with it.
+
 ## 3.0 · 27 December 2026
 - Nine fields again, each with its own piece to play with: 3D, film, graphic design, motion, music, games, painting, writing and visual effects.
 - New pieces: a watch lit like a product photo, a campaign in five sizes, a title sequence that spells your words, a film score with nine groups of players, a downhill game, a picture painted stroke by stroke, and a scene rewritten from notes.

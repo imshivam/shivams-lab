@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AI Creative Playground</title>
-<meta name="description" content="Nine creative fields, and what AI can make in each. Open one and play with it.">
+<meta name="description" content="Play with what AI can make in nine creative fields, see what people are doing with it, and find out where it stops.">
 <meta name="theme-color" content="#0b0c10">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="styles.css">
@@ -13,7 +13,7 @@
 <main id="home">
   <header>
     <h1>AI Creative Playground</h1>
-    <p>Nine creative fields, and what AI can make in each. Open one and play with it.</p>
+    <p>Play with what AI can make in nine creative fields, see what people are doing with it, and find out where it stops.</p>
   </header>
   <nav class="grid" id="grid" aria-label="Creative fields"></nav>
   <footer><p>Instrument recordings from <a href="https://github.com/gleitz/midi-js-soundfonts">FluidR3 GM</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. <a href="basics/">See the first version of this playground</a>.</p></footer>
@@ -29,13 +29,25 @@
   <section class="panel">
     <div class="head"><h1 id="name" tabindex="-1"></h1><p id="line"></p></div>
     <div class="tools" id="tools"></div>
-    <div class="notes">
-      <div><h2 id="who"></h2><p id="use"></p></div>
-      <div><h2>How it was made</h2><p id="made"></p></div>
-      <div><h2>Where it falls short</h2><p id="weak"></p></div>
+    <p class="made" id="made"></p>
+  </section>
+  <section class="more" aria-labelledby="wildT">
+    <h2 id="wildT">In the wild</h2>
+    <ul class="cards" id="cards"></ul>
+  </section>
+  <section class="more" aria-labelledby="doT">
+    <h2 id="doT">What you could do with it</h2>
+    <div class="do">
+      <ul id="ideas"></ul>
+      <dl>
+        <div><dt>Easy now</dt><dd id="easy"></dd></div>
+        <div><dt>Hard</dt><dd id="hard"></dd></div>
+        <div><dt>Not yet</dt><dd id="not"></dd></div>
+      </dl>
     </div>
   </section>
 </main>
+<dialog id="film" aria-label="Video"><div id="player"></div><p><a id="tube" target="_blank" rel="noopener">Open on YouTube</a><button type="button" id="shut">Close</button></p></dialog>
 <script src="edge/storm.js"></script>
 <script src="edge/sound.js"></script>
 <script src="pieces/watch.js"></script>
@@ -43,9 +55,12 @@
 <script src="pieces/paint.js"></script>
 <script src="pieces/score.js"></script>
 <script src="pieces/music.js"></script>
+<script src="pieces/mood.js"></script>
 <script src="pieces/poster.js"></script>
 <script src="pieces/game.js"></script>
+<script src="pieces/beacon.js"></script>
 <script src="pieces/script.js"></script>
+<script src="wild.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

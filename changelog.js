@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.31",
+    date: "2026-12-29",
+    title: "AI Creative Playground 4.0",
+    summary: "Play with it, see it in the wild, then see what you could do with it.",
+    changes: [
+      "AI Creative Playground 4.0: a watch you can pull apart, a new lighthouse game, a tune that changes mood, painting by hand, and real projects, ideas and limits in all nine fields.",
+    ],
+    why: "Playing shows what AI can do. Real projects and plain limits show what to do with it.",
+    shots: [],
+  },
+  {
     version: "2.30",
     date: "2026-12-29",
     title: "Subtitled films: any time of day",
