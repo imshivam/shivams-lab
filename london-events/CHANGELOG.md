@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 29 December 2026
+- Evening update: no new finds. M. Butterfly with Jeremy Irons has sold out. The Andrew Haigh double bill at The Arzner is going fast, with 9 seats left, down from 18 yesterday. Hot Chip's early show has 103 tickets left. No other on-sale event in the next three weeks has sold out or moved.
+
 ## 28 December 2026
 - Evening update: added one find, All of Us Strangers and Weekend introduced by Andrew Haigh at The Arzner (on sale, 18 seats left). Hot Chip's early show has 114 tickets left. No other on-sale event in the next three weeks has sold out or moved.
 
