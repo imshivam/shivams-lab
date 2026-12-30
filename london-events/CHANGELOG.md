@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 30 December 2026
+- Evening update: no new finds. The scout confirmed A Long Winter with Andrew Haigh at BFI Southbank is on general sale, so its page now has the price (£12.70 to £14.50) and shows plenty of seats free. The Haigh double bill at The Arzner has 8 seats left, and Hot Chip's early show has 96 tickets. Peter Frankopan now starts at £49.99, up from £29.99, and Rhythm Section's New Year's Eve party at £30. No on-sale event in the next three weeks has sold out or moved.
+
 ## 29 December 2026
 - Evening update: no new finds. M. Butterfly with Jeremy Irons has sold out. The Andrew Haigh double bill at The Arzner is going fast, with 9 seats left, down from 18 yesterday. Hot Chip's early show has 103 tickets left. No other on-sale event in the next three weeks has sold out or moved.
 
