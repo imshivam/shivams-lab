@@ -28,6 +28,11 @@ When you change the site, add an entry to `changelog.js`. It feeds the Version H
 
 ## Subtitled films
 
+`design-scout/` is a separate page: design and art events in London, big conferences and communities, at https://imshivam.github.io/shivams-lab/design-scout/
+
+- A scheduled Claude task checks for new events every morning and pushes `design-scout/data.json` to a `claude/design-scout-<date>` branch. `.github/workflows/design-scout.yml` checks the file, fetches the pictures and commits both to main.
+- `design-scout/tools/FORMAT.md` explains the file, and `design-scout/tools/check.py` checks it.
+
 `subtitled/` is a separate page: subtitled film shows at London-area cinemas that fit weekday evenings and weekends, with travel times, at https://imshivam.github.io/shivams-lab/subtitled/
 
 - `subtitled/scrape.py` reads yourlocalcinema.com and writes `subtitled/listings.json`. GitHub Actions runs it every morning (`.github/workflows/subtitled-listings.yml`). If the site can't be read, the run fails and the old listings stay.

@@ -2,6 +2,17 @@
 
 window.VERSIONS = [
   {
+    version: "2.32",
+    date: "2026-12-30",
+    title: "Design Scout",
+    summary: "Design meetups, communities and big conferences, checked every day.",
+    changes: [
+      "Design Scout: London design and art events, big conferences sorted by when the early price ends, and communities to join. It updates by itself every morning.",
+    ],
+    why: "Shivam wanted to find the design communities around him, and to hear about big conferences while the early tickets last.",
+    shots: [],
+  },
+  {
     version: "2.31",
     date: "2026-12-29",
     title: "AI Creative Playground 4.0",

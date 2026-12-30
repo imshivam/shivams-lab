@@ -1,0 +1,1594 @@
+{
+ "updated": "2026-12-30",
+ "events": [
+  {
+   "id": "unlearning-room",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "The Unlearning Room: when expertise becomes the problem",
+   "tags": [
+    "Workshop",
+    "UX",
+    "Online"
+   ],
+   "url": "https://www.meetup.com/ux-for-change/",
+   "lede": "A small online circle about the moments when a designer’s expertise causes harm.",
+   "start": "2027-01-12T08:00",
+   "end": "2027-01-12T09:00",
+   "when": "Tue 12 Jan, 8am to 9am, online.",
+   "status": "check",
+   "price": "Free",
+   "facts": [
+    [
+     "Tickets",
+     "places are limited, and you answer a few questions to confirm yours."
+    ],
+    [
+     "Good to know",
+     "it opens a series of four Tuesday mornings that runs until 23 February."
+    ]
+   ],
+   "community": "ux-for-change",
+   "site": "UX for Change"
+  },
+  {
+   "id": "why-we-ask",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Why We Ask",
+   "tags": [
+    "Talk",
+    "Art",
+    "Free"
+   ],
+   "url": "https://www.vam.ac.uk/event/zBkJAZk8b/why-we-ask-january-2027",
+   "lede": "A discussion about the questions that lead to creative discoveries, for people who make things.",
+   "start": "2027-01-10T13:00",
+   "end": "2027-01-10T15:00",
+   "when": "Sun 10 Jan, 1pm to 3pm, V&A East Storehouse, Hackney Wick.",
+   "status": "on sale",
+   "price": "Free",
+   "facts": [
+    [
+     "Tickets",
+     "free, but you need to book."
+    ]
+   ],
+   "place": "V&A East Storehouse",
+   "map": "V&A East Storehouse, Parkes Street, London E20 3AX",
+   "site": "V&A"
+  },
+  {
+   "id": "scottish-type",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "The Scottishness of Scottish Type, with Paul Barnes",
+   "tags": [
+    "Talk",
+    "Typography"
+   ],
+   "url": "https://sbf.org.uk/whats-on/talks/the-scottishness-of-scottish-type",
+   "lede": "Type designer Paul Barnes on how the modern typeface was invented in Scotland, for the release of Spectator.",
+   "start": "2027-01-14T19:00",
+   "end": "2027-01-14T21:15",
+   "when": "Thu 14 Jan, 7pm to 8:30pm, St Bride Foundation, Fleet Street.",
+   "status": "on sale",
+   "price": "£5 plus booking fee",
+   "facts": [
+    [
+     "Tickets",
+     "sales end at 4pm on the day."
+    ],
+    [
+     "Good to know",
+     "the in-person ticket includes two drinks. You can also watch online."
+    ]
+   ],
+   "place": "St Bride Foundation",
+   "map": "St Bride Foundation, 14 Bride Lane, London EC4Y 8EQ",
+   "community": "st-bride",
+   "site": "St Bride Foundation",
+   "photoFrom": "https://a.storyblok.com/f/330306/1052x592/ccd1c9ae96/talkpb.png"
+  },
+  {
+   "id": "parliament-of-things",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "A Parliament of Things",
+   "tags": [
+    "Exhibition",
+    "Art",
+    "Free"
+   ],
+   "url": "https://www.vam.ac.uk/event/gWegRpB4JBP/a-parliament-of-things-jan-2027",
+   "lede": "Architecture students from The Bartlett take over V&A East for one day with 15 experimental installations.",
+   "start": "2027-01-16T10:00",
+   "end": "2027-01-16T18:00",
+   "when": "Sat 16 Jan, 10am to 6pm, V&A East Museum, Stratford.",
+   "status": "on sale",
+   "price": "Free",
+   "facts": [],
+   "place": "V&A East Museum",
+   "map": "V&A East Museum, 107 Carpenters Road, London E20 2AR",
+   "site": "V&A"
+  },
+  {
+   "id": "lws-january",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "London Web Standards: design system documentation and foldable screens",
+   "tags": [
+    "Meetup",
+    "Design systems",
+    "Free"
+   ],
+   "url": "https://londonwebstandards.org/events/lws-jan-2027/",
+   "lede": "Amy Hupe on making design system documentation useful today, and Diego González on designing the web for foldable phones.",
+   "start": "2027-01-19T18:30",
+   "end": "2027-01-19T20:30",
+   "when": "Tue 19 Jan, 6:30pm to 8:30pm, Civo Tech Junction, Shoreditch.",
+   "status": "on sale",
+   "price": "Free",
+   "facts": [
+    [
+     "Tickets",
+     "free, booked [on Tito](https://ti.to/lws/jan-2027)."
+    ]
+   ],
+   "place": "Civo Tech Junction",
+   "map": "Civo Tech Junction, 32-37 Cowper Street, London EC2A 4AW",
+   "community": "london-web-standards",
+   "site": "London Web Standards",
+   "order": 2
+  },
+  {
+   "id": "ai-design-jam-jan",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "AI Design Online Jam",
+   "tags": [
+    "Meetup",
+    "AI",
+    "Online"
+   ],
+   "url": "https://luma.com/ai-design-jam-jan",
+   "lede": "Watch designers work live with AI agents and design systems, and ask them questions as they go.",
+   "start": "2027-01-19T18:00",
+   "end": "2027-01-19T19:30",
+   "when": "Tue 19 Jan, 6pm to 7:30pm, online.",
+   "status": "on sale",
+   "price": "Free",
+   "facts": [
+    [
+     "Good to know",
+     "the next one is on 23 February."
+    ]
+   ],
+   "community": "into-design-systems",
+   "site": "Into Design Systems"
+  },
+  {
+   "id": "london-art-fair",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "London Art Fair 2027",
+   "tags": [
+    "Fair",
+    "Art"
+   ],
+   "url": "https://www.londonartfair.co.uk/tickets/",
+   "lede": "Modern and contemporary galleries from around the world, with talks and tours, at the start of the art year.",
+   "start": "2027-01-20",
+   "end": "2027-01-24",
+   "when": "Wed 20 to Sun 24 Jan, Business Design Centre, Islington.",
+   "status": "on sale",
+   "price": "From £21.25 for Wednesday Late",
+   "facts": [
+    [
+     "Also",
+     "there’s a preview on Tue 19 Jan, 5pm to 9pm, for £42.75 in advance."
+    ]
+   ],
+   "place": "Business Design Centre",
+   "map": "Business Design Centre, 52 Upper Street, London N1 0QH",
+   "site": "London Art Fair"
+  },
+  {
+   "id": "power-of-context",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "High Speed, High Craft: the power of context",
+   "tags": [
+    "Meetup",
+    "AI",
+    "Free"
+   ],
+   "url": "https://luma.com/power-of-context",
+   "lede": "Short talks and live demos on what product teams need to know before AI helps them build, from Granola and the founder of Supertest.",
+   "start": "2027-01-21T18:00",
+   "end": "2027-01-21T20:30",
+   "when": "Thu 21 Jan, 6pm to 8:30pm, Granola’s office, London.",
+   "status": "on sale",
+   "price": "Free",
+   "facts": [
+    [
+     "Tickets",
+     "you ask for a place and the hosts approve it. They expect far more people than seats, so ask early."
+    ],
+    [
+     "Good to know",
+     "you see the exact address once you have a place."
+    ]
+   ],
+   "community": "granola",
+   "site": "Granola",
+   "order": 1
+  },
+  {
+   "id": "service-design-dinner",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Service Design Dinner and Panel",
+   "tags": [
+    "Social",
+    "Service design"
+   ],
+   "url": "https://luma.com/ip9z8x4y",
+   "lede": "A short panel, then a shared meal, about where service designers do their most interesting work and how to get into it.",
+   "start": "2027-01-21T18:00",
+   "end": "2027-01-21T21:00",
+   "when": "Thu 21 Jan, 6pm to 9pm, Hard Problems, London.",
+   "status": "on sale",
+   "price": "£25",
+   "facts": [
+    [
+     "Good to know",
+     "doors open at 5:30pm."
+    ],
+    [
+     "Same day",
+     "the Granola evening is at the same time."
+    ]
+   ],
+   "site": "Hard Problems"
+  },
+  {
+   "id": "food-ux-side-quest",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Food and UX Side Quest: board games",
+   "tags": [
+    "Social",
+    "UX"
+   ],
+   "url": "https://luma.com/yqqwm5o5",
+   "lede": "A relaxed day out with other UX people at a board game show in a food hall.",
+   "start": "2027-01-24T11:00",
+   "end": "2027-01-24T17:00",
+   "when": "Sun 24 Jan, 11am to 5pm, Corner Corner, Canada Water.",
+   "status": "on sale",
+   "price": "£25",
+   "facts": [
+    [
+     "Tickets",
+     "nearly full. The price includes your ticket to the show."
+    ]
+   ],
+   "place": "Corner Corner",
+   "map": "Corner Corner, Maritime Street, Canada Water, London SE16 7LL",
+   "community": "food-and-ux",
+   "site": "Food and UX",
+   "order": 3
+  },
+  {
+   "id": "glug-wet-jan",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Glug London: Wet Jan",
+   "tags": [
+    "Talk",
+    "Branding"
+   ],
+   "url": "https://www.eventbrite.co.uk/e/wet-jan-tickets-2005054151943",
+   "lede": "DASH Water, Thirst and Turner Duckworth on how design helps drinks brands stay relevant.",
+   "start": "2027-01-28T18:30",
+   "end": "2027-01-28T22:00",
+   "when": "Thu 28 Jan, 6:30pm to 10pm, The Bersey Warehouse, Old Street.",
+   "status": "on sale",
+   "price": "From £22.38",
+   "facts": [],
+   "place": "The Bersey Warehouse",
+   "map": "The Bersey Warehouse, 293 Old Street, London",
+   "community": "glug",
+   "site": "Glug"
+  },
+  {
+   "id": "creative-flair-live",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Creative Flair Live: five talks for artists",
+   "tags": [
+    "Conference",
+    "Art"
+   ],
+   "url": "https://creativeflair.org/live/",
+   "lede": "A day for working artists on pricing, building an audience, websites, galleries and funding.",
+   "start": "2027-01-29T10:00",
+   "end": "2027-01-29T19:00",
+   "when": "Fri 29 Jan, 10am to 7pm, Royal Society of Arts, Charing Cross.",
+   "status": "on sale",
+   "price": "£235, or £89 online",
+   "facts": [
+    [
+     "Tickets",
+     "in-person booking closes at midnight on Thu 14 January."
+    ]
+   ],
+   "place": "Royal Society of Arts",
+   "map": "RSA House, 8 John Adam Street, London WC2N 6EZ",
+   "site": "Creative Flair"
+  },
+  {
+   "id": "stop-motion-clay",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Stop motion animation with clay",
+   "tags": [
+    "Workshop",
+    "Animation"
+   ],
+   "url": "https://designmuseum.org/whats-on/talks-courses-and-workshops/workshop-stop-motion-animation-with-clay",
+   "lede": "A hands-on day of making a clay character and animating it, frame by frame.",
+   "start": "2027-01-30T10:00",
+   "when": "Sat 30 Jan, from 10am, Design Museum, Kensington.",
+   "status": "on sale",
+   "price": "£110",
+   "facts": [
+    [
+     "Price",
+     "£99 for students and £88 for members."
+    ]
+   ],
+   "place": "Design Museum",
+   "map": "The Design Museum, 224-238 Kensington High Street, London W8 6AG",
+   "site": "Design Museum"
+  },
+  {
+   "id": "big-draw-symposium",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Creative Symposium: Not for Present Delight",
+   "tags": [
+    "Conference",
+    "Art"
+   ],
+   "url": "https://www.eventbrite.co.uk/e/creative-symposium-not-for-present-delight-tickets-2005020983736",
+   "lede": "A day of talks and making for artists and designers about what a maker’s role is today, alongside the Ruskin Prize exhibition.",
+   "start": "2027-01-31T10:30",
+   "end": "2027-01-31T16:00",
+   "when": "Sun 31 Jan, 10:30am to 4pm, Trinity Buoy Wharf.",
+   "status": "on sale",
+   "price": "From £14",
+   "facts": [
+    [
+     "Good to know",
+     "the speakers haven’t been announced yet."
+    ]
+   ],
+   "place": "Trinity Buoy Wharf",
+   "map": "Trinity Buoy Wharf, 64 Orchard Place, London E14 0JY",
+   "site": "The Big Draw"
+  },
+  {
+   "id": "surface-design-show",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Surface Design Show 2027",
+   "tags": [
+    "Fair",
+    "Materials",
+    "Free"
+   ],
+   "url": "https://www.surfacedesignshow.com/visit",
+   "lede": "New materials and finishes, shown to architects and designers.",
+   "start": "2027-02-02",
+   "end": "2027-02-04",
+   "when": "Tue 2 to Thu 4 Feb, Business Design Centre, Islington.",
+   "status": "on sale",
+   "price": "Free",
+   "facts": [
+    [
+     "Tickets",
+     "free, but you need to register."
+    ]
+   ],
+   "place": "Business Design Centre",
+   "map": "Business Design Centre, 52 Upper Street, London N1 0QH",
+   "site": "Surface Design Show"
+  },
+  {
+   "id": "make-it-showcase",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "AI x Design: Make It Showcase II",
+   "tags": [
+    "Meetup",
+    "AI",
+    "Free"
+   ],
+   "url": "https://luma.com/zaaxqon3",
+   "lede": "An informal open mic where designers and design engineers show what they have been making with AI tools.",
+   "start": "2027-02-03T18:30",
+   "end": "2027-02-03T21:30",
+   "when": "Wed 3 Feb, 6:30pm to 9:30pm, Made by Many, Angel.",
+   "status": "sold out",
+   "price": "Free",
+   "facts": [
+    [
+     "Tickets",
+     "full, but you can join the waiting list on the same page."
+    ]
+   ],
+   "place": "Made by Many",
+   "map": "Made by Many, Diespeker Wharf, 38 Graham Street, London N1 8JX",
+   "site": "Made by Many"
+  },
+  {
+   "id": "letters-legends",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Letters and Legends, with Seb Lester",
+   "tags": [
+    "Talk",
+    "Typography"
+   ],
+   "url": "https://sbf.org.uk/whats-on/talks/letters-legends",
+   "lede": "Lettering artist Seb Lester on type, heraldry and the art of the playing card.",
+   "start": "2027-02-04T19:00",
+   "end": "2027-02-04T20:30",
+   "when": "Thu 4 Feb, 7pm to 8:30pm, St Bride Foundation, Fleet Street.",
+   "status": "on sale",
+   "price": "From £12, or £10 online",
+   "facts": [],
+   "place": "St Bride Foundation",
+   "map": "St Bride Foundation, 14 Bride Lane, London EC4Y 8EQ",
+   "community": "st-bride",
+   "site": "St Bride Foundation",
+   "photoFrom": "https://a.storyblok.com/f/330306/1052x592/83e04e9a70/website-head-photo-size-19.png"
+  },
+  {
+   "id": "anya-hindmarch",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "An Evening with Anya Hindmarch",
+   "tags": [
+    "Talk",
+    "Design"
+   ],
+   "url": "https://designmuseum.org/whats-on/talks-courses-and-workshops/an-evening-with-anya-hindmarch",
+   "lede": "The British designer talks about building a brand known for craft and playful ideas.",
+   "start": "2027-02-09T19:00",
+   "end": "2027-02-09T20:20",
+   "when": "Tue 9 Feb, 7pm to 8:20pm, Design Museum, Kensington.",
+   "status": "on sale",
+   "price": "From £29",
+   "facts": [],
+   "place": "Design Museum",
+   "map": "The Design Museum, 224-238 Kensington High Street, London W8 6AG",
+   "site": "Design Museum"
+  },
+  {
+   "id": "accessibility-by-design",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Accessibility by Design",
+   "tags": [
+    "Meetup",
+    "UX",
+    "Free"
+   ],
+   "url": "https://luma.com/mamba-meets-london",
+   "lede": "Two product teams share how they meet European accessibility rules and still make something people enjoy using.",
+   "start": "2027-02-18T18:00",
+   "end": "2027-02-18T20:00",
+   "when": "Thu 18 Feb, 6pm to 8pm, London.",
+   "status": "on sale",
+   "price": "Free",
+   "facts": [
+    [
+     "Good to know",
+     "you see the exact address once you have a place."
+    ]
+   ],
+   "site": "Hackmamba"
+  },
+  {
+   "id": "state-of-the-browser",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "State of the Browser 2027",
+   "tags": [
+    "Conference",
+    "Web"
+   ],
+   "url": "https://2027.stateofthebrowser.com/",
+   "lede": "A friendly one-day conference about the modern web and accessibility.",
+   "start": "2027-03-06T09:30",
+   "end": "2027-03-06T17:00",
+   "when": "Sat 6 Mar, 9:30am to 5pm, Barbican Centre.",
+   "status": "check",
+   "price": "From £30 online",
+   "deadline": "2027-01-31",
+   "facts": [
+    [
+     "Tickets",
+     "check [Tito](https://ti.to/lws/sotb2027) for in-person tickets."
+    ]
+   ],
+   "place": "Barbican Centre",
+   "map": "Barbican Centre, Silk Street, London EC2Y 8DS",
+   "community": "london-web-standards",
+   "site": "London Web Standards",
+   "photoFrom": "https://ti.to/lws/sotb2027"
+  },
+  {
+   "id": "nue-forms",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Nue Forms: reimagining material culture",
+   "tags": [
+    "Talk",
+    "Design"
+   ],
+   "url": "https://designmuseum.org/whats-on/talks-courses-and-workshops/nue-forms-reimagining-material-culture",
+   "lede": "Mac Collins and Giles Tettey Nartey on how memory and ritual shape what they design, with a short tour of their work.",
+   "start": "2027-03-23T19:15",
+   "end": "2027-03-23T20:35",
+   "when": "Tue 23 Mar, 7:15pm to 8:35pm, Design Museum, Kensington.",
+   "status": "on sale",
+   "price": "£17",
+   "facts": [
+    [
+     "Price",
+     "£14 concessions and £13 for members."
+    ]
+   ],
+   "place": "Design Museum",
+   "map": "The Design Museum, 224-238 Kensington High Street, London W8 6AG",
+   "site": "Design Museum"
+  },
+  {
+   "id": "es-devlin",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "Es Devlin: Other Worlds",
+   "tags": [
+    "Exhibition",
+    "Design"
+   ],
+   "url": "https://designmuseum.org/exhibitions-and-displays/es-devlin-other-worlds",
+   "lede": "Thirty years of sculpture, stage design and light by Es Devlin, in her first retrospective in Europe.",
+   "start": "2026-10-02",
+   "end": "2027-04-04",
+   "when": "Until Sun 4 Apr, Design Museum, Kensington.",
+   "status": "on sale",
+   "price": "Timed ticket",
+   "facts": [],
+   "place": "Design Museum",
+   "map": "The Design Museum, 224-238 Kensington High Street, London W8 6AG",
+   "site": "Design Museum"
+  },
+  {
+   "id": "simone-brewster",
+   "kind": "london",
+   "found": "2026-12-30",
+   "title": "PLATFORM: Simone Brewster",
+   "tags": [
+    "Exhibition",
+    "Design",
+    "Free"
+   ],
+   "url": "https://designmuseum.org/exhibitions-and-displays/platform-simone-brewster",
+   "lede": "Furniture, jewellery and objects by the London designer Simone Brewster.",
+   "start": "2026-02-13",
+   "end": "2027-01-21",
+   "when": "Until Thu 21 Jan, Design Museum, Kensington.",
+   "status": "on sale",
+   "price": "Free",
+   "facts": [
+    [
+     "Tickets",
+     "no booking needed."
+    ]
+   ],
+   "place": "Design Museum",
+   "map": "The Design Museum, 224-238 Kensington High Street, London W8 6AG",
+   "site": "Design Museum"
+  },
+  {
+   "id": "camp-digital",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "Camp Digital 2027",
+   "tags": [
+    "Conference",
+    "UX",
+    "UK"
+   ],
+   "url": "https://events.humanitix.com/campdigital",
+   "lede": "A one-day design and digital conference with talks, workshops and an afterparty.",
+   "start": "2027-05-13T09:00",
+   "end": "2027-05-13T17:30",
+   "when": "Thu 13 May, 9am to 5:30pm, Royal Northern College of Music, Manchester.",
+   "status": "on sale",
+   "price": "£195 + VAT",
+   "deadline": "2026-12-30",
+   "facts": [
+    [
+     "Price",
+     "there’s a £13.67 fee on top. Watching online is £50 + VAT."
+    ]
+   ],
+   "place": "Royal Northern College of Music",
+   "map": "Royal Northern College of Music, 124 Oxford Road, Manchester",
+   "site": "Camp Digital"
+  },
+  {
+   "id": "leading-design",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "Leading Design London 2027",
+   "tags": [
+    "Conference",
+    "Leadership",
+    "UK"
+   ],
+   "url": "https://ti.to/clearleft/leading-design-london-2027",
+   "lede": "Two days for people who lead design teams, or want to.",
+   "start": "2027-11-10T09:00",
+   "end": "2027-11-11T17:00",
+   "when": "Wed 10 to Thu 11 Nov, London.",
+   "status": "on sale",
+   "price": "£995 + VAT",
+   "deadline": "2026-12-31",
+   "then": "£1,195 + VAT",
+   "facts": [
+    [
+     "Price",
+     "it rises again to £1,395 on 18 June and £1,595 in October."
+    ],
+    [
+     "Good to know",
+     "the venue hasn’t been announced yet."
+    ]
+   ],
+   "site": "Leading Design",
+   "photoFrom": "https://leadingdesign.com/conferences/london-2027"
+  },
+  {
+   "id": "future-product-days",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "Future Product Days 2027",
+   "tags": [
+    "Conference",
+    "UX",
+    "Europe"
+   ],
+   "url": "https://www.futureproductdays.com/tickets",
+   "lede": "A very big product and UX conference: over 4,000 people and five stages.",
+   "start": "2027-09-22",
+   "end": "2027-09-24",
+   "when": "Wed 22 to Fri 24 Sep, CityCube, Berlin.",
+   "status": "on sale",
+   "price": "€430 + VAT for two days",
+   "deadline": "2026-12-31",
+   "then": "it goes up in steps to €650 + VAT",
+   "facts": [
+    [
+     "Price",
+     "€730 + VAT adds a full-day masterclass on 24 September."
+    ]
+   ],
+   "place": "CityCube",
+   "map": "CityCube Berlin, Messedamm 26, Berlin",
+   "site": "Future Product Days",
+   "photoFrom": "https://www.futureproductdays.com/"
+  },
+  {
+   "id": "hatch-ateliers",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "Hatch Ateliers 2027",
+   "tags": [
+    "Workshop",
+    "Leadership",
+    "Europe"
+   ],
+   "url": "https://ateliers.design/",
+   "lede": "Three small two-day events for senior designers, on strategy, AI and leadership, with 50 to 70 places each.",
+   "start": "2027-04-22",
+   "end": "2027-05-21",
+   "when": "Thu 22 Apr to Fri 21 May, Lisbon, Berlin and Amsterdam.",
+   "status": "on sale",
+   "price": "From €1,160 + VAT",
+   "deadline": "2027-01-12",
+   "facts": [
+    [
+     "Lisbon",
+     "strategy, 22 and 23 April, €1,160 + VAT."
+    ],
+    [
+     "Berlin",
+     "AI, 13 and 14 May, €1,200 + VAT."
+    ],
+    [
+     "Amsterdam",
+     "leadership, 20 and 21 May, €1,400 + VAT."
+    ]
+   ],
+   "site": "Ateliers by Hatch"
+  },
+  {
+   "id": "uxcon-vienna",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "uxcon vienna 2027",
+   "tags": [
+    "Conference",
+    "UX",
+    "Europe"
+   ],
+   "url": "https://www.uxcon.io/",
+   "lede": "A friendly conference for UX designers and researchers, with about 600 people from 43 countries.",
+   "start": "2027-06-14",
+   "end": "2027-06-16",
+   "when": "Mon 14 to Wed 16 Jun, Kulturhaus Brotfabrik, Vienna.",
+   "status": "on sale",
+   "price": "€490",
+   "deadline": "2027-01-15",
+   "then": "€590",
+   "facts": [
+    [
+     "Speaking",
+     "you can apply to give a talk until 20 January."
+    ]
+   ],
+   "place": "Kulturhaus Brotfabrik",
+   "map": "Kulturhaus Brotfabrik, Absberggasse 27, Vienna",
+   "site": "uxcon",
+   "photoFrom": "https://cdn.prod.website-files.com/65d76a6e8aec5c8cfe20b32e/6ac61681e1792c6aa1760c64_Audimax-p-1600.webp"
+  },
+  {
+   "id": "ux-scotland",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "UX Scotland 2027",
+   "tags": [
+    "Conference",
+    "UX",
+    "UK"
+   ],
+   "url": "https://uxscotland.net/tickets",
+   "lede": "Two days of talks and workshops led by people who do the work.",
+   "start": "2027-06-09",
+   "end": "2027-06-10",
+   "when": "Wed 9 to Thu 10 Jun, John McIntyre Conference Centre, Edinburgh.",
+   "status": "on sale",
+   "price": "£425 + VAT and fee",
+   "deadline": "2027-01-29",
+   "facts": [
+    [
+     "Price",
+     "£529.97 in total. The page says the offer ends on 29 January 2026, which looks like a typing mistake for 2027."
+    ]
+   ],
+   "place": "John McIntyre Conference Centre",
+   "map": "John McIntyre Conference Centre, Edinburgh",
+   "site": "UX Scotland"
+  },
+  {
+   "id": "uxdx-new-york",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "UXDX New York 2027",
+   "tags": [
+    "Conference",
+    "UX",
+    "USA"
+   ],
+   "url": "https://uxdx.com/usa/2027/tickets/",
+   "lede": "Product, research, design and engineering teams on deciding what is worth building.",
+   "start": "2027-05-10",
+   "end": "2027-05-12",
+   "when": "Mon 10 to Wed 12 May, New York.",
+   "status": "on sale",
+   "price": "$919, or $319 online",
+   "deadline": "2027-01-30",
+   "then": "it goes up in steps to $1,449",
+   "facts": [],
+   "site": "UXDX",
+   "photoFrom": "https://i.ytimg.com/vi/_U52U1QQqM4/maxresdefault.jpg"
+  },
+  {
+   "id": "pixel-pioneers",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "Pixel Pioneers Bristol 2027",
+   "tags": [
+    "Conference",
+    "UI",
+    "UK"
+   ],
+   "url": "https://ti.to/pixel-pioneers/bristol-2027",
+   "lede": "A good-value day of UI design and front-end talks, in its tenth anniversary year.",
+   "start": "2027-06-11T09:30",
+   "end": "2027-06-11T17:15",
+   "when": "Fri 11 Jun, 9:30am to 5:15pm, Arnolfini, Bristol.",
+   "status": "on sale",
+   "price": "£129",
+   "deadline": "2027-01-31",
+   "then": "£229 in the end",
+   "facts": [
+    [
+     "Tickets",
+     "the early price can sell out before that date."
+    ]
+   ],
+   "place": "Arnolfini",
+   "map": "Arnolfini, 16 Narrow Quay, Bristol",
+   "site": "Pixel Pioneers"
+  },
+  {
+   "id": "sxsw-london",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "SXSW London 2027",
+   "tags": [
+    "Festival",
+    "Tech and culture",
+    "UK"
+   ],
+   "url": "https://www.sxswlondon.com/passes",
+   "lede": "Six days of talks, music, film and technology across Shoreditch.",
+   "start": "2027-05-24",
+   "end": "2027-05-29",
+   "when": "Mon 24 to Sat 29 May, Shoreditch, London.",
+   "status": "on sale",
+   "price": "£510 for a Festival Pass",
+   "deadline": "2027-01-31",
+   "then": "£850",
+   "facts": [
+    [
+     "Clash",
+     "it’s the same week as Figma Config and Clerkenwell Design Week."
+    ]
+   ],
+   "site": "SXSW London"
+  },
+  {
+   "id": "ux-rotterdam",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "UX Rotterdam 2027",
+   "tags": [
+    "Conference",
+    "UX",
+    "Europe"
+   ],
+   "url": "https://uxrotterdam.com/",
+   "lede": "Two days, 48 speakers and 14 workshops, with one ticket that covers everything.",
+   "start": "2027-04-22",
+   "end": "2027-04-23",
+   "when": "Thu 22 to Fri 23 Apr, Theater Zuidplein, Rotterdam.",
+   "status": "on sale",
+   "price": "€649 + VAT",
+   "deadline": "2027-03-01",
+   "facts": [],
+   "place": "Theater Zuidplein",
+   "map": "Theater Zuidplein, Rotterdam",
+   "site": "UX Rotterdam"
+  },
+  {
+   "id": "hatch-conference",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "Hatch Conference 2027",
+   "tags": [
+    "Conference",
+    "UX",
+    "Europe"
+   ],
+   "url": "https://www.hatchconference.com/",
+   "lede": "Europe’s event for senior product designers and design leaders, in Berlin’s old Tempelhof airport.",
+   "start": "2027-09-15",
+   "end": "2027-09-17",
+   "when": "Wed 15 to Fri 17 Sep, Tempelhof Airport, Berlin.",
+   "status": "on sale",
+   "price": "€570 + VAT",
+   "deadline": "2027-03-15",
+   "then": "€670 + VAT",
+   "facts": [
+    [
+     "Tickets",
+     "to go in person you apply for an invite first, then get a code to buy. [Apply here](https://www.hatchconference.com/invite)."
+    ],
+    [
+     "Online",
+     "€90 + VAT to watch both days."
+    ],
+    [
+     "Good to know",
+     "workshops on 15 September go on sale on 16 March."
+    ]
+   ],
+   "place": "Tempelhof Airport",
+   "map": "Flughafen Tempelhof, Platz der Luftbrücke 5, Berlin",
+   "site": "Hatch Conference"
+  },
+  {
+   "id": "ux-london",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "UX London 2027",
+   "tags": [
+    "Conference",
+    "UX",
+    "UK"
+   ],
+   "url": "https://ti.to/clearleft/ux-london-2027",
+   "lede": "Three days of talks and workshops: one on research, one on design and one on delivery.",
+   "start": "2027-07-06",
+   "end": "2027-07-08",
+   "when": "Tue 6 to Thu 8 Jul, CodeNode, Liverpool Street, London.",
+   "status": "on sale",
+   "price": "£595 + VAT a day, £1,495 for three",
+   "deadline": "2027-03-19",
+   "facts": [
+    [
+     "Tickets",
+     "the cheaper £1,295 tickets have sold out."
+    ]
+   ],
+   "place": "CodeNode",
+   "map": "CodeNode, 10 South Place, London EC2M 7EB",
+   "site": "UX London",
+   "photoFrom": "https://2027.uxlondon.com/"
+  },
+  {
+   "id": "figma-config",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "Figma Config 2027",
+   "tags": [
+    "Conference",
+    "UI",
+    "USA"
+   ],
+   "url": "https://config.figma.com/",
+   "lede": "Figma’s own conference, with more than 8,000 designers and builders.",
+   "start": "2027-05-25",
+   "end": "2027-05-27",
+   "when": "Tue 25 to Thu 27 May, San Francisco.",
+   "status": "on sale",
+   "price": "$600, or free online",
+   "then": "$1,200",
+   "facts": [
+    [
+     "Tickets",
+     "Figma hasn’t said when the early price ends."
+    ],
+    [
+     "Clash",
+     "it’s the same week as SXSW London and Clerkenwell Design Week."
+    ]
+   ],
+   "site": "Figma"
+  },
+  {
+   "id": "smashing-amsterdam",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "SmashingConf Amsterdam 2027",
+   "tags": [
+    "Conference",
+    "UI",
+    "Europe"
+   ],
+   "url": "https://smashingconf.com/amsterdam-2027/",
+   "lede": "A small, friendly conference for designers and UI engineers in a historic cinema.",
+   "start": "2027-05-18",
+   "end": "2027-05-21",
+   "when": "Tue 18 to Fri 21 May, Pathé Tuschinski, Amsterdam.",
+   "status": "on sale",
+   "price": "€495 + VAT early bird",
+   "facts": [
+    [
+     "Tickets",
+     "there are only 30 at the early price, so check it’s still there. The talks are on 19 and 20 May."
+    ]
+   ],
+   "place": "Pathé Tuschinski",
+   "map": "Pathé Tuschinski, Reguliersbreestraat, Amsterdam",
+   "site": "SmashingConf",
+   "photoFrom": "https://marcthiele.com/photos/smashingconf-antwerp-2023/sc-antwerp-2023-060.jpg"
+  },
+  {
+   "id": "ux-nordic",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "UX Nordic 2027",
+   "tags": [
+    "Conference",
+    "UX",
+    "Europe"
+   ],
+   "url": "https://www.uxnordic.com/tickets",
+   "lede": "A day of UX talks in Denmark, with a full-day workshop you can add.",
+   "start": "2027-04-14",
+   "end": "2027-04-15",
+   "when": "Wed 14 to Thu 15 Apr, Aarhus.",
+   "status": "on sale",
+   "price": "€420 + VAT early bird",
+   "then": "€500 + VAT",
+   "facts": [
+    [
+     "Price",
+     "€780 + VAT with the workshop."
+    ],
+    [
+     "Tickets",
+     "the page doesn’t say when the early price ends."
+    ]
+   ],
+   "site": "UX Nordic",
+   "photoFrom": "https://cdn.prod.website-files.com/620e5e9fcbfdc9eaf3aac12e%2F664793d5b6212555b3b97490_UX-Nordic-2023-mood-video-poster-00001.jpg"
+  },
+  {
+   "id": "design-ai-summit",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "Design + AI Summit 2027",
+   "tags": [
+    "Conference",
+    "AI",
+    "UK"
+   ],
+   "url": "https://designplusaisummit.com/",
+   "lede": "Two days on how design teams really use AI: one of workshops, one of talks.",
+   "start": "2027-06-16",
+   "end": "2027-06-17",
+   "when": "Wed 16 to Thu 17 Jun, Brighton Dome.",
+   "status": "on sale",
+   "price": "From £250 + VAT",
+   "facts": [
+    [
+     "Tickets",
+     "the lowest price is on sale now. The page doesn’t say when it ends."
+    ]
+   ],
+   "place": "Brighton Dome",
+   "map": "Brighton Dome, Church Street, Brighton",
+   "site": "Design + AI Summit"
+  },
+  {
+   "id": "ai-design-systems-conf",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "AI Design Systems Conference 2027",
+   "tags": [
+    "Conference",
+    "Design systems",
+    "Online"
+   ],
+   "url": "https://www.intodesignsystems.com/",
+   "lede": "Two afternoons online on building design systems that AI agents can use.",
+   "start": "2027-03-10",
+   "end": "2027-03-11",
+   "when": "Wed 10 to Thu 11 Mar, online.",
+   "status": "on sale",
+   "price": "$699",
+   "facts": [],
+   "community": "into-design-systems",
+   "site": "Into Design Systems"
+  },
+  {
+   "id": "offf-barcelona",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "OFFF Barcelona 2027",
+   "tags": [
+    "Festival",
+    "Art",
+    "Europe"
+   ],
+   "url": "https://www.offf.barcelona/",
+   "lede": "Three days of digital art, design and motion from studios around the world.",
+   "start": "2027-05-06",
+   "end": "2027-05-08",
+   "when": "Thu 6 to Sat 8 May, Disseny Hub, Barcelona.",
+   "status": "on sale",
+   "price": "€330 + VAT",
+   "facts": [],
+   "place": "Disseny Hub",
+   "map": "Disseny Hub Barcelona",
+   "site": "OFFF"
+  },
+  {
+   "id": "clerkenwell-design-week",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "Clerkenwell Design Week 2027",
+   "tags": [
+    "Festival",
+    "Design",
+    "Free"
+   ],
+   "url": "https://www.clerkenwelldesignweek.com/",
+   "lede": "Showrooms, installations and talks across Clerkenwell, free to walk around.",
+   "start": "2027-05-25",
+   "end": "2027-05-27",
+   "when": "Tue 25 to Thu 27 May, Clerkenwell, London.",
+   "status": "soon",
+   "price": "Free",
+   "facts": [],
+   "site": "Clerkenwell Design Week"
+  },
+  {
+   "id": "bdf-conference",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "Birmingham Design Festival conference",
+   "tags": [
+    "Conference",
+    "Design",
+    "UK"
+   ],
+   "url": "https://birminghamdesignfestival.org.uk/conference/",
+   "lede": "Two days of design talks from one of the UK’s best-liked festivals.",
+   "start": "2027-06-10",
+   "end": "2027-06-11",
+   "when": "Thu 10 to Fri 11 Jun, Birmingham.",
+   "status": "soon",
+   "price": "Not on sale yet",
+   "facts": [
+    [
+     "Tickets",
+     "they go on sale in early 2027."
+    ]
+   ],
+   "site": "Birmingham Design Festival",
+   "photoFrom": "https://birminghamdesignfestival.org.uk/wp-content/uploads/2026/02/BDF-CHANGE-26-WEB-BANNERS-GENERAL-3-scaled.jpg"
+  },
+  {
+   "id": "dandad-alive",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "D&AD Alive 2027",
+   "tags": [
+    "Festival",
+    "Creative",
+    "UK"
+   ],
+   "url": "https://www.dandad.org/festival",
+   "lede": "D&AD’s festival and its New Blood show for new talent, together for the first time.",
+   "start": "2027-06-28",
+   "end": "2027-06-30",
+   "when": "Mon 28 to Wed 30 Jun, Wapping, London.",
+   "status": "check",
+   "price": "On sale",
+   "facts": [
+    [
+     "Price",
+     "D&AD says to book now for the best rate, but not when that ends."
+    ]
+   ],
+   "site": "D&AD"
+  },
+  {
+   "id": "new-designers",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "New Designers 2027",
+   "tags": [
+    "Fair",
+    "Design",
+    "UK"
+   ],
+   "url": "https://www.newdesigners.com/",
+   "lede": "More than 3,000 of the UK’s graduating designers show their work in one place.",
+   "start": "2027-06-30",
+   "end": "2027-07-03",
+   "when": "Wed 30 Jun to Sat 3 Jul, Business Design Centre, Islington, London.",
+   "status": "soon",
+   "price": "Not on sale yet",
+   "facts": [],
+   "place": "Business Design Centre",
+   "map": "Business Design Centre, 52 Upper Street, London N1 0QH",
+   "site": "New Designers"
+  },
+  {
+   "id": "london-design-festival",
+   "kind": "world",
+   "found": "2026-12-30",
+   "title": "London Design Festival 2027",
+   "tags": [
+    "Festival",
+    "Design",
+    "UK"
+   ],
+   "url": "https://londondesignfestival.com/",
+   "lede": "Nine days of installations, open studios and talks all over the city.",
+   "start": "2027-09-18",
+   "end": "2027-09-26",
+   "when": "Sat 18 to Sun 26 Sep, across London.",
+   "status": "soon",
+   "price": "Programme to come",
+   "facts": [],
+   "site": "London Design Festival",
+   "photoFrom": "https://a.storyblok.com/f/158031/2000x1334/84a140f28f/ldf26_soul_credit_markcocksedge_007_web.jpg"
+  }
+ ],
+ "communities": [
+  {
+   "id": "food-and-ux",
+   "found": "2026-12-30",
+   "name": "Food and UX",
+   "tags": [
+    "UX",
+    "Socials"
+   ],
+   "url": "https://luma.com/foodandux",
+   "what": "UX people meeting over food. No talks and no agenda.",
+   "join": "Follow on Luma",
+   "cost": "Often free",
+   "last": "2026-12-01",
+   "next": "food-ux-side-quest",
+   "state": "active",
+   "site": "Food and UX"
+  },
+  {
+   "id": "friends-of-figma",
+   "found": "2026-12-30",
+   "name": "Friends of Figma London",
+   "tags": [
+    "UI",
+    "Workshops"
+   ],
+   "url": "https://friends.figma.com/london/",
+   "what": "Figma’s official London group, with demos, workshops and socials. About 2,670 members.",
+   "join": "Join on the Figma community site",
+   "cost": "Free",
+   "last": "2026-11-05",
+   "state": "active",
+   "site": "Friends of Figma London"
+  },
+  {
+   "id": "mostly-working",
+   "found": "2026-12-30",
+   "name": "Mostly Working",
+   "tags": [
+    "Product design",
+    "AI"
+   ],
+   "url": "https://luma.com/mostlyworking",
+   "what": "Design leaders show what they’ve built with AI and how it changed their work. Roughly once a month, plus a weekly podcast.",
+   "join": "Follow on Luma",
+   "cost": "See each event",
+   "state": "active",
+   "site": "Mostly Working"
+  },
+  {
+   "id": "granola",
+   "found": "2026-12-30",
+   "name": "Granola Design Engineering Night",
+   "tags": [
+    "Design engineering",
+    "Talks"
+   ],
+   "url": "https://luma.com/granola",
+   "what": "Talks and questions for people who work between design and code. The December one was number 11.",
+   "join": "Follow on Luma",
+   "cost": "Free",
+   "last": "2026-12-03",
+   "next": "power-of-context",
+   "state": "active",
+   "site": "Granola"
+  },
+  {
+   "id": "london-web-standards",
+   "found": "2026-12-30",
+   "name": "London Web Standards",
+   "tags": [
+    "Web",
+    "Design systems"
+   ],
+   "url": "https://londonwebstandards.org/",
+   "what": "Volunteer-run talks every two months on the web, accessibility and front-end design.",
+   "join": "Follow on their site",
+   "cost": "Free",
+   "next": "lws-january",
+   "state": "active",
+   "site": "London Web Standards",
+   "photoFrom": "https://londonwebstandards.org/events/lws-jan-2027/"
+  },
+  {
+   "id": "into-design-systems",
+   "found": "2026-12-30",
+   "name": "Into Design Systems",
+   "tags": [
+    "Design systems",
+    "Online"
+   ],
+   "url": "https://luma.com/intodesignsystems",
+   "what": "Casual online sessions where designers work live with AI and design systems.",
+   "join": "Follow on Luma",
+   "cost": "Free",
+   "last": "2026-11-24",
+   "next": "ai-design-jam-jan",
+   "state": "active",
+   "site": "Into Design Systems"
+  },
+  {
+   "id": "design-impact-lab",
+   "found": "2026-12-30",
+   "name": "Design Impact Lab",
+   "tags": [
+    "UX",
+    "Social impact"
+   ],
+   "url": "https://luma.com/designimpactlab",
+   "what": "UX designers and researchers who want to use their skills for good, meeting for walks and workshops.",
+   "join": "Follow on Luma",
+   "cost": "Free",
+   "last": "2026-12-13",
+   "state": "active",
+   "site": "Design Impact Lab"
+  },
+  {
+   "id": "ux-for-change",
+   "found": "2026-12-30",
+   "name": "UX for Change",
+   "tags": [
+    "UX",
+    "Social impact"
+   ],
+   "url": "https://www.meetup.com/ux-for-change/",
+   "what": "Responsible design, with talks, walks and a fellowship. About 3,380 members.",
+   "join": "Join on Meetup",
+   "cost": "Often free",
+   "next": "unlearning-room",
+   "state": "active",
+   "site": "UX for Change"
+  },
+  {
+   "id": "open-ux-design",
+   "found": "2026-12-30",
+   "name": "Open UX Design",
+   "tags": [
+    "UX",
+    "Online"
+   ],
+   "url": "https://www.meetup.com/open-ux-design/",
+   "what": "Online sessions where designers share what they’re learning and mentor each other. About 2,040 members.",
+   "join": "Join on Meetup",
+   "cost": "Free",
+   "state": "active",
+   "note": "The next session is on Fri 8 January, with a waiting list.",
+   "site": "Open UX Design"
+  },
+  {
+   "id": "type-and-faces",
+   "found": "2026-12-30",
+   "name": "Type&Faces",
+   "tags": [
+    "Typography",
+    "Talks"
+   ],
+   "url": "https://www.typeandfaces.com/",
+   "what": "A not-for-profit design community that meets every month in Bethnal Green to talk about type and design.",
+   "join": "Sign up to their newsletter",
+   "cost": "Paid tickets",
+   "last": "2026-12-03",
+   "state": "active",
+   "site": "Type&Faces",
+   "photoFrom": "https://www.eventbrite.co.uk/e/typefaces-december-tickets-2004870173659"
+  },
+  {
+   "id": "nicer-tuesdays",
+   "found": "2026-12-30",
+   "name": "Nicer Tuesdays",
+   "tags": [
+    "Creative",
+    "Talks"
+   ],
+   "url": "https://nicertuesdays.itsnicethat.com/",
+   "what": "It’s Nice That’s evening of short talks by designers, illustrators and studios, in Hackney.",
+   "join": "Sign up to their newsletter",
+   "cost": "Paid tickets",
+   "last": "2026-12-01",
+   "state": "active",
+   "site": "It’s Nice That"
+  },
+  {
+   "id": "glug",
+   "found": "2026-12-30",
+   "name": "Glug London",
+   "tags": [
+    "Creative",
+    "Talks"
+   ],
+   "url": "https://www.eventbrite.com/o/glug-events-121227581209",
+   "what": "Lively evenings of talks and drinks for designers and agencies.",
+   "join": "Follow on Eventbrite",
+   "cost": "From about £22",
+   "last": "2026-11-26",
+   "next": "glug-wet-jan",
+   "state": "active",
+   "note": "Use this link: their old website now belongs to a gambling site.",
+   "site": "Glug London",
+   "photoFrom": "https://www.eventbrite.com/e/glug-wrapped-tickets-2003267969423"
+  },
+  {
+   "id": "st-bride",
+   "found": "2026-12-30",
+   "name": "St Bride Foundation",
+   "tags": [
+    "Typography",
+    "Printing"
+   ],
+   "url": "https://sbf.org.uk/whats-on",
+   "what": "The home of print and type in London, with talks and letterpress workshops off Fleet Street.",
+   "join": "Come to a talk, or become a Friend",
+   "cost": "Friends pay from £7 a month",
+   "next": "scottish-type",
+   "state": "active",
+   "site": "St Bride Foundation",
+   "photoFrom": "https://a.storyblok.com/f/330306/1037x1274/c51e63a543/percy-delf-smith-ampersand-stencil-c-1930.jpg"
+  },
+  {
+   "id": "typocircle",
+   "found": "2026-12-30",
+   "name": "The Typographic Circle",
+   "tags": [
+    "Typography",
+    "Talks"
+   ],
+   "url": "https://www.typocircle.com/",
+   "what": "A fifty-year-old club for people who love type, with talks by well-known designers.",
+   "join": "Become a member",
+   "cost": "£45 a year",
+   "last": "2026-12-03",
+   "state": "active",
+   "site": "The Typographic Circle"
+  },
+  {
+   "id": "new-media-london",
+   "found": "2026-12-30",
+   "name": "New Media London",
+   "tags": [
+    "Digital art",
+    "Talks"
+   ],
+   "url": "https://luma.com/newmedialondon",
+   "what": "Evenings of talks, live visuals and music for people who make interactive art.",
+   "join": "Follow on Luma",
+   "cost": "About £5",
+   "last": "2026-12-03",
+   "state": "active",
+   "site": "New Media London",
+   "photoFrom": "https://luma.com/psz1ba2x"
+  },
+  {
+   "id": "creative-mornings",
+   "found": "2026-12-30",
+   "name": "CreativeMornings London",
+   "tags": [
+    "Creative",
+    "Talks"
+   ],
+   "url": "https://creativemornings.com/cities/ldn",
+   "what": "A free breakfast talk on a new theme each time, for all kinds of creative people.",
+   "join": "Sign up to their newsletter",
+   "cost": "Free",
+   "last": "2026-10-30",
+   "state": "active",
+   "site": "CreativeMornings London"
+  },
+  {
+   "id": "pd-ladies",
+   "found": "2026-12-30",
+   "name": "PD Ladies",
+   "tags": [
+    "Product design",
+    "For women"
+   ],
+   "url": "https://luma.com/pdladies",
+   "what": "A volunteer-run community for women in product design and UX research, with socials, a book club and mentoring.",
+   "join": "Follow on Luma",
+   "cost": "Often free",
+   "last": "2026-12-04",
+   "state": "active",
+   "site": "PD Ladies"
+  },
+  {
+   "id": "producttank",
+   "found": "2026-12-30",
+   "name": "ProductTank London",
+   "tags": [
+    "Product",
+    "Talks"
+   ],
+   "url": "https://www.meetup.com/producttank-london/",
+   "what": "Product managers and designers sharing how they work. A very big group, with about 20,100 members.",
+   "join": "Join on Meetup",
+   "cost": "Free",
+   "last": "2026-11-25",
+   "state": "active",
+   "site": "ProductTank London"
+  },
+  {
+   "id": "london-design-guide",
+   "found": "2026-12-30",
+   "name": "London Design Guide",
+   "tags": [
+    "Design",
+    "Calendar"
+   ],
+   "url": "https://luma.com/london-design-guide",
+   "what": "A calendar of design meetups across London, with a short list by email every Monday.",
+   "join": "Follow on Luma",
+   "cost": "Free",
+   "state": "active",
+   "site": "London Design Guide"
+  },
+  {
+   "id": "bow-arts",
+   "found": "2026-12-30",
+   "name": "Bow Arts",
+   "tags": [
+    "Art",
+    "Studios"
+   ],
+   "url": "https://bowarts.org/",
+   "what": "An arts charity in east London with studios, a gallery and events for artists.",
+   "join": "See what’s on",
+   "cost": "See each event",
+   "state": "active",
+   "site": "Bow Arts"
+  },
+  {
+   "id": "ixda-london",
+   "found": "2026-12-30",
+   "name": "IxDA London",
+   "tags": [
+    "Interaction design",
+    "Talks"
+   ],
+   "url": "https://www.meetup.com/ixda-london/",
+   "what": "Interaction designers who often meet on the last Wednesday of the month. About 5,000 members.",
+   "join": "Join on Meetup",
+   "cost": "See each event",
+   "state": "quiet",
+   "note": "Nothing is planned at the moment.",
+   "site": "IxDA London"
+  },
+  {
+   "id": "service-lab",
+   "found": "2026-12-30",
+   "name": "Service Lab London",
+   "tags": [
+    "Service design",
+    "Talks"
+   ],
+   "url": "https://www.meetup.com/service-lab-london/",
+   "what": "Talks for service designers and anyone curious about it. About 5,770 members.",
+   "join": "Join on Meetup",
+   "cost": "About £7",
+   "last": "2026-05-21",
+   "state": "quiet",
+   "note": "Nothing is planned at the moment.",
+   "site": "Service Lab London"
+  }
+ ]
+}

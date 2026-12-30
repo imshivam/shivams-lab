@@ -1,7 +1,7 @@
 // Everything in the Lab. To add a project, copy one entry, change it, and keep the list newest first.
 // kind: "app" | "web" | "artifact". icon: a key in ICONS (icons.js). shot: optional image in assets/shots.
 
-window.LAB_UPDATED = "2026-12-29";
+window.LAB_UPDATED = "2026-12-30";
 
 window.PROJECTS = [
   {
@@ -180,6 +180,32 @@ window.PROJECTS = [
     icon: "backgroundPlayground",
     links: [
       { label: "Open Playground", url: "https://imshivam.github.io/shivams-lab/background-playground/", primary: true },
+    ],
+  },
+  {
+    id: "design-scout",
+    tint: ["#FFE3DA", "#FF9E85"],
+    tintDark: ["#33190F", "#1E100B"],
+    name: "Design Scout",
+    kind: "web",
+    platform: "Web page, phone and Mac",
+    tagline: "Design meetups, communities and big conferences, before the early tickets go.",
+    about:
+      "A daily check of what's on for people who design software, and for anyone who likes art. London has talks, meetups and exhibitions, day by day. Big events has conferences around the world, sorted by the day their price goes up. Communities has groups in London to join, with the next time each one meets.",
+    highlights: [
+      "New London events every day",
+      "Conferences sorted by when the early price ends",
+      "Communities to join, with their next meetup",
+      "Updates by itself every morning",
+    ],
+    made: "December 2026",
+    updated: "2026-12-30",
+    version: "1.0",
+    stack: "HTML, CSS, JavaScript, Python, GitHub Actions",
+    where: "~/Documents/design-scout",
+    icon: "designScout",
+    links: [
+      { label: "Open Page", url: "https://imshivam.github.io/shivams-lab/design-scout/", primary: true },
     ],
   },
   {

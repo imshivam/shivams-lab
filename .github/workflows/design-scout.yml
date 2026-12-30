@@ -1,0 +1,67 @@
+# Puts the Design Scout's daily finds online. The scout runs in the cloud and pushes only design-scout/data.json,
+# to a branch named claude/design-scout-<date>. This takes that one file and nothing else from the branch, checks it
+# with the tools on main, fetches a picture for anything new, commits to main and removes the branch.
+# When it finishes, "Publish site" (pages.yml) publishes the result.
+# By hand from the Actions tab, it fetches missing pictures again, or the ones you name.
+name: Design scout
+
+on:
+  push:
+    branches: ["claude/design-scout-*"]
+    paths: [design-scout/data.json]
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Fetch these pictures again (ids, separated by spaces)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: design-scout
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main  # the tools always come from main, never from the scout's branch
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Take the new data and check it
+        if: github.event_name == 'push'
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          cp design-scout/data.json "$RUNNER_TEMP/old.json"
+          git fetch --depth 1 origin "refs/heads/$BRANCH"
+          git show FETCH_HEAD:design-scout/data.json > "$RUNNER_TEMP/new.json"
+          python3 design-scout/tools/check.py --file "$RUNNER_TEMP/new.json" --against "$RUNNER_TEMP/old.json"
+          cp "$RUNNER_TEMP/new.json" design-scout/data.json
+      - name: Fetch pictures
+        env:
+          ONLY: ${{ inputs.only }}
+        run: |
+          if [ -f "$RUNNER_TEMP/old.json" ]; then python3 design-scout/tools/pictures.py --against "$RUNNER_TEMP/old.json"
+          else python3 design-scout/tools/pictures.py $ONLY; fi
+      - name: Commit to main
+        run: |
+          git add design-scout/data.json design-scout/img design-scout/missing.json
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Design Scout: daily update"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
+      - name: Remove the scout's branch
+        if: github.event_name == 'push'
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: git push origin --delete "$BRANCH" || true
