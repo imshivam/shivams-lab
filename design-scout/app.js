@@ -27,17 +27,24 @@
     return e.then ? `${e.price} now, then ${stop(e.then)}` : stop(e.price);
   };
 
+  // the shortlist lives in this browser only: nothing about it goes online
+  const KEY = 'design-scout-saved';
+  const load = () => { try { const l = JSON.parse(localStorage.getItem(KEY)); return new Set(Array.isArray(l) ? l : []); } catch { return new Set(); } };
+  let saved = load();
+  const mark = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11v16L12 15.8 6.5 20z"/></svg>';
+  const keep = (e, words) => `<button class="${words ? 'btn quiet ' : ''}save" type="button" data-save="${esc(e.id)}" aria-pressed="${saved.has(e.id)}" aria-label="Save ${esc(e.title || e.name)}">${mark}${words ? `<span>${saved.has(e.id) ? 'Saved' : 'Save'}</span>` : ''}</button>`;
+
   // a picture that isn't there leaves the name in its place
   const pic = (e, lazy) => `<div class="pic" data-name="${esc(e.site)}"><img src="img/${esc(e.id)}.webp" alt="" ${lazy ? 'loading="lazy"' : ''} decoding="async"${e.pos ? ` style="object-position:${esc(e.pos)}"` : ''}></div>`;
   // "Free" is already said by the price
   const tags = e => `<p class="tags">${e.tags.filter(t => t !== 'Free' || !e.price).map(t => `<span>${esc(t)}</span>`).join(' · ')}</p>`;
   const facts = e => `<ul class="facts"><li>${where(e.when, e)}</li><li>${esc(price(e))}</li>${e.facts.map(([k, v]) => `<li><b>${esc(k)}:</b> ${rich(v)}</li>`).join('')}</ul>`;
   const label = e => ({ 'sold out': 'Open waiting list', check: 'Check tickets', soon: 'Open event page' })[e.status] || (/^free$/i.test(e.price) ? 'Get a free place' : 'Book tickets');
-  const act = e => over(e) ? '' : `<div class="act"><a class="btn${e.status === 'on sale' ? '' : ' quiet'}" href="${safe(e.url)}" ${out}>${label(e)}</a></div>`;
+  const act = e => `<div class="act">${over(e) ? '' : `<a class="btn${e.status === 'on sale' ? '' : ' quiet'}" href="${safe(e.url)}" ${out}>${label(e)}</a>`}${keep(e, true)}</div>`;
   const cls = (c, e) => `${c}${e.status === 'sold out' ? ' gone' : ''}`;
 
   const big = (e, i) => `<article class="${cls('new', e)}">${pic(e, i > 1)}<div><h2><a href="${safe(e.url)}" ${out}>${esc(e.title)}</a></h2>${tags(e)}<p class="lede">${esc(e.lede)}</p>${facts(e)}${act(e)}</div></article>`;
-  const card = (e, line) => `<article class="${cls('card', e)}">${pic(e, true)}<div><h4><a href="#${esc(e.id)}">${esc(e.title)}</a></h4>${tags(e)}${line}</div></article>`;
+  const card = (e, line) => `<article class="${cls('card', e)}">${pic(e, true)}<div><h4><a href="#${esc(e.id)}">${esc(e.title)}</a></h4>${tags(e)}${line}</div>${keep(e)}</article>`;
   const cost = e => e.status === 'sold out' ? 'Full.' : stop(e.price);
   const noDay = e => e.when.replace(/^\w{3} \d+ \w{3}, /, '');
   // one block per day, with the day beside it
@@ -55,43 +62,56 @@
     const fresh = l => l.filter(e => e.found === updated && e.order).sort(by('order')).slice(0, 3);
     document.getElementById('date').textContent = `Events and groups for people who design, checked on ${part(updated, { weekday: 'long', day: 'numeric', month: 'long' })}`;
 
+    const dated = e => e.kind === 'world' ? `<p class="cost">${esc(price(e))}</p><p>${where(e.when, e)}</p>` : `<p>${where(noDay(e), e)} ${esc(cost(e))}</p>`;
+    const rising = l => l.filter(e => e.deadline >= today && e.deadline <= plus(100) && e.status !== 'sold out').sort(by('deadline'));
+    const buy = l => sec('Buy before the price goes up', l, l => days(l, e => e.deadline, e => `<p class="cost">${esc(e.price)}${e.then ? `, then ${esc(e.then)}` : ''}</p><p>${where(e.when, e)}</p>`));
+    const running = l => l.filter(e => e.start.slice(0, 10) < today).sort(by('end'));
+    const open = l => sec('Open now', l, l => `<div class="grid">${l.map(e => card(e, `<p>${where(e.when, e)} ${esc(cost(e))}</p>`)).join('')}</div>`);
+    const coming = (t, l) => sec(t, l, l => days(l, e => e.start.slice(0, 10), dated));
+
+    const next = c => { const e = c.next && find(c.next); return e && !over(e) ? e : null; };
+    const group = c => {
+      const e = next(c);
+      return `<article class="card group">${pic(c, true)}<div><h4><a href="${safe(c.url)}" ${out}>${esc(c.name)}</a></h4>${tags(c)}<p class="what">${esc(c.what)}</p>${e ? `<p>Next: <a class="next" href="#${esc(e.id)}">${esc(e.when.split(',')[0])}, ${esc(e.title)}</a></p>` : c.note ? `<p>${esc(c.note)}</p>` : c.last ? `<p>Last met in ${part(c.last, { month: 'long', year: 'numeric' })}.</p>` : ''}<p>${esc(c.join)}. ${esc(stop(c.cost))}</p></div>${keep(c)}</article>`;
+    };
+    const grid = l => `<div class="grid groups">${l.map(group).join('')}</div>`;
+
     const views = {
       london: () => {
         const all = events.filter(e => e.kind === 'london'), live = all.filter(e => !over(e)), top = fresh(live), rest = live.filter(e => !top.includes(e));
-        const on = rest.filter(e => e.start.slice(0, 10) < today).sort(by('end')), next = rest.filter(e => !on.includes(e)).sort(by('start'));
-        return top.map(big).join('')
-          + sec('Coming up', next, l => days(l, e => e.start.slice(0, 10), e => `<p>${where(noDay(e), e)} ${esc(cost(e))}</p>`))
-          + sec('Open now', on, l => `<div class="grid">${l.map(e => card(e, `<p>${where(e.when, e)} ${esc(cost(e))}</p>`)).join('')}</div>`)
+        const on = running(rest);
+        return top.map(big).join('') + coming('Coming up', rest.filter(e => !on.includes(e)).sort(by('start'))) + open(on)
           + past(all.filter(over));
       },
       big: () => {
         const all = events.filter(e => e.kind === 'world'), live = all.filter(e => !over(e));
-        const soon = live.filter(e => e.deadline >= today && e.deadline <= plus(100) && e.status !== 'sold out').sort(by('deadline')), rest = live.filter(e => !soon.includes(e)).sort(by('start'));
-        return sec('Buy before the price goes up', soon, l => days(l, e => e.deadline, e => `<p class="cost">${esc(e.price)}${e.then ? `, then ${esc(e.then)}` : ''}</p><p>${where(e.when, e)}</p>`))
-          + sec('More big events', rest, l => days(l, e => e.start.slice(0, 10), e => `<p class="cost">${esc(price(e))}</p><p>${where(e.when, e)}</p>`))
+        const soon = rising(live);
+        return buy(soon) + coming('More big events', live.filter(e => !soon.includes(e)).sort(by('start')))
           + past(all.filter(over));
       },
       groups: () => {
-        const next = c => { const e = c.next && find(c.next); return e && !over(e) ? e : null; };
-        const group = c => {
-          const e = next(c);
-          return `<article class="card group">${pic(c, true)}<div><h4><a href="${safe(c.url)}" ${out}>${esc(c.name)}</a></h4>${tags(c)}<p class="what">${esc(c.what)}</p>${e ? `<p>Next: <a class="next" href="#${esc(e.id)}">${esc(e.when.split(',')[0])}, ${esc(e.title)}</a></p>` : c.note ? `<p>${esc(c.note)}</p>` : c.last ? `<p>Last met in ${part(c.last, { month: 'long', year: 'numeric' })}.</p>` : ''}<p>${esc(c.join)}. ${esc(stop(c.cost))}</p></div></article>`;
-        };
-        const grid = l => `<div class="grid groups">${l.map(group).join('')}</div>`;
         const soon = communities.filter(next).sort((a, b) => next(a).start < next(b).start ? -1 : 1), quiet = communities.filter(c => c.state === 'quiet' && !soon.includes(c));
         return sec('Meeting soon', soon, grid) + sec('Worth joining', communities.filter(c => !soon.includes(c) && !quiet.includes(c)), grid) + sec('Quiet at the moment', quiet, grid);
+      },
+      saved: () => {
+        const all = events.filter(e => saved.has(e.id)), live = all.filter(e => !over(e)), soon = rising(live), on = running(live.filter(e => !soon.includes(e)));
+        return buy(soon) + coming('Coming up', live.filter(e => !soon.includes(e) && !on.includes(e)).sort(by('start'))) + open(on)
+          + sec('Communities', communities.filter(c => saved.has(c.id)), grid) + past(all.filter(over))
+          || '<p class="lede empty">Nothing saved yet. Tap the bookmark on an event or a community to keep it here.</p>';
       },
     };
 
     let view = '';
     const lost = ev => { if (ev.target.matches('.pic img')) ev.target.parentNode.classList.add('none'); };
     $main.addEventListener('error', lost, true); $sheet.addEventListener('error', lost, true);
+    const has = id => [...$main.querySelectorAll('[data-save]')].some(b => b.dataset.save === id);
     const paint = v => {
-      if (v === view) return;
-      const first = !view; view = v;
+      // taking something out leaves it in the list until you come back, so a slip is easy to undo
+      if (v === view && !(v === 'saved' && [...saved].some(id => !has(id) && (find(id) || communities.some(c => c.id === id))))) return;
+      const first = !view, same = v === view; view = v;
       $main.innerHTML = views[v]() || '<p class="lede">Nothing to show yet.</p>';
       $nav.querySelectorAll('a').forEach(a => a.hash === '#' + v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-      if (!first && scrollY > $main.offsetTop) scrollTo(0, $nav.offsetTop - 24);
+      if (!first && !same && scrollY > $main.offsetTop) scrollTo(0, $nav.offsetTop - 24);
     };
     const show = () => {
       const id = location.hash.slice(1), e = find(id);
@@ -106,13 +126,13 @@
 
     // opening and closing: the picture travels between its place in the list and the event, the rest fades
     const $html = document.documentElement, calm = matchMedia('(prefers-reduced-motion: reduce)');
-    let swiped = false, run = null;
+    let swiped = false, flung = false, run = null;
     const seen = el => { if (!el) return false; const r = el.getBoundingClientRect(); return r.width > 0 && r.bottom > 0 && r.top < innerHeight; };
     const inList = id => { const a = [...$main.querySelectorAll('.card h4 a')].find(a => a.hash === '#' + id); return a && a.closest('.card').querySelector('.pic'); };
     const move = () => {
       const id = location.hash.slice(1), opening = !!find(id), skip = swiped;
       swiped = false;
-      if (skip || opening === $sheet.open || !document.startViewTransition) return show();
+      if (skip || flung || opening === $sheet.open || !document.startViewTransition) return show();
       const from = inList(opening ? id : $sheet.dataset.id), inEvent = $sheet.querySelector('.pic');
       const travels = !calm.matches && seen(from) && (opening || seen(inEvent));
       const name = (el, on) => { if (el) el.style.viewTransitionName = on && travels ? 'event-pic' : ''; };
@@ -122,7 +142,7 @@
       const t = run = document.startViewTransition(async () => {
         name(opening ? from : inEvent, false);
         show();
-        const to = opening ? $sheet.querySelector('.pic') : from;
+        const to = opening ? $sheet.querySelector('.pic') : inList($sheet.dataset.id) || from;
         name(to, true);
         // wait for the picture so it never travels as an empty box, but not for long
         if (travels) await Promise.race([to.firstElementChild.decode().catch(() => {}), new Promise(r => setTimeout(r, 200))]);
@@ -136,6 +156,56 @@
     const leave = () => { if (opened) { opened = false; history.back(); } else { history.replaceState(null, '', '#' + view); move(); } };
     $sheet.addEventListener('click', ev => { if (ev.target.closest('.close')) leave(); });
     $sheet.addEventListener('cancel', ev => { ev.preventDefault(); leave(); });
+    const toggle = id => {
+      saved = load();
+      saved.has(id) ? saved.delete(id) : saved.add(id);
+      try { localStorage.setItem(KEY, JSON.stringify([...saved])); } catch {}
+      reflect();
+    };
+    const reflect = () => document.querySelectorAll('[data-save]').forEach(b => {
+      const on = saved.has(b.dataset.save), t = b.querySelector('span');
+      b.setAttribute('aria-pressed', on); if (t) t.textContent = on ? 'Saved' : 'Save';
+    });
+    document.addEventListener('click', ev => { const b = ev.target.closest('[data-save]'); if (b) toggle(b.dataset.save); });
+    addEventListener('storage', ev => { if (ev.key === KEY || ev.key === null) { saved = load(); reflect(); } });
+
+    // on a touch screen, pull the event down from its top to close it
+    // (on the whole page, because Safari sends touches there while the opening animation plays)
+    let pull = null;
+    const place = y => { $sheet.style.transform = y ? `translateY(${y}px)` : ''; $sheet.style.setProperty('--veil', Math.max(0, 1 - y / innerHeight)); };
+    const reset = () => { $sheet.classList.remove('pulled', 'let-go'); $sheet.removeAttribute('style'); };
+    const glide = (y, then) => {
+      let done = false; const end = () => { if (!done) { done = true; then(); } };
+      if (calm.matches) return end();
+      $sheet.classList.add('let-go'); $sheet.offsetHeight; place(y); setTimeout(end, 300);
+    };
+    document.addEventListener('touchstart', ev => {
+      if (pull && pull.on) return;
+      pull = $sheet.open && ev.touches.length === 1 && $sheet.scrollTop <= 0 && !$sheet.classList.contains('pulled') ? { x: ev.touches[0].clientX, y: ev.touches[0].clientY, on: false, last: [] } : null;
+    }, { passive: true });
+    document.addEventListener('touchmove', ev => {
+      if (!pull) return;
+      const t = ev.touches[0], dx = t.clientX - pull.x, dy = t.clientY - pull.y;
+      if (!pull.on) {
+        if (!dx && !dy) return;
+        if (dy <= Math.abs(dx) || ev.touches.length > 1 || !ev.cancelable) { pull = null; return; }
+        pull.on = true; $sheet.classList.add('pulled');
+        if ($html.dataset.motion && run) run.skipTransition();  // still opening
+      }
+      ev.preventDefault();
+      pull.last = [...pull.last.filter(p => ev.timeStamp - p.t < 100), { t: ev.timeStamp, y: t.clientY }];
+      pull.dy = Math.max(0, dy); place(pull.dy);
+    }, { passive: false });
+    const release = ev => {
+      if (!pull || !pull.on) { pull = null; return; }
+      const { dy, last } = pull, a = last[0], b = last[last.length - 1], speed = ev.timeStamp - b.t < 80 && b.t > a.t ? (b.y - a.y) / (b.t - a.t) : 0;
+      pull = null;
+      if (ev.type === 'touchend' && speed > -.2 && (dy > innerHeight * .22 || (speed > .5 && dy > 24))) glide(innerHeight, () => { flung = true; leave(); });
+      else glide(0, reset);
+    };
+    document.addEventListener('touchend', release); document.addEventListener('touchcancel', release);
+    $sheet.addEventListener('close', () => { flung = false; reset(); });
+
     // a swipe back already has its own animation, so don't add a second one
     addEventListener('popstate', ev => { swiped = !!ev.hasUAVisualTransition; });
     addEventListener('hashchange', move);

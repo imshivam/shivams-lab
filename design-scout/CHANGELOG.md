@@ -2,6 +2,11 @@
 
 What changed on the page and how it works. The daily finds are in the file's history.
 
+## 1.1 (30 December 2026)
+- Save an event or a community with the bookmark, and find it again under Saved. Shivam wanted a way back to the things worth booking, joining or checking later.
+- Saved things stay in the browser on that device. Nothing about them goes online.
+- On a phone, swipe an event down from its top to close it. The X still works.
+
 ## 1.0 (30 December 2026)
 - First version: London events, big events around the world, and communities to join, each in its own list.
 - Big events are sorted by the day the price goes up, so the early tickets come first.

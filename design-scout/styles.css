@@ -73,7 +73,7 @@ h1{font-size:clamp(46px,9.6vw,168px);line-height:.94;letter-spacing:-.05em;margi
 main{padding-bottom:clamp(64px,8vw,136px)}
 
 /* one event */
-dialog{width:100%;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink);overscroll-behavior:contain}
+dialog{width:100%;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink);overscroll-behavior:none}
 dialog::backdrop{background:var(--bg)}
 .one{max-width:1180px;margin-inline:auto;padding:32px max(5vw,20px) 80px}
 /* sits in the corner of the picture and stays there while the event scrolls; the negative margin keeps it from taking up a row */
@@ -84,7 +84,7 @@ dialog::backdrop{background:var(--bg)}
 .one .body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(28px,5vw,80px)}
 .one .body .facts{margin-top:clamp(16px,1.5vw,24px)}
 .credit{margin-top:8px;font-size:14px;color:var(--mute)}
-html:has(dialog[open]){overflow:hidden}
+html:has(dialog[open]){overflow:hidden;overscroll-behavior:none}
 
 /* opening and closing an event */
 :root{--glide:cubic-bezier(.32,.72,0,1)}
@@ -141,4 +141,33 @@ main>.sec:first-child{padding-top:clamp(28px,4vw,64px)}
 @media(max-width:820px){
  nav{gap:0 22px}
  .groups{gap:44px}
+}
+
+/* saving something for later */
+.save{cursor:pointer;font:inherit;color:var(--ink)}
+.save svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.save[aria-pressed=true] svg{fill:currentColor}
+.save:not(.btn){position:absolute;z-index:1;top:10px;right:10px;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--bg)}
+.btn.save{gap:8px;border:0;font-weight:500;margin-left:0}
+.btn.save svg{margin-left:-5px}
+.day .card{grid-template-columns:clamp(112px,15vw,210px) minmax(0,1fr) 44px}
+.day .save{position:relative;inset:auto;background:none;color:var(--mute)}
+.day .save:hover,.day .save[aria-pressed=true]{color:var(--ink)}
+.empty{padding-top:clamp(28px,4vw,64px);max-width:26em}
+@media(max-width:820px){
+ nav{gap:0 clamp(13px,4.6vw,22px)}
+ nav a{font-size:clamp(16px,4.6vw,19px)}
+ /* under the small picture, where there is room */
+ .day .card{grid-template-columns:94px minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 14px}
+ .day .card>div:not(.pic){grid-area:1/2/3/3}
+ .day .save{grid-area:2/1;margin:2px 0 0 -11px}
+}
+
+/* pulling an event down to close it */
+dialog.pulled{overflow:hidden;border-radius:18px 18px 0 0;will-change:transform}
+dialog.pulled::backdrop{background:#000;opacity:calc(var(--veil,1)*.45)}
+dialog.let-go{transition:transform .3s var(--glide)}
+dialog.let-go::backdrop{transition:opacity .3s var(--glide)}
+@media(hover:none) and (pointer:coarse){
+ .one::before{content:"";position:absolute;z-index:2;top:max(8px,env(safe-area-inset-top));left:50%;width:38px;height:5px;margin-left:-19px;border-radius:9px;background:#fff;box-shadow:0 0 0 .5px #0004,0 1px 4px #0005}
 }
