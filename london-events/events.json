@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "events": [
+  {
+   "id": "man-who-fell-to-earth",
+   "found": "2026-12-31",
+   "title": "The Man Who Fell to Earth at 50, on the IMAX screen",
+   "tags": [
+    "Film",
+    "Sci-fi"
+   ],
+   "url": "https://whatson.bfi.org.uk/imax/Online/default.asp?BOparam::WScontent::loadArticle::permalink=man-who-fell-to-earth-50th-anniversary-intro",
+   "lede": "David Bowie plays an alien stranded on Earth in Nicolas Roeg's 1976 film, back on the BFI IMAX screen for its 50th anniversary.",
+   "start": "2027-01-10T10:45",
+   "when": "Sun 10 Jan, 10:45am, BFI IMAX, Waterloo. £18 to £21.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale. On 31 December the seat map showed about 225 seats free, roughly half the cinema."
+    ],
+    [
+     "Who's in the room",
+     "Adrian Wootton, Chief Executive of Film London, gives the introduction. No cast or crew are listed."
+    ],
+    [
+     "Good to know",
+     "the film runs 2 hours 19 minutes and is shown with descriptive subtitles. The introduction has live captions. Rated 15."
+    ],
+    [
+     "Same day",
+     "Hanif Kureishi is at Riverside Studios at 4pm, and the Andrew Haigh double bill is at The Arzner at 5pm."
+    ]
+   ],
+   "site": "BFI IMAX",
+   "order": 1,
+   "place": "BFI IMAX, Waterloo",
+   "map": "BFI IMAX, Waterloo, London"
+  },
+  {
+   "id": "kings-of-tomorrow",
+   "found": "2026-12-31",
+   "title": "Kings of Tomorrow with a full live band",
+   "tags": [
+    "Live music",
+    "House",
+    "Soul"
+   ],
+   "url": "https://dice.fm/event/5wokey-kings-of-tomorrow-live-ensemble-4th-feb-the-jazz-cafe-london-tickets",
+   "lede": "Sandy Rivera, the house producer behind Finally, plays his soulful house music with a full band instead of a DJ set.",
+   "start": "2027-02-04T19:00",
+   "when": "Thu 4 Feb, doors 7pm, The Jazz Cafe, Camden. £26.25.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "on sale on DICE, but I couldn't see how many are left. The venue holds 475."
+    ],
+    [
+     "Needs",
+     "18 and over."
+    ],
+    [
+     "Good to know",
+     "DICE gives refunds within 24 hours of buying, but not in the last 24 hours before the show."
+    ]
+   ],
+   "site": "DICE",
+   "order": 2,
+   "place": "The Jazz Cafe, Camden",
+   "map": "The Jazz Cafe, Camden, London"
+  },
   {
    "id": "haigh-double-bill",
    "found": "2026-12-28",
@@ -19,7 +88,7 @@
    "facts": [
     [
      "Tickets",
-     "on sale, with 8 seats and one wheelchair space left on 30 December. You pick your seat, up to 10 per booking."
+     "on sale, with only 3 seats and one wheelchair space left on 31 December, down from 8 the day before. You pick your seat, up to 10 per booking."
     ],
     [
      "Good to know",
@@ -181,7 +250,7 @@
    "lede": "Bradley Zero's yearly party moves to EartH for the first time, with house, disco and a line-up of friends kept secret until the night.",
    "start": "2026-12-31T22:00",
    "end": "2027-01-01T05:00",
-   "when": "Thu 31 Dec, 10pm to 5am, EartH, Dalston. From £30 on DICE.",
+   "when": "Thu 31 Dec, 10pm to 5am, EartH, Dalston. From £33.60 on DICE.",
    "status": "on sale",
    "facts": [
     [
@@ -190,7 +259,7 @@
     ],
     [
      "Changed",
-     "first listed from £15. DICE started at £28 on 27 December and £30 on 30 December."
+     "first listed from £15. DICE started at £28 on 27 December, £30 on 30 December and £33.60 on 31 December."
     ],
     [
      "Good to know",
@@ -541,7 +610,7 @@
     ],
     [
      "Changed",
-     "tickets started at £29.99 when first listed. On 30 December the page started at £49.99."
+     "tickets started at £29.99 when first listed. On 31 December the page started at £49.99."
     ],
     [
      "Needs",
@@ -630,7 +699,7 @@
    "facts": [
     [
      "Tickets",
-     "this added early show is on sale, with 96 left on 30 December. The 8:30pm show is out of stock."
+     "this added early show is on sale, with 87 left on 31 December. The 8:30pm show is out of stock."
     ],
     [
      "Also",
@@ -659,7 +728,7 @@
    "facts": [
     [
      "Tickets",
-     "the 7pm shows on Friday and Saturday are sold out. The other four were available on 17 December."
+     "the 7pm shows on Friday and Saturday are sold out. The other four were still on sale on 31 December."
     ],
     [
      "Clash",
@@ -1009,11 +1078,11 @@
    "lede": "The Ensouled Tour, live at the Sydney Opera House, on the IMAX screen. Matt Johnson and band members in person.",
    "start": "2027-01-21T18:00",
    "when": "Thu 21 Jan, 6pm, BFI IMAX, Waterloo.",
-   "status": "on sale",
+   "status": "sold out",
    "facts": [
     [
      "Tickets",
-     "on sale."
+     "sold out, according to the BFI IMAX page on 31 December."
     ],
     [
      "Clash",
@@ -1336,7 +1405,7 @@
     ],
     [
      "Tickets",
-     "on sale. His other three London dates are waiting list only."
+     "on sale, but the box package has sold out. His other three London dates are waiting list only."
     ]
    ],
    "site": "How To Academy",

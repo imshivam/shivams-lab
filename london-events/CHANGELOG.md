@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 31 December 2026
+- Evening update: added two finds, The Man Who Fell to Earth at 50 at BFI IMAX and Kings of Tomorrow with a live band at the Jazz Cafe. Both on sale. THE THE at BFI IMAX has sold out. The Andrew Haigh double bill at The Arzner is down to 3 seats, Hot Chip's early show has 87 tickets left, and Rhythm Section's New Year's Eve party now starts at £33.60. No other on-sale event in the next three weeks has sold out or moved.
+
 ## 30 December 2026
 - Evening update: no new finds. The scout confirmed A Long Winter with Andrew Haigh at BFI Southbank is on general sale, so its page now has the price (£12.70 to £14.50) and shows plenty of seats free. The Haigh double bill at The Arzner has 8 seats left, and Hot Chip's early show has 96 tickets. Peter Frankopan now starts at £49.99, up from £29.99, and Rhythm Section's New Year's Eve party at £30. No on-sale event in the next three weeks has sold out or moved.
 
