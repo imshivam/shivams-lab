@@ -2,6 +2,9 @@
 
 What changed on the page and how it works. The daily finds are in the file's history.
 
+## 1.2 (31 December 2026)
+- Swiping an event down now closes it the same way as the X: the picture glides back to its place in the list. Before, the whole event slid off the bottom, and Shivam wanted one closing animation.
+
 ## 1.1 (30 December 2026)
 - Save an event or a community with the bookmark, and find it again under Saved. Shivam wanted a way back to the things worth booking, joining or checking later.
 - Saved things stay in the browser on that device. Nothing about them goes online.

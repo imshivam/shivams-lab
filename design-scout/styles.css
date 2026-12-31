@@ -98,8 +98,16 @@ html:has(dialog[open]){overflow:hidden;overscroll-behavior:none}
 ::view-transition-old(event-close){animation:clear .13s ease-out both}
 ::view-transition-new(event-close){animation:fade .25s ease-out .25s both}
 [data-motion=open] .one>:not(.pic,.close){animation:settle .5s var(--glide) .1s both}
-[data-motion=close]::view-transition-group(event-pic){animation-duration:.4s}
-[data-motion=close]::view-transition-new(root){animation-duration:.28s;animation-delay:.11s}
+[data-motion~=close]::view-transition-group(event-pic){animation-duration:.4s}
+[data-motion~=close]::view-transition-new(root){animation-duration:.28s;animation-delay:.11s}
+/* after a pull the list is already showing, so it stays put: the event's words clear first, then the sheet, on top of it */
+dialog.pulled .credit{view-transition-name:event-credit}
+dialog.pulled h2{view-transition-name:event-title}
+dialog.pulled .tags{view-transition-name:event-tags}
+dialog.pulled .body{view-transition-name:event-body}
+::view-transition-old(event-credit),::view-transition-old(event-title),::view-transition-old(event-tags),::view-transition-old(event-body){animation:clear .1s ease-out both}
+[data-motion~=pulled]::view-transition-new(root){animation:none;mix-blend-mode:normal}
+[data-motion~=pulled]::view-transition-old(root){z-index:1;mix-blend-mode:normal;animation:clear .24s ease-out .09s both}
 @keyframes fade{from{opacity:0}}
 @keyframes clear{to{opacity:0}}
 @keyframes settle{from{transform:translateY(12px)}}

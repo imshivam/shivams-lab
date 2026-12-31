@@ -126,19 +126,19 @@
 
     // opening and closing: the picture travels between its place in the list and the event, the rest fades
     const $html = document.documentElement, calm = matchMedia('(prefers-reduced-motion: reduce)');
-    let swiped = false, flung = false, run = null;
+    let swiped = false, run = null;
     const seen = el => { if (!el) return false; const r = el.getBoundingClientRect(); return r.width > 0 && r.bottom > 0 && r.top < innerHeight; };
     const inList = id => { const a = [...$main.querySelectorAll('.card h4 a')].find(a => a.hash === '#' + id); return a && a.closest('.card').querySelector('.pic'); };
     const move = () => {
       const id = location.hash.slice(1), opening = !!find(id), skip = swiped;
       swiped = false;
-      if (skip || flung || opening === $sheet.open || !document.startViewTransition) return show();
+      if (skip || opening === $sheet.open || !document.startViewTransition) return show();
       const from = inList(opening ? id : $sheet.dataset.id), inEvent = $sheet.querySelector('.pic');
       const travels = !calm.matches && seen(from) && (opening || seen(inEvent));
       const name = (el, on) => { if (el) el.style.viewTransitionName = on && travels ? 'event-pic' : ''; };
       $main.querySelectorAll('.pic[style]').forEach(el => name(el, false));
       name(opening ? from : inEvent, true);
-      $html.dataset.motion = opening ? 'open' : 'close';
+      $html.dataset.motion = opening ? 'open' : $sheet.classList.contains('pulled') ? 'close pulled' : 'close';
       const t = run = document.startViewTransition(async () => {
         name(opening ? from : inEvent, false);
         show();
@@ -200,11 +200,11 @@
       if (!pull || !pull.on) { pull = null; return; }
       const { dy, last } = pull, a = last[0], b = last[last.length - 1], speed = ev.timeStamp - b.t < 80 && b.t > a.t ? (b.y - a.y) / (b.t - a.t) : 0;
       pull = null;
-      if (ev.type === 'touchend' && speed > -.2 && (dy > innerHeight * .22 || (speed > .5 && dy > 24))) glide(innerHeight, () => { flung = true; leave(); });
+      if (ev.type === 'touchend' && speed > -.2 && (dy > innerHeight * .22 || (speed > .5 && dy > 24))) leave();  // closes from where the finger left it, the same way as the X
       else glide(0, reset);
     };
     document.addEventListener('touchend', release); document.addEventListener('touchcancel', release);
-    $sheet.addEventListener('close', () => { flung = false; reset(); });
+    $sheet.addEventListener('close', reset);
 
     // a swipe back already has its own animation, so don't add a second one
     addEventListener('popstate', ev => { swiped = !!ev.hasUAVisualTransition; });
