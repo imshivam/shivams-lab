@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:58+00:00",
+ "updated": "2026-12-31T13:17+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
   "2027-01-01",
@@ -39,12 +39,6 @@
      "venue": "Borough Everyman",
      "times": [
       "2027-01-04T09:15"
-     ]
-    },
-    {
-     "venue": "Brixton Picturehouse",
-     "times": [
-      "2026-12-30T12:00"
      ]
     },
     {
@@ -214,12 +208,6 @@
      ]
     },
     {
-     "venue": "Haymarket Odeon",
-     "times": [
-      "2026-12-30T10:30"
-     ]
-    },
-    {
      "venue": "Hoxton Curzon",
      "times": [
       "2026-12-30T17:00"
@@ -235,12 +223,6 @@
      "venue": "King's Cross Everyman",
      "times": [
       "2027-01-07T20:15"
-     ]
-    },
-    {
-     "venue": "Kingston Curzon",
-     "times": [
-      "2026-12-30T12:20"
      ]
     },
     {
@@ -297,7 +279,6 @@
     {
      "venue": "Shaftesbury Avenue Picturehouse",
      "times": [
-      "2026-12-30T12:00",
       "2027-01-02T12:45"
      ]
     },
@@ -316,7 +297,6 @@
     {
      "venue": "Stratford International Everyman",
      "times": [
-      "2026-12-30T09:45",
       "2027-01-07T20:00"
      ]
     },
@@ -372,7 +352,6 @@
     {
      "venue": "Watford Vue",
      "times": [
-      "2026-12-29T22:40",
       "2026-12-31T17:10",
       "2027-01-07T16:10"
      ]
@@ -422,12 +401,6 @@
      "venue": "Acton Odeon",
      "times": [
       "2026-12-30T18:40"
-     ]
-    },
-    {
-     "venue": "Baker Street Everyman",
-     "times": [
-      "2026-12-30T13:00"
      ]
     },
     {
@@ -482,8 +455,7 @@
     {
      "venue": "Crystal Palace Everyman",
      "times": [
-      "2027-01-06T12:30",
-      "2026-12-30T12:15"
+      "2027-01-06T12:30"
      ]
     },
     {
@@ -698,7 +670,6 @@
     {
      "venue": "Piccadilly Circus Vue",
      "times": [
-      "2026-12-30T12:00",
       "2027-01-05T19:40",
       "2027-01-06T13:00"
      ]
@@ -737,7 +708,6 @@
     {
      "venue": "The Whiteley W1 Everyman",
      "times": [
-      "2026-12-30T10:00",
       "2027-01-04T12:00",
       "2027-01-05T12:00",
       "2027-01-07T11:00"
@@ -746,7 +716,6 @@
     {
      "venue": "Tottenham Court Rd Odeon",
      "times": [
-      "2026-12-29T21:30",
       "2026-12-31T09:40"
      ]
     },
@@ -1130,12 +1099,6 @@
      "times": [
       "2026-11-24T16:40"
      ]
-    },
-    {
-     "venue": "Sidcup Castle",
-     "times": [
-      "2026-12-14T16:40"
-     ]
     }
    ],
    "title": "The Hunger Games: Sunrise on the Reaping",
@@ -1209,7 +1172,7 @@
     }
    ],
    "title": "Focker In-Law",
-   "image": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+   "image": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
    "tmdb": 1400336,
    "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
    "released": "2026-11-21",
@@ -1774,7 +1737,7 @@
    "title": "The Debut",
    "image": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
    "tmdb": 1391239,
-   "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+   "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show's domineering director.",
    "released": "2026-12-10",
    "genre": "Music"
   },
@@ -1810,7 +1773,6 @@
     {
      "venue": "Barnet Everyman",
      "times": [
-      "2026-12-30T10:30",
       "2027-01-07T21:15"
      ]
     },
@@ -2050,12 +2012,6 @@
      ]
     },
     {
-     "venue": "Finchley North Vue",
-     "times": [
-      "2026-12-30T12:15"
-     ]
-    },
-    {
      "venue": "Finchley Road O2 Vue",
      "times": [
       "2027-01-03T14:20"
@@ -2064,21 +2020,13 @@
     {
      "venue": "Fulham Broadway Vue",
      "times": [
-      "2026-12-30T12:15",
       "2027-01-03T13:25"
      ]
     },
     {
      "venue": "Harrow Vue",
      "times": [
-      "2026-12-30T12:15",
       "2027-01-03T15:45"
-     ]
-    },
-    {
-     "venue": "Islington Vue",
-     "times": [
-      "2026-12-30T12:15"
      ]
     },
     {
@@ -2097,15 +2045,8 @@
     {
      "venue": "Piccadilly Circus Vue",
      "times": [
-      "2026-12-30T12:30",
       "2027-01-03T13:15",
       "2027-01-06T13:00"
-     ]
-    },
-    {
-     "venue": "Shepherds Bush Westfield Vue",
-     "times": [
-      "2026-12-30T09:40"
      ]
     },
     {
@@ -2137,7 +2078,6 @@
     {
      "venue": "Wimbledon Odeon",
      "times": [
-      "2026-12-30T11:40",
       "2026-12-31T11:40"
      ]
     },
@@ -2154,46 +2094,6 @@
    "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
    "released": "2026-12-23",
    "genre": "Adventure"
-  },
-  {
-   "id": "thecatinthehat",
-   "page": "https://www.yourlocalcinema.com/thecatinthehat.html",
-   "poster": "https://www.yourlocalcinema.com/thecatinthehat.jpg",
-   "trailer": "https://www.youtube.com/watch?v=Vuv0kqGWjno",
-   "rating": "PG",
-   "runtime": "1h 47m",
-   "blurb": "A mischievous Cat takes on a mission to cheer up siblings Gabby and Sebastian",
-   "shows": [
-    {
-     "venue": "Kensal Rise Lexi",
-     "times": [
-      "2026-12-30T12:30"
-     ]
-    }
-   ],
-   "title": "The Cat in the Hat",
-   "image": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-   "tmdb": 1117898,
-   "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-   "released": "2026-10-31",
-   "genre": "Animation",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "kind": "",
-     "value": "6.5 / 10"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "50%"
-    },
-    {
-     "source": "Metacritic",
-     "kind": "Critics",
-     "value": "45 / 100"
-    }
-   ]
   },
   {
    "id": "primetime",
@@ -2306,6 +2206,46 @@
    ]
   },
   {
+   "id": "iseebuildings",
+   "page": "https://www.yourlocalcinema.com/more.html",
+   "poster": "https://www.yourlocalcinema.com/iseebuildings.jpg",
+   "trailer": "https://www.youtube.com/watch?v=sk7NF_LWhLs",
+   "rating": "15",
+   "runtime": "1h 49m",
+   "blurb": "Drama. Five childhood friends face adult struggles",
+   "shows": [
+    {
+     "venue": "Kilburn Kiln Cinema NW6",
+     "times": [
+      "2026-12-30T14:00"
+     ]
+    }
+   ],
+   "title": "I See Buildings Fall Like Lightning",
+   "image": "https://image.tmdb.org/t/p/w1280/hpeJZsjwcySRYOxveHZlETVBwE3.jpg",
+   "tmdb": 1455247,
+   "overview": "Childhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they’re thirty, and the future they imagined is slipping quietly out of reach.",
+   "released": "2026-12-04",
+   "genre": "Drama",
+   "ratings": [
+    {
+     "source": "IMDb",
+     "kind": "",
+     "value": "6.6 / 10"
+    },
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "93%"
+    },
+    {
+     "source": "Metacritic",
+     "kind": "Critics",
+     "value": "77 / 100"
+    }
+   ]
+  },
+  {
    "id": "wildhorsenine",
    "page": "https://www.yourlocalcinema.com/more.html",
    "poster": "https://www.yourlocalcinema.com/wildhorsenine.jpg",
@@ -2332,47 +2272,6 @@
      "source": "Rotten Tomatoes",
      "kind": "Critics",
      "value": "93%"
-    }
-   ]
-  },
-  {
-   "id": "iseebuildings",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/iseebuildings.jpg",
-   "trailer": "https://www.youtube.com/watch?v=sk7NF_LWhLs",
-   "rating": "15",
-   "runtime": "1h 49m",
-   "blurb": "Drama. Five childhood friends face adult struggles",
-   "shows": [
-    {
-     "venue": "Kilburn Kiln Cinema NW6",
-     "times": [
-      "2026-12-30T11:00",
-      "2026-12-30T14:00"
-     ]
-    }
-   ],
-   "title": "I See Buildings Fall Like Lightning",
-   "image": "https://image.tmdb.org/t/p/w1280/hpeJZsjwcySRYOxveHZlETVBwE3.jpg",
-   "tmdb": 1455247,
-   "overview": "Childhood friends Patrick, Shiv, Rian, Oli, and Conor played together, skipped school together, and dreamt of the lives they would have one day. Now they’re thirty, and the future they imagined is slipping quietly out of reach.",
-   "released": "2026-12-04",
-   "genre": "Drama",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "kind": "",
-     "value": "6.6 / 10"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "93%"
-    },
-    {
-     "source": "Metacritic",
-     "kind": "Critics",
-     "value": "77 / 100"
     }
    ]
   },
