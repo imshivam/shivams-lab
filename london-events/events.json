@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "events": [
+  {
+   "id": "four-tet",
+   "found": "2027-01-01",
+   "title": "Four Tet, five nights at the ICA",
+   "tags": [
+    "Live music",
+    "Electronic"
+   ],
+   "url": "https://www.ica.art/live/four-tet",
+   "lede": "Kieran Hebden plays five nights of mostly new music at the ICA, a far more intimate room than his Alexandra Palace shows.",
+   "start": "2027-01-19T19:00",
+   "end": "2027-01-23",
+   "when": "Tue 19 to Sat 23 Jan, 7pm each night, ICA, The Mall. £58.56 on DICE.",
+   "status": "sold out",
+   "facts": [
+    [
+     "Tickets",
+     "all five nights are sold out. Each night has its own waiting list [on DICE](https://dice.fm/bundles/four-tet-ica-residency-57aw)."
+    ],
+    [
+     "Needs",
+     "18 and over."
+    ],
+    [
+     "Good to know",
+     "people can return tickets to the waiting list, so it's worth joining for more than one night."
+    ]
+   ],
+   "site": "ICA",
+   "order": 1,
+   "place": "ICA, The Mall",
+   "map": "Institute of Contemporary Arts, The Mall, London"
+  },
+  {
+   "id": "galliano",
+   "found": "2027-01-01",
+   "title": "Galliano",
+   "tags": [
+    "Live music",
+    "Jazz",
+    "Soul"
+   ],
+   "url": "https://www.bluenotejazz.com/london/tm-event/galliano/",
+   "lede": "The London band who helped shape acid jazz, and the first act signed to Gilles Peterson's Talkin' Loud label, in a small seated club.",
+   "start": "2027-02-04T19:00",
+   "end": "2027-02-06T23:30",
+   "when": "Thu 4 to Sat 6 Feb, 7pm and 9:30pm, Blue Note London. Prices are on Ticketmaster, which I didn't check.",
+   "status": "on sale",
+   "facts": [
+    [
+     "Tickets",
+     "all six shows were on sale on 1 January, but I couldn't see how many are left. Seats are first come, first served. Doors open at 5pm for the 7pm show and 9pm for the 9:30pm show."
+    ],
+    [
+     "Who's in the room",
+     "Rob Gallagher leads the band, with original members including Valerie Etienne."
+    ],
+    [
+     "Clash",
+     "Thu 4 Feb is also Kings of Tomorrow at the Jazz Cafe."
+    ]
+   ],
+   "site": "Blue Note London",
+   "order": 2,
+   "place": "Blue Note London",
+   "map": "Blue Note London, Covent Garden"
+  },
   {
    "id": "man-who-fell-to-earth",
    "found": "2026-12-31",
@@ -88,7 +155,7 @@
    "facts": [
     [
      "Tickets",
-     "on sale, with only 3 seats and one wheelchair space left on 31 December, down from 8 the day before. You pick your seat, up to 10 per booking."
+     "on sale, with only 2 seats and one wheelchair space left on 1 January. You pick your seat, up to 10 per booking."
     ],
     [
      "Good to know",
@@ -159,7 +226,7 @@
    "facts": [
     [
      "Tickets",
-     "on sale, but I couldn't see how many are left. Prices go up on Fri 1 Jan at 12pm."
+     "on sale, but I couldn't see how many are left. Prices were due to go up on Fri 1 Jan at 12pm."
     ],
     [
      "Needs",
@@ -601,7 +668,7 @@
    "lede": "The historian behind The Silk Roads on the seven forces shaping today's world, from the war in Ukraine to AI, with time for your questions.",
    "start": "2027-01-18T19:00",
    "end": "2027-01-18T20:30",
-   "when": "Mon 18 Jan, 7pm to 8:30pm, Barbican Hall. From £49.99.",
+   "when": "Mon 18 Jan, 7pm to 8:30pm, Barbican Hall. From £29.99.",
    "status": "on sale",
    "facts": [
     [
@@ -610,7 +677,7 @@
     ],
     [
      "Changed",
-     "tickets started at £29.99 when first listed. On 31 December the page started at £49.99."
+     "the page started at £49.99 on 31 December, but on 1 January it was back to £29.99."
     ],
     [
      "Needs",
@@ -699,7 +766,7 @@
    "facts": [
     [
      "Tickets",
-     "this added early show is on sale, with 87 left on 31 December. The 8:30pm show is out of stock."
+     "this added early show is on sale, with 73 left on 1 January. The 8:30pm show is out of stock."
     ],
     [
      "Also",
@@ -728,7 +795,7 @@
    "facts": [
     [
      "Tickets",
-     "the 7pm shows on Friday and Saturday are sold out. The other four were still on sale on 31 December."
+     "the 7pm shows on Friday and Saturday are sold out. The other four were still on sale on 1 January."
     ],
     [
      "Clash",
@@ -781,11 +848,11 @@
    "lede": "The London couturier who has dressed Beyoncé and Björk opens the Barbican's new fashion talks series.",
    "start": "2027-01-22T19:00",
    "when": "Fri 22 Jan, 7pm, Barbican. £11.50.",
-   "status": "on sale",
+   "status": "sold out",
    "facts": [
     [
      "Tickets",
-     "on sale, but I couldn't see how many are left."
+     "sold out, according to the Barbican page on 1 January."
     ]
    ],
    "site": "Barbican",
@@ -802,15 +869,15 @@
     "Horror",
     "Premiere"
    ],
-   "url": "https://www.flavourmag.co.uk/hang-folk-horror-london-premiere-vue-west-end/",
+   "url": "https://hangpremiere.eventive.org/schedule",
    "lede": "A red carpet and cast Q&A in Leicester Square, open to the public. It's a small British folk horror from a first-time director, with no big names.",
-   "start": "2027-01-19",
-   "when": "Tue 19 Jan, Vue West End.",
-   "status": "check",
+   "start": "2027-01-19T18:30",
+   "when": "Tue 19 Jan, 6:30pm, Vue West End. I couldn't read the price.",
+   "status": "on sale",
    "facts": [
     [
      "Tickets",
-     "the link goes to an article that has the ticket link. The ticket page blocked me, so I couldn't confirm the time, price or availability."
+     "on sale. You pick your seat, and the seat map showed seats still free on 1 January."
     ],
     [
      "Clash",

@@ -1,5 +1,8 @@
 # London Events Scout changelog
 
+## 1 January 2027
+- Evening update: added two finds, Four Tet's five nights at the ICA (sold out, with waiting lists on DICE) and Galliano at Blue Note London (on sale). Robert Wun at the Barbican has sold out. The Hang premiere is now confirmed on sale, at 6:30pm. The Andrew Haigh double bill at The Arzner is down to 2 seats, Hot Chip's early show has 73 tickets left, and Peter Frankopan starts at £29.99 again. The BFI's site wouldn't open, so its events weren't re-checked today.
+
 ## 31 December 2026
 - Evening update: added two finds, The Man Who Fell to Earth at 50 at BFI IMAX and Kings of Tomorrow with a live band at the Jazz Cafe. Both on sale. THE THE at BFI IMAX has sold out. The Andrew Haigh double bill at The Arzner is down to 3 seats, Hot Chip's early show has 87 tickets left, and Rhythm Section's New Year's Eve party now starts at £33.60. No other on-sale event in the next three weeks has sold out or moved.
 
