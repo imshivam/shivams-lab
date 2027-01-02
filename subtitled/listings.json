@@ -1,8 +1,7 @@
 {
- "updated": "2027-01-01T13:49+00:00",
+ "updated": "2027-01-02T12:26+00:00",
  "source": "https://www.yourlocalcinema.com/",
  "holidays": [
-  "2027-01-01",
   "2027-03-26",
   "2027-03-29"
  ],
@@ -74,7 +73,6 @@
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2027-01-01T11:20",
       "2027-01-02T20:15",
       "2027-01-06T11:00"
      ]
@@ -278,7 +276,6 @@
     {
      "venue": "Stratford Westfield Vue",
      "times": [
-      "2027-01-01T20:15",
       "2027-01-07T18:05"
      ]
     },
@@ -382,7 +379,6 @@
     {
      "venue": "Barbican Centre Barbican",
      "times": [
-      "2027-01-01T20:15",
       "2027-01-07T20:15"
      ]
     },
@@ -431,7 +427,6 @@
     {
      "venue": "Camden Curzon",
      "times": [
-      "2027-01-01T16:40",
       "2027-01-03T19:20"
      ]
     },
@@ -462,7 +457,6 @@
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2027-01-01T20:10",
       "2027-01-02T13:00",
       "2027-01-06T16:30"
      ]
@@ -490,12 +484,6 @@
      "venue": "Epsom Odeon",
      "times": [
       "2027-01-05T15:45"
-     ]
-    },
-    {
-     "venue": "Epsom Picturehouse",
-     "times": [
-      "2027-01-01T12:40"
      ]
     },
     {
@@ -577,7 +565,6 @@
     {
      "venue": "Hoxton Curzon",
      "times": [
-      "2027-01-01T14:00",
       "2027-01-04T20:30"
      ]
     },
@@ -828,7 +815,6 @@
     {
      "venue": "Bluewater Showcase",
      "times": [
-      "2027-01-01T16:20",
       "2027-01-05T16:20"
      ]
     },
@@ -874,7 +860,6 @@
     {
      "venue": "Dulwich Picturehouse",
      "times": [
-      "2027-01-01T14:10",
       "2027-01-03T10:00",
       "2027-01-04T17:00",
       "2027-01-05T14:10",
@@ -999,7 +984,6 @@
     {
      "venue": "Islington Vue",
      "times": [
-      "2027-01-01T16:00",
       "2027-01-02T14:00",
       "2027-01-05T18:30"
      ]
@@ -1222,7 +1206,6 @@
     {
      "venue": "Ealing Picturehouse",
      "times": [
-      "2027-01-01T11:30",
       "2027-01-05T17:30"
      ]
     },
@@ -1289,6 +1272,12 @@
      ]
     },
     {
+     "venue": "Crouch End Arthouse",
+     "times": [
+      "2027-01-06T14:30"
+     ]
+    },
+    {
      "venue": "Crouch End Picturehouse",
      "times": [
       "2027-01-05T11:30",
@@ -1348,7 +1337,6 @@
     {
      "venue": "Feltham Cineworld",
      "times": [
-      "2027-01-01T17:10",
       "2027-01-03T17:10"
      ]
     },
@@ -1664,46 +1652,6 @@
    ]
   },
   {
-   "id": "thehungergames",
-   "page": "https://www.yourlocalcinema.com/thehungergames.html",
-   "poster": "https://www.yourlocalcinema.com/thehungergames.jpg",
-   "trailer": "https://www.youtube.com/watch?v=utqe5NB5uwA",
-   "rating": "12A",
-   "runtime": "2h 38m",
-   "blurb": "Prequel set 24 years before the events of The Hunger Games",
-   "shows": [
-    {
-     "venue": "Borehamwood Reel",
-     "times": [
-      "2027-11-24T16:40"
-     ]
-    }
-   ],
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "image": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-   "tmdb": 1300968,
-   "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
-   "released": "2026-11-18",
-   "genre": "Science Fiction",
-   "ratings": [
-    {
-     "source": "IMDb",
-     "kind": "",
-     "value": "7.3 / 10"
-    },
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "67%"
-    },
-    {
-     "source": "Metacritic",
-     "kind": "Critics",
-     "value": "55 / 100"
-    }
-   ]
-  },
-  {
    "id": "fockerinlaw",
    "page": "https://www.yourlocalcinema.com/fockerinlaw.html",
    "poster": "https://www.yourlocalcinema.com/fockerinlaw.jpg",
@@ -1760,6 +1708,100 @@
      "value": "39 / 100"
     }
    ]
+  },
+  {
+   "id": "artificial",
+   "page": "https://www.yourlocalcinema.com/artificial.html",
+   "poster": "https://www.yourlocalcinema.com/artificial.jpg",
+   "trailer": "https://www.youtube.com/watch?v=ufeJbTNq-BI",
+   "rating": "12A",
+   "runtime": "2h 20m",
+   "blurb": "Andrew Garfield stars as Sam Altman, the CEO of OpenAI",
+   "shows": [
+    {
+     "venue": "Bermondsey Arzner",
+     "times": [
+      "2027-01-25T20:45",
+      "2027-01-28T15:30"
+     ]
+    },
+    {
+     "venue": "Waterloo BFI Southbank",
+     "times": [
+      "2027-01-23T17:20",
+      "2027-01-24T12:10",
+      "2027-01-26T14:15",
+      "2027-01-27T18:00",
+      "2027-01-28T20:20"
+     ]
+    }
+   ],
+   "title": "Artificial",
+   "image": "https://image.tmdb.org/t/p/w1280/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+   "tmdb": 1492198,
+   "overview": "When brilliant computer scientist Ilya Sutskever makes an historic breakthrough, he partners with Bay Area tech entrepreneur Sam Altman, which kicks off an AI arms race.",
+   "released": "2026-12-25",
+   "genre": "Drama",
+   "ratings": [
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "94%"
+    }
+   ]
+  },
+  {
+   "id": "iceage",
+   "page": "https://www.yourlocalcinema.com/iceage.html",
+   "poster": "https://www.yourlocalcinema.com/iceage.jpg",
+   "trailer": "https://www.youtube.com/watch?v=e67Qtn_3hkc",
+   "rating": "U",
+   "runtime": "1h 28m",
+   "blurb": "Manny, Scrat and the herd face dinosaurs and lava in the dangerous Lost World",
+   "shows": [
+    {
+     "venue": "Epsom Odeon",
+     "times": [
+      "2027-02-07T12:00"
+     ]
+    },
+    {
+     "venue": "Greenwich Odeon",
+     "times": [
+      "2027-02-07T12:00"
+     ]
+    },
+    {
+     "venue": "Hatfield Odeon",
+     "times": [
+      "2027-02-07T12:00"
+     ]
+    },
+    {
+     "venue": "South Woodford Odeon",
+     "times": [
+      "2027-02-07T12:00"
+     ]
+    },
+    {
+     "venue": "Streatham Odeon",
+     "times": [
+      "2027-02-07T12:00"
+     ]
+    },
+    {
+     "venue": "Wimbledon Odeon",
+     "times": [
+      "2027-02-07T12:00"
+     ]
+    }
+   ],
+   "title": "Ice Age: Boiling Point",
+   "image": "https://image.tmdb.org/t/p/w1280/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
+   "tmdb": 1384758,
+   "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
+   "released": "2027-01-28",
+   "genre": "Adventure"
   },
   {
    "id": "papertiger",
@@ -1863,6 +1905,12 @@
      "venue": "Hackney Picturehouse",
      "times": [
       "2027-01-06T14:20"
+     ]
+    },
+    {
+     "venue": "Hammersmith Riverside",
+     "times": [
+      "2027-01-13T20:30"
      ]
     },
     {
@@ -2159,12 +2207,6 @@
      "times": [
       "2027-01-05T10:00"
      ]
-    },
-    {
-     "venue": "Shaftesbury Avenue Picturehouse",
-     "times": [
-      "2027-01-01T13:20"
-     ]
     }
    ],
    "title": "You Can See Everything",
@@ -2355,9 +2397,7 @@
     {
      "venue": "Sutton Surrey Omniplex",
      "times": [
-      "2027-01-02T10:15",
       "2027-01-02T10:30",
-      "2027-01-03T10:15",
       "2027-01-03T10:30"
      ]
     },
@@ -2452,7 +2492,7 @@
    "title": "I Play Rocky",
    "image": "https://image.tmdb.org/t/p/w1280/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
    "tmdb": 1286656,
-   "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+   "overview": "An unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, refusing to let anyone else play the lead against seemingly impossible odds. The result is the ultimate underdog story behind the ultimate underdog movie.",
    "released": "2026-11-06",
    "genre": "Drama",
    "ratings": [
@@ -2460,6 +2500,36 @@
      "source": "Rotten Tomatoes",
      "kind": "Critics",
      "value": "88%"
+    }
+   ]
+  },
+  {
+   "id": "wildhorsenine",
+   "page": "https://www.yourlocalcinema.com/more.html",
+   "poster": "https://www.yourlocalcinema.com/wildhorsenine.jpg",
+   "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
+   "rating": "15",
+   "runtime": "2h",
+   "blurb": "Dark comedy with John Malkovich and Sam Rockwell. A trio of CIA agents snipe and bicker as they await their latest mission",
+   "shows": [
+    {
+     "venue": "Croydon David Lean",
+     "times": [
+      "2027-02-02T19:30"
+     ]
+    }
+   ],
+   "title": "Wild Horse Nine",
+   "image": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+   "tmdb": 891621,
+   "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
+   "released": "2026-10-30",
+   "genre": "Comedy",
+   "ratings": [
+    {
+     "source": "Rotten Tomatoes",
+     "kind": "Critics",
+     "value": "93%"
     }
    ]
   },
@@ -2500,36 +2570,6 @@
      "source": "Metacritic",
      "kind": "Critics",
      "value": "72 / 100"
-    }
-   ]
-  },
-  {
-   "id": "wildhorsenine",
-   "page": "https://www.yourlocalcinema.com/more.html",
-   "poster": "https://www.yourlocalcinema.com/wildhorsenine.jpg",
-   "trailer": "https://www.youtube.com/watch?v=kqxuamKxRTo",
-   "rating": "15",
-   "runtime": "2h",
-   "blurb": "Dark comedy with John Malkovich and Sam Rockwell. A trio of CIA agents snipe and bicker as they await their latest mission",
-   "shows": [
-    {
-     "venue": "Croydon David Lean",
-     "times": [
-      "2027-02-02T19:30"
-     ]
-    }
-   ],
-   "title": "Wild Horse Nine",
-   "image": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-   "tmdb": 891621,
-   "overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
-   "released": "2026-10-30",
-   "genre": "Comedy",
-   "ratings": [
-    {
-     "source": "Rotten Tomatoes",
-     "kind": "Critics",
-     "value": "93%"
     }
    ]
   },
