@@ -620,13 +620,12 @@
    "start": "2027-05-13T09:00",
    "end": "2027-05-13T17:30",
    "when": "Thu 13 May, 9am to 5:30pm, Royal Northern College of Music, Manchester.",
-   "status": "on sale",
-   "price": "£195 + VAT",
-   "deadline": "2026-12-30",
+   "status": "check",
+   "price": "Early price has ended",
    "facts": [
     [
      "Price",
-     "there’s a £13.67 fee on top. Watching online is £50 + VAT."
+     "the first price of £195 + VAT ended on 30 December. Watching online was £50 + VAT."
     ]
    ],
    "place": "Royal Northern College of Music",
@@ -648,10 +647,8 @@
    "start": "2027-11-10T09:00",
    "end": "2027-11-11T17:00",
    "when": "Wed 10 to Thu 11 Nov, London.",
-   "status": "on sale",
-   "price": "£995 + VAT",
-   "deadline": "2026-12-31",
-   "then": "£1,195 + VAT",
+   "status": "check",
+   "price": "£1,195 + VAT since 1 January",
    "facts": [
     [
      "Price",
@@ -680,14 +677,12 @@
    "start": "2027-09-22",
    "end": "2027-09-24",
    "when": "Wed 22 to Fri 24 Sep, CityCube, Berlin.",
-   "status": "on sale",
-   "price": "€430 + VAT for two days",
-   "deadline": "2026-12-31",
-   "then": "it goes up in steps to €650 + VAT",
+   "status": "check",
+   "price": "Early price has ended",
    "facts": [
     [
      "Price",
-     "€730 + VAT adds a full-day masterclass on 24 September."
+     "the first price of €430 + VAT for two days ended on 31 December. It goes up in steps to €650 + VAT."
     ]
    ],
    "place": "CityCube",
